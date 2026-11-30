@@ -1,3 +1,9 @@
+## 2026-11-30 — Y1-01 AC power flow and matched check of the radial screen
+
+- Added a tested Newton-Raphson AC power-flow lab (polar Jacobian, PV/PQ/slack buses, pi-equivalent branches) with a Gauss-Seidel cross-check and a DC comparison on a synthetic three-bus case.
+- Re-solved the radial DER screen's own synthetic feeder with full AC across a DER sweep. At 12.47 kV both models put first violation at 900 kW (thermal); at 4.16 kV the screen says 720 kW and AC says 760 kW (overvoltage); DER reactive absorption changes the AC answer in opposite directions on the two feeders.
+- Added the lab to CI, the Makefile, site navigation, project indexes and Y1-01 as an optional extension outside the 42-hour total. Addresses the power-flow and validation parts of issue #1; Y1-01 completion status is unchanged.
+
 ## 2026-11-23 — Y2-04 unit commitment and nonconvex dispatch
 
 - Added Problem Set 4 and worked solutions covering mixed-integer commitment, startup/no-load costs, LP relaxation, integrality gap, and uplift/nonconvex pricing.

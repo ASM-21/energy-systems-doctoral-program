@@ -64,6 +64,7 @@ Use textbooks for derivations and the benchmark documentation for model conventi
 | LAB3 | [IEEE 13-node OpenDSS benchmark](../../../projects/power-systems/radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md) | 4 | Nonlinear unbalanced feeder simulation |
 | LAB4 | [Flexible interconnection scenarios](../../../projects/power-systems/flexible-interconnection/README.md) | 3 | Export constraints and operational flexibility |
 | COURSE | Technical report and self-assessment | 12 | Integrated engineering analysis |
+| EXT1 | [AC power flow by Newton-Raphson](../../../projects/power-systems/ac-power-flow-newton/README.md) | 3 | Optional extension, outside the 42-hour total: matched AC check of the LAB2 screen |
 
 Total planned effort: **42 hours**. The course tracker is the source for the planning baseline. Optional reading and extensions are not included.
 

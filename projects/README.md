@@ -35,6 +35,7 @@ Use the [computational project template](project-template.md) for new or substan
 - [Three-bus DC optimal power flow](power-systems/three-bus-dc-opf/README.md) — network-constrained dispatch, nodal prices, line shadow values, and finite-difference checks
 - [Two-node congestion and nodal prices](power-systems/two-node-congestion/README.md) — network-constrained dispatch and dual values
 - [Radial feeder DER hosting-capacity screen](power-systems/radial-der-hosting-capacity/README.md) — first-order radial voltage-drop approximation, branch loading, reverse flow, and PV penetration sweep
+- [AC power flow by Newton-Raphson](power-systems/ac-power-flow-newton/README.md) — full balanced AC power flow with Gauss-Seidel and DC cross-checks, then a matched re-solve of the radial screen's feeder that measures where the screen changes the hosting-capacity answer
 - [Flexible interconnection and dynamic export envelopes](power-systems/flexible-interconnection/README.md) — compare fixed, scheduled, and dynamic export limits with PV and behind-the-meter storage
 - [Frequency response and state-space dynamics](power-systems/frequency-response-dynamics/README.md) — eigenvalue stability, governor response, RK4 simulation, and explicit-Euler numerical stability
 - [Stochastic resource-adequacy screen](power-systems/stochastic-adequacy/README.md) — Markov weather regimes, repairable unit outages, Monte Carlo LOLE/EUE, and simulation uncertainty
