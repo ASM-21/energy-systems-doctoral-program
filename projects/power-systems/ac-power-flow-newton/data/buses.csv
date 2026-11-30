@@ -1,0 +1,4 @@
+bus_id,type,p_load_mw,q_load_mvar,p_gen_mw,v_set_pu
+1,slack,0,0,0,1.02
+2,pq,50,20,0,
+3,pv,0,0,10,1.01

@@ -8,11 +8,12 @@ These projects move from network equations to distribution screening, operating 
 2. [Two-node congestion](two-node-congestion/README.md) — connect constrained transfer to dispatch and nodal-price duals.
 3. [Three-bus DC-OPF](three-bus-dc-opf/README.md) — combine nodal balances, line limits, dispatch, LMP duals, and finite-difference validation.
 4. [Radial DER hosting-capacity screen](radial-der-hosting-capacity/README.md) — apply downstream aggregation, approximate voltage drop, thermal screening, and reverse flow.
-5. [IEEE 13-node OpenDSS benchmark](radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md) — move to an unbalanced three-phase AC-capable benchmark. This is a separate network, not a matched validation of the synthetic radial feeder.
-6. [Flexible interconnection](flexible-interconnection/README.md) — add export envelopes and PV-plus-storage scheduling to a synthetic 24-hour customer/feeder model.
-7. [Frequency response](frequency-response-dynamics/README.md) — study state-space dynamics, eigenvalues, and numerical integration.
-8. [Stochastic resource adequacy](stochastic-adequacy/README.md) — introduce Monte Carlo adequacy metrics and simulation uncertainty.
-9. [Network-flow resilience](network-flow-resilience/README.md) — study graph connectivity and transfer bottlenecks as a structural screen.
+5. [AC power flow by Newton-Raphson](ac-power-flow-newton/README.md) — solve the full balanced AC equations, check against Gauss-Seidel and DC, then re-solve the radial screen's own feeder to measure the screen's error and its effect on hosting capacity.
+6. [IEEE 13-node OpenDSS benchmark](radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md) — move to an unbalanced three-phase AC-capable benchmark. This is a separate network, not a matched validation of the synthetic radial feeder.
+7. [Flexible interconnection](flexible-interconnection/README.md) — add export envelopes and PV-plus-storage scheduling to a synthetic 24-hour customer/feeder model.
+8. [Frequency response](frequency-response-dynamics/README.md) — study state-space dynamics, eigenvalues, and numerical integration.
+9. [Stochastic resource adequacy](stochastic-adequacy/README.md) — introduce Monte Carlo adequacy metrics and simulation uncertainty.
+10. [Network-flow resilience](network-flow-resilience/README.md) — study graph connectivity and transfer bottlenecks as a structural screen.
 
 ## Entry requirements
 
@@ -22,6 +23,7 @@ The first three projects assume Y1-01 power-system foundations and basic Python.
 
 - DC power flow is lossless and does not solve voltage magnitude or reactive-power feasibility.
 - The radial DER screen is a first-order balanced approximation, not AC hosting capacity.
+- The Newton-Raphson lab is balanced positive-sequence AC; it measures the screen's error on a matched feeder but is still not a utility model.
 - The OpenDSS benchmark is AC-capable and unbalanced, but a benchmark feeder is not a utility model.
 - Flexible export envelopes are synthetic operating constraints, not approved tariffs or protection settings.
 - Reliability and network-flow outputs are not PJM/utility reliability metrics or N-1 security certification.

@@ -185,6 +185,7 @@ nav:
           - Three-bus DC optimal power flow: projects/power-systems/three-bus-dc-opf/README.md
           - Two-node congestion: projects/power-systems/two-node-congestion/README.md
           - Radial DER hosting capacity: projects/power-systems/radial-der-hosting-capacity/README.md
+          - AC power flow (Newton-Raphson): projects/power-systems/ac-power-flow-newton/README.md
           - Flexible interconnection: projects/power-systems/flexible-interconnection/README.md
           - Frequency response dynamics: projects/power-systems/frequency-response-dynamics/README.md
           - Stochastic resource adequacy: projects/power-systems/stochastic-adequacy/README.md
