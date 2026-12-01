@@ -1,3 +1,9 @@
+## 2026-12-01 - Y1-02 market-design sequence
+
+- Added a tested lab that extends the Y1-02 single-node dispatch LP one feature at a time: carbon pass-through (equal to the marginal unit's emissions rate, 0.10 then 0.90 USD/MWh per USD/t), demand response in the clearing (full-LMP payment with a 45 USD/MWh retail rate over-reduces by 100 MW and loses 3,000 USD/h; LMP minus retail rate restores the efficient result), and energy/reserve co-optimization with an ORDC over 365 representative days.
+- Step 3 compares energy-only, fixed-requirement and ORDC designs: the peaker's missing money is 80,000, 32,400 and 12,163 USD/MW-yr, and consumer totals are identical once a capacity price closes the gap, with the derivation and the sensitivity cases that break the equivalence. Storage cleared inside the market cuts the peak-day price from 3,819 to 122 USD/MWh and earns about one forty-second of the price-taker estimate; a two-zone case makes carbon pass-through and congestion rent locational.
+- The merit-order-dispatch lab stays the verified benchmark: its four README cases are re-solved with its own code and reproduced exactly. 47 tests check hand-worked cases, LMPs against finite differences, KKT identities, and revenue reconciliation. Added to CI, the Makefile, site navigation, project indexes and Y1-02 as an optional extension outside the 35-hour total. Addresses issue #2; Y1-02 completion status is unchanged.
+
 ## 2026-11-30 — Y1-01 AC power flow and matched check of the radial screen
 
 - Added a tested Newton-Raphson AC power-flow lab (polar Jacobian, PV/PQ/slack buses, pi-equivalent branches) with a Gauss-Seidel cross-check and a DC comparison on a synthetic three-bus case.

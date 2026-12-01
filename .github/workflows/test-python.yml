@@ -40,6 +40,7 @@ jobs:
       matrix:
         project:
           - projects/energy-economics/merit-order-dispatch
+          - projects/energy-economics/market-design-sequence
           - projects/energy-economics/energy-reserve-cooptimization
           - projects/energy-economics/storage-arbitrage
           - projects/energy-economics/non-exporting-btm-storage
@@ -91,6 +92,8 @@ jobs:
             python unit_commitment.py --output-json /tmp/unit-commitment-example.json
           elif [ -f utility_regulation.py ]; then
             python utility_regulation.py --output-json /tmp/utility-regulation-example.json
+          elif [ -f market_design.py ]; then
+            python run.py --output-dir /tmp/market-design-sequence
           elif [ -f dispatch.py ]; then
             python dispatch.py
           elif [ -f btm_storage.py ]; then

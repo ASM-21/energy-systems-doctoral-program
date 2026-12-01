@@ -27,6 +27,7 @@ Use the [computational project template](project-template.md) for new or substan
 ## Computational labs
 - [Battery arbitrage optimization](energy-economics/storage-arbitrage/README.md) — intertemporal storage scheduling, efficiency, and degradation
 - [Merit-order economic dispatch](energy-economics/merit-order-dispatch/README.md) — single-node least-cost dispatch and marginal price
+- [Market-design sequence](energy-economics/market-design-sequence/README.md) - the dispatch LP extended one feature at a time: carbon pass-through, demand-response compensation, ORDC scarcity pricing and revenue adequacy, storage price effects, and two-zone congestion
 - [Energy and operating-reserve co-optimization](energy-economics/energy-reserve-cooptimization/README.md) — joint energy/reserve LP, capacity coupling, dual prices, and finite-difference validation
 - [Utility regulatory economics](energy-economics/utility-regulatory-economics/README.md) — cost allocation, tariff arithmetic, regulatory incentive comparisons, and capital budgeting under uncertainty
 - [Unit commitment](energy-economics/unit-commitment/README.md) — binary commitment, startup costs, and nonconvex dispatch

@@ -1,0 +1,21 @@
+{
+  "_note": "All values are synthetic teaching parameters, not tariff or market values.",
+  "voll_usd_per_mwh": 5000,
+  "energy_only_offer_cap_usd_per_mwh": 1000,
+  "fixed_reserve_requirement_mw": 100,
+  "fixed_reserve_shortage_penalty_usd_per_mwh": 850,
+  "ordc_mean_loss_mw": 30,
+  "ordc_std_loss_mw": 25,
+  "ordc_segment_mw": 25,
+  "ordc_max_reserve_mw": 300,
+  "ordc_reference_energy_price_usd_per_mwh": 120,
+  "dr_fixed_load_mw": 900,
+  "retail_energy_rate_usd_per_mwh": 45,
+  "battery_power_mw": 100,
+  "battery_energy_mwh": 400,
+  "battery_charge_efficiency": 0.92,
+  "battery_discharge_efficiency": 0.92,
+  "two_zone_west_load_mw": 200,
+  "two_zone_east_load_mw": 800,
+  "two_zone_line_limit_mw": 250
+}
