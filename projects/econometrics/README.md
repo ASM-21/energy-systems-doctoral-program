@@ -5,6 +5,7 @@ These projects build from regression diagnostics toward experimental design, pan
 ## Recommended progression
 
 1. [OLS and robust inference](ols-energy-demand/README.md) — regression, heteroskedasticity-robust standard errors, and diagnostics.
+    - Public-data companion: [EIA state residential electricity panel](eia-state-residential-panel/README.md), a state-year panel from the EIA API with a synthetic fallback, fixed effects, clustered inference, and an explicit association, prediction and causation split.
 2. [Randomized experiments](randomized-experiments/README.md) — ITT, Neyman inference, randomization inference, power, and cluster design.
 3. [Difference-in-differences](difference-in-differences/README.md) — 2×2 DID and cohort-time ATT with never-treated controls.
 4. [Synthetic control](synthetic-control/README.md) — pre-period-only donor weights, fit diagnostics, and placebo comparisons.

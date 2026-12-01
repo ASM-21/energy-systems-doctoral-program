@@ -58,6 +58,7 @@ jobs:
           - projects/power-systems/stochastic-adequacy
           - projects/power-systems/network-flow-resilience
           - projects/econometrics/ols-energy-demand
+          - projects/econometrics/eia-state-residential-panel
           - projects/econometrics/competing-risks-survival
           - projects/econometrics/randomized-experiments
           - projects/econometrics/difference-in-differences
@@ -115,6 +116,8 @@ jobs:
             python interrupted_time_series.py --output-dir /tmp/its-results
           elif [ -f synthetic_control.py ]; then
             python synthetic_control.py --output-dir /tmp/synthetic-control
+          elif [ -f acquire.py ] && [ -f panel.py ]; then
+            python run.py --source synthetic --output-dir /tmp/eia-state-panel-results
           elif [ -f analyze.py ]; then
             python analyze.py --output /tmp/ols-lab-results
           fi

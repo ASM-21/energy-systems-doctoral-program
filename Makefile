@@ -17,6 +17,7 @@ PROJECTS := \
 	projects/power-systems/stochastic-adequacy \
 	projects/power-systems/network-flow-resilience \
 	projects/econometrics/ols-energy-demand \
+	projects/econometrics/eia-state-residential-panel \
 	projects/econometrics/competing-risks-survival \
 	projects/econometrics/randomized-experiments \
 	projects/econometrics/difference-in-differences \

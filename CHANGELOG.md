@@ -1,3 +1,10 @@
+## 2026-12-01: Y1-04 EIA state residential panel lab
+
+- Added a tested end-to-end econometrics lab on a state-year panel of residential electricity use and average price: scripted EIA Open Data API v2 acquisition (key read from `EIA_API_KEY`, raw pages cached with SHA-256 manifest, never committed), a parser that drops national and census-division aggregates and keeps missing values missing, and a data audit run before any model.
+- Estimates pooled, year fixed-effects (main associational estimand) and two-way fixed-effects OLS with conventional, HC3 and state-clustered standard errors, plus Breusch-Pagan, RESET, Jarque-Bera, residual autocorrelation, influence, leave-one-state-out, weighting and split-period checks, and state-grouped cross-validation.
+- Tests and CI use a seeded synthetic panel with a known causal elasticity (-0.150) and a hand-made API-shaped fixture, with no network access. On the synthetic panel the year-FE estimate is -0.401 and the two-way FE estimate is -0.221, so the lab shows precise associations that are not the elasticity. No real EIA results are reported yet.
+- Added the lab to CI, the Makefile, site navigation, project indexes and Y1-04 as an optional extension outside the 40-hour total. Addresses issue #4.
+
 ## 2026-11-30 — Y1-01 AC power flow and matched check of the radial screen
 
 - Added a tested Newton-Raphson AC power-flow lab (polar Jacobian, PV/PQ/slack buses, pi-equivalent branches) with a Gauss-Seidel cross-check and a DC comparison on a synthetic three-bus case.

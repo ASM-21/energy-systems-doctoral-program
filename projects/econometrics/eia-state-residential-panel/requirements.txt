@@ -1,0 +1,6 @@
+# Exact pins: the tested environment for reproducible tables and figures (Python 3.12 in CI).
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
