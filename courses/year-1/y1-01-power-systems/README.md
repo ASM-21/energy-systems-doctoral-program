@@ -65,6 +65,7 @@ Use textbooks for derivations and the benchmark documentation for model conventi
 | LAB4 | [Flexible interconnection scenarios](../../../projects/power-systems/flexible-interconnection/README.md) | 3 | Export constraints and operational flexibility |
 | COURSE | Technical report and self-assessment | 12 | Integrated engineering analysis |
 | EXT1 | [AC power flow by Newton-Raphson](../../../projects/power-systems/ac-power-flow-newton/README.md) | 3 | Optional extension, outside the 42-hour total: matched AC check of the LAB2 screen |
+| EXT2 | [DER interconnection screens](../../../projects/power-systems/der-interconnection-screens/README.md) | 3 | Optional extension, outside the 42-hour total: fault contribution, rapid voltage change, penetration and volt-var screens on the LAB2 feeder |
 
 Total planned effort: **42 hours**. The course tracker is the source for the planning baseline. Optional reading and extensions are not included.
 
