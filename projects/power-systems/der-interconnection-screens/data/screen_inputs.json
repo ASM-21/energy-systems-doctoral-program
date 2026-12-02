@@ -1,0 +1,38 @@
+{
+  "_provenance": "Synthetic, documented teaching inputs. Not taken from any utility, study, tariff, or internal criteria. See README.md, section Data.",
+  "s_base_mva": 1.0,
+  "source": {
+    "fault_current_ka": 10.0,
+    "x_over_r": 10.0,
+    "emf_pu": 1.0
+  },
+  "der": {
+    "bus": 4,
+    "inverter_fault_multiple": 1.2,
+    "inverter_fault_multiple_low": 1.1,
+    "synchronous_xdpp_pu": 0.20,
+    "inverter_kva_per_kw": 1.1
+  },
+  "protective_devices": [
+    {"name": "SUB-BKR", "kind": "breaker", "from_bus": 1, "to_bus": 2, "interrupting_ka": 12.5},
+    {"name": "F3", "kind": "fuse", "from_bus": 2, "to_bus": 3, "interrupting_ka": 10.0},
+    {"name": "F4", "kind": "fuse", "from_bus": 2, "to_bus": 4, "interrupting_ka": 10.0}
+  ],
+  "loads": {
+    "minimum_daytime_load_fraction_of_peak": 0.25
+  },
+  "thresholds": {
+    "fault_contribution_fraction": 0.10,
+    "rvc_limit_pct": 3.0,
+    "rvc_limit_pct_alternate": 5.0,
+    "peak_load_penetration_fraction": 0.15,
+    "minimum_load_penetration_fraction": 1.0,
+    "v_min_pu": 0.95,
+    "v_max_pu": 1.05
+  },
+  "volt_var_category_b": {
+    "v_ref_pu": 1.0,
+    "v_pu": [0.92, 0.98, 1.02, 1.08],
+    "q_fraction_of_kva": [0.44, 0.0, 0.0, -0.44]
+  }
+}
