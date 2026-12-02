@@ -5,6 +5,7 @@ These projects progress from single-period dispatch to intertemporal storage, re
 ## Recommended progression
 
 1. [Merit-order dispatch](merit-order-dispatch/README.md) — least-cost dispatch, marginal price, carbon price, and flexible demand.
+   - Optional extension: [Market-design sequence](market-design-sequence/README.md) builds the same LP up through carbon pass-through, demand-response payment, scarcity pricing and missing money, storage in the clearing, and two-zone congestion.
 2. [Battery arbitrage](storage-arbitrage/README.md) — intertemporal state of charge, efficiency, and degradation.
 3. [Non-exporting behind-the-meter storage](non-exporting-btm-storage/README.md) — customer load/PV/storage balance and no-export operation.
 4. [Energy and operating-reserve co-optimization](energy-reserve-cooptimization/README.md) — joint energy/reserve constraints, dual values, and finite-difference checks.

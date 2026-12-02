@@ -195,6 +195,7 @@ nav:
       - Energy economics:
           - Learning path: projects/energy-economics/README.md
           - Merit-order dispatch: projects/energy-economics/merit-order-dispatch/README.md
+          - Market-design sequence: projects/energy-economics/market-design-sequence/README.md
           - Energy and reserve co-optimization: projects/energy-economics/energy-reserve-cooptimization/README.md
           - Battery arbitrage: projects/energy-economics/storage-arbitrage/README.md
           - Non-exporting BTM storage: projects/energy-economics/non-exporting-btm-storage/README.md
