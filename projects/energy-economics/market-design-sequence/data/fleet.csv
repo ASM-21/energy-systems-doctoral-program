@@ -1,0 +1,5 @@
+name,zone,marginal_cost_usd_per_mwh,capacity_mw,emissions_tco2_per_mwh,fixed_cost_usd_per_mw_year
+Unit_A,West,20,500,0.90,60000
+Unit_B,East,35,400,0.55,45000
+Unit_C,East,60,300,0.10,70000
+Unit_D,East,120,200,0.60,80000

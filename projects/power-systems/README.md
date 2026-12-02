@@ -9,6 +9,7 @@ These projects move from network equations to distribution screening, operating 
 3. [Three-bus DC-OPF](three-bus-dc-opf/README.md) — combine nodal balances, line limits, dispatch, LMP duals, and finite-difference validation.
 4. [Radial DER hosting-capacity screen](radial-der-hosting-capacity/README.md) — apply downstream aggregation, approximate voltage drop, thermal screening, and reverse flow.
 5. [AC power flow by Newton-Raphson](ac-power-flow-newton/README.md) — solve the full balanced AC equations, check against Gauss-Seidel and DC, then re-solve the radial screen's own feeder to measure the screen's error and its effect on hosting capacity.
+   - Extension: [DER interconnection screens](der-interconnection-screens/README.md) runs fault-current contribution, rapid voltage change, penetration/reverse-power and IEEE 1547 Category B volt-var screens on the same feeder with the same AC solver.
 6. [IEEE 13-node OpenDSS benchmark](radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md) — move to an unbalanced three-phase AC-capable benchmark. This is a separate network, not a matched validation of the synthetic radial feeder.
 7. [Flexible interconnection](flexible-interconnection/README.md) — add export envelopes and PV-plus-storage scheduling to a synthetic 24-hour customer/feeder model.
 8. [Frequency response](frequency-response-dynamics/README.md) — study state-space dynamics, eigenvalues, and numerical integration.
@@ -24,6 +25,7 @@ The first three projects assume Y1-01 power-system foundations and basic Python.
 - DC power flow is lossless and does not solve voltage magnitude or reactive-power feasibility.
 - The radial DER screen is a first-order balanced approximation, not AC hosting capacity.
 - The Newton-Raphson lab is balanced positive-sequence AC; it measures the screen's error on a matched feeder but is still not a utility model.
+- The DER interconnection screens use synthetic thresholds and a bolted three-phase fault model; they show how screens interact, not any utility's criteria or a protection study.
 - The OpenDSS benchmark is AC-capable and unbalanced, but a benchmark feeder is not a utility model.
 - Flexible export envelopes are synthetic operating constraints, not approved tariffs or protection settings.
 - Reliability and network-flow outputs are not PJM/utility reliability metrics or N-1 security certification.

@@ -40,6 +40,7 @@ jobs:
       matrix:
         project:
           - projects/energy-economics/merit-order-dispatch
+          - projects/energy-economics/market-design-sequence
           - projects/energy-economics/energy-reserve-cooptimization
           - projects/energy-economics/storage-arbitrage
           - projects/energy-economics/non-exporting-btm-storage
@@ -52,6 +53,7 @@ jobs:
           - projects/power-systems/three-bus-dc-power-flow
           - projects/power-systems/three-bus-dc-opf
           - projects/power-systems/ac-power-flow-newton
+          - projects/power-systems/der-interconnection-screens
           - projects/power-systems/radial-der-hosting-capacity
           - projects/power-systems/flexible-interconnection
           - projects/power-systems/frequency-response-dynamics
@@ -92,6 +94,8 @@ jobs:
             python unit_commitment.py --output-json /tmp/unit-commitment-example.json
           elif [ -f utility_regulation.py ]; then
             python utility_regulation.py --output-json /tmp/utility-regulation-example.json
+          elif [ -f market_design.py ]; then
+            python run.py --output-dir /tmp/market-design-sequence
           elif [ -f dispatch.py ]; then
             python dispatch.py
           elif [ -f btm_storage.py ]; then
@@ -104,6 +108,8 @@ jobs:
           elif [ -f feeder.py ]; then
             python feeder.py --output-dir /tmp/radial-feeder-results
             python -m py_compile benchmarks/ieee13-opendss/run_benchmark.py benchmarks/ieee13-opendss/compare_scenarios.py benchmarks/ieee13-opendss/test_compare_scenarios.py
+          elif [ -f screens.py ]; then
+            python run.py --step-kw 50 --output-dir /tmp/der-interconnection-screens
           elif [ -f flexible_interconnection.py ]; then
             python flexible_interconnection.py --output-dir /tmp/flexible-interconnection-results
           elif [ -f frequency_response.py ]; then

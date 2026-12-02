@@ -186,6 +186,7 @@ nav:
           - Two-node congestion: projects/power-systems/two-node-congestion/README.md
           - Radial DER hosting capacity: projects/power-systems/radial-der-hosting-capacity/README.md
           - AC power flow (Newton-Raphson): projects/power-systems/ac-power-flow-newton/README.md
+          - DER interconnection screens: projects/power-systems/der-interconnection-screens/README.md
           - Flexible interconnection: projects/power-systems/flexible-interconnection/README.md
           - Frequency response dynamics: projects/power-systems/frequency-response-dynamics/README.md
           - Stochastic resource adequacy: projects/power-systems/stochastic-adequacy/README.md
@@ -194,6 +195,7 @@ nav:
       - Energy economics:
           - Learning path: projects/energy-economics/README.md
           - Merit-order dispatch: projects/energy-economics/merit-order-dispatch/README.md
+          - Market-design sequence: projects/energy-economics/market-design-sequence/README.md
           - Energy and reserve co-optimization: projects/energy-economics/energy-reserve-cooptimization/README.md
           - Battery arbitrage: projects/energy-economics/storage-arbitrage/README.md
           - Non-exporting BTM storage: projects/energy-economics/non-exporting-btm-storage/README.md

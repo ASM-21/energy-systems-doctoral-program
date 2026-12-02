@@ -2,6 +2,7 @@ PYTHON ?= python
 
 PROJECTS := \
 	projects/energy-economics/merit-order-dispatch \
+	projects/energy-economics/market-design-sequence \
 	projects/energy-economics/energy-reserve-cooptimization \
 	projects/energy-economics/storage-arbitrage \
 	projects/energy-economics/non-exporting-btm-storage \
@@ -11,6 +12,7 @@ PROJECTS := \
 	projects/power-systems/two-node-congestion \
 	projects/power-systems/three-bus-dc-power-flow \
 	projects/power-systems/ac-power-flow-newton \
+	projects/power-systems/der-interconnection-screens \
 	projects/power-systems/radial-der-hosting-capacity \
 	projects/power-systems/flexible-interconnection \
 	projects/power-systems/frequency-response-dynamics \

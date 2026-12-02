@@ -59,8 +59,9 @@ Textbooks are the main conceptual references. University course pages are benchm
 | LAB2 | [Battery arbitrage and intertemporal optimization](../../../projects/energy-economics/storage-arbitrage/README.md) | 3 | Storage schedule and degradation |
 | LAB3 | [Non-exporting BTM storage optimization](../../../projects/energy-economics/non-exporting-btm-storage/README.md) | 3 | Customer-side constraints and tariff incentives |
 | COURSE | Economic analysis and self-assessment | 14 | Integrated written and computational analysis |
+| EXT1 | [Market-design sequence](../../../projects/energy-economics/market-design-sequence/README.md) | 6 | Optional extension, outside the 35-hour total: LAB1 extended to carbon pass-through, DR payment, scarcity pricing, storage and congestion |
 
-Total planned effort: **35 hours**. The course tracker is the source for this planning baseline.
+Total planned effort: **35 hours**. The course tracker is the source for this planning baseline. Optional extensions are not included.
 
 ## Assessment structure
 

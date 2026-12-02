@@ -5,6 +5,18 @@
 - Tests and CI use a seeded synthetic panel with a known causal elasticity (-0.150) and a hand-made API-shaped fixture, with no network access. On the synthetic panel the year-FE estimate is -0.401 and the two-way FE estimate is -0.221, so the lab shows precise associations that are not the elasticity. No real EIA results are reported yet.
 - Added the lab to CI, the Makefile, site navigation, project indexes and Y1-04 as an optional extension outside the 40-hour total. Addresses issue #4.
 
+## 2026-12-01 - Y1-02 market-design sequence
+
+- Added a tested lab that extends the Y1-02 single-node dispatch LP one feature at a time: carbon pass-through (equal to the marginal unit's emissions rate, 0.10 then 0.90 USD/MWh per USD/t), demand response in the clearing (full-LMP payment with a 45 USD/MWh retail rate over-reduces by 100 MW and loses 3,000 USD/h; LMP minus retail rate restores the efficient result), and energy/reserve co-optimization with an ORDC over 365 representative days.
+- Step 3 compares energy-only, fixed-requirement and ORDC designs: the peaker's missing money is 80,000, 32,400 and 12,163 USD/MW-yr, and consumer totals are identical once a capacity price closes the gap, with the derivation and the sensitivity cases that break the equivalence. Storage cleared inside the market cuts the peak-day price from 3,819 to 122 USD/MWh and earns about one forty-second of the price-taker estimate; a two-zone case makes carbon pass-through and congestion rent locational.
+- The merit-order-dispatch lab stays the verified benchmark: its four README cases are re-solved with its own code and reproduced exactly. 47 tests check hand-worked cases, LMPs against finite differences, KKT identities, and revenue reconciliation. Added to CI, the Makefile, site navigation, project indexes and Y1-02 as an optional extension outside the 35-hour total. Addresses issue #2; Y1-02 completion status is unchanged.
+
+## 2026-12-01: Y1-01 DER interconnection screens beyond voltage and thermal
+
+- Added a tested lab that runs four distribution DER screens on the radial lab's synthetic feeder with the merged Newton-Raphson solver: three-phase fault contribution (inverter at 1.2 or 1.1 times rated current versus a synchronous machine, 10% threshold, breaker desensitization and lateral back-feed), rapid voltage change on sudden loss of full output against 3% and 5% limits, the 15%-of-peak and 100%-of-minimum-load screens against the AC reverse-flow onset, and the IEEE 1547-2018 Category B default volt-var curve solved inside the AC power flow by a damped fixed-point iteration with a hand-checked loop gain.
+- Results: a 500 kVA synchronous DER fails the 10% fault screen on the 4.16 kV base (34% of PCC fault current) while an inverter passes (8%); the 3% RVC limit binds at 270 kW on that base at minimum load, well below the 540 kW steady-state limit; the 15% rule admits reverse flow whenever minimum load is below 15% of peak; volt-var recovers 110 kW of voltage-limited capacity at 4.16 kV but lowers thermal headroom and does nothing at 12.47 kV.
+- Added the lab to CI, the Makefile, site navigation, project indexes and Y1-01 as optional extension EXT2 outside the 42-hour total. Y1-01 completion status is unchanged.
+
 ## 2026-11-30 — Y1-01 AC power flow and matched check of the radial screen
 
 - Added a tested Newton-Raphson AC power-flow lab (polar Jacobian, PV/PQ/slack buses, pi-equivalent branches) with a Gauss-Seidel cross-check and a DC comparison on a synthetic three-bus case.
