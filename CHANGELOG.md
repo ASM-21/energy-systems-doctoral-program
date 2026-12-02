@@ -1,3 +1,10 @@
+## 2026-12-01: Y1-04 EIA state residential panel lab
+
+- Added a tested end-to-end econometrics lab on a state-year panel of residential electricity use and average price: scripted EIA Open Data API v2 acquisition (key read from `EIA_API_KEY`, raw pages cached with SHA-256 manifest, never committed), a parser that drops national and census-division aggregates and keeps missing values missing, and a data audit run before any model.
+- Estimates pooled, year fixed-effects (main associational estimand) and two-way fixed-effects OLS with conventional, HC3 and state-clustered standard errors, plus Breusch-Pagan, RESET, Jarque-Bera, residual autocorrelation, influence, leave-one-state-out, weighting and split-period checks, and state-grouped cross-validation.
+- Tests and CI use a seeded synthetic panel with a known causal elasticity (-0.150) and a hand-made API-shaped fixture, with no network access. On the synthetic panel the year-FE estimate is -0.401 and the two-way FE estimate is -0.221, so the lab shows precise associations that are not the elasticity. No real EIA results are reported yet.
+- Added the lab to CI, the Makefile, site navigation, project indexes and Y1-04 as an optional extension outside the 40-hour total. Addresses issue #4.
+
 ## 2026-12-01 - Y1-02 market-design sequence
 
 - Added a tested lab that extends the Y1-02 single-node dispatch LP one feature at a time: carbon pass-through (equal to the marginal unit's emissions rate, 0.10 then 0.90 USD/MWh per USD/t), demand response in the clearing (full-LMP payment with a 45 USD/MWh retail rate over-reduces by 100 MW and loses 3,000 USD/h; LMP minus retail rate restores the efficient result), and energy/reserve co-optimization with an ORDC over 365 representative days.

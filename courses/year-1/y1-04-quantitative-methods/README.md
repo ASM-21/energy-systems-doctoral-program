@@ -53,6 +53,7 @@ By the end, the learner should be able to:
 | LAB1 | [OLS and robust inference](../../../projects/econometrics/ols-energy-demand/README.md) | 4 | Reproducible regression workflow |
 | LAB2 | [EIA-861 data audit and reproducible pipeline](../../../research/data-pipelines/eia861/README.md) | 5 | Source ingestion, schema, identity, coverage |
 | COURSE | Empirical analysis and self-assessment | 21 | Integrated final project |
+| EXT1 | [EIA state residential electricity panel](../../../projects/econometrics/eia-state-residential-panel/README.md) | 5 | Optional extension, outside the 40-hour total: end-to-end public-data workflow and a worked template for the final project |
 
 Total planned effort: **40 hours**. The course tracker is the planning baseline.
 

@@ -205,6 +205,7 @@ nav:
       - Econometrics:
           - Learning path: projects/econometrics/README.md
           - OLS and robust inference: projects/econometrics/ols-energy-demand/README.md
+          - EIA state residential panel: projects/econometrics/eia-state-residential-panel/README.md
           - Randomized experiments: projects/econometrics/randomized-experiments/README.md
           - Difference-in-differences: projects/econometrics/difference-in-differences/README.md
           - Synthetic control: projects/econometrics/synthetic-control/README.md

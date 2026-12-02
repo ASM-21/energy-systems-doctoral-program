@@ -44,6 +44,7 @@ Use the [computational project template](project-template.md) for new or substan
 - [Network-flow and resilience screen](power-systems/network-flow-resilience/README.md) — Edmonds-Karp maximum flow, minimum-cut certificates, and capacity-aware contingency screening
 - [IEEE 13-node OpenDSS benchmark](power-systems/radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md) — AC-capable, unbalanced three-phase benchmark with PV scenario comparisons
 - [OLS and robust inference](econometrics/ols-energy-demand/README.md) — reproducible synthetic regression workflow
+- [EIA state residential electricity panel](econometrics/eia-state-residential-panel/README.md): scripted EIA API v2 acquisition with a synthetic fallback, state-year data audit, year and two-way fixed-effects OLS with state-clustered inference, diagnostics, grouped cross-validation, and a known-truth check that separates association from elasticity
 - [Competing-risks survival analysis](econometrics/competing-risks-survival/README.md) — Kaplan-Meier net risk, Aalen-Johansen cumulative incidence, censoring, and interconnection outcome design
 - [Randomized experiments and power](econometrics/randomized-experiments/README.md) — complete randomization, ITT, Neyman standard errors, randomization inference, MDE, and cluster design effects
 - [Difference-in-differences and staggered adoption](econometrics/difference-in-differences/README.md) — 2×2 DID, cohort-time ATT, never-treated controls, and heterogeneous treatment effects
