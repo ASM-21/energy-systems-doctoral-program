@@ -10,7 +10,7 @@
 | reporting_year | integer | PUC reporting-year label | Not calendar year; use period_start/end |
 | period_start | date | First day of reporting period | June 1 |
 | period_end | date | Last day of reporting period | May 31 |
-| edc | category | EDC service territory label | Do not assume direct equivalence to EIA utility IDs |
+| edc | category | Generic EDC code, EDC-01 to EDC-11, numbered by 2023 total requests | Names replaced; counts unchanged. Do not assume direct equivalence to EIA utility IDs |
 | level1_requests | count | Requests assigned to Level 1 in report | Review-level classification; not approvals |
 | level2_requests | count | Requests assigned to Level 2 | Aggregate total; no size split in 2023–2024 |
 | level2_lt500kw_requests | count | Level 2 requests below 500 kW | Reported in 2025 only |
@@ -39,7 +39,7 @@
 ## Derived fields
 
 - **EDC request share:** EDC total requests divided by the sum of EDC total requests in the same reporting year.
-- **PPL rank:** descending rank by EDC total request count; ties would require an explicit tie rule.
+- **EDC-01 rank:** descending rank by EDC total request count; ties would require an explicit tie rule.
 - **Request-count HHI:** (10{,}000\sum_i s_i^2), where (s_i) is EDC i's share of statewide request counts. This is not a product-market HHI.
 - **Top-three share:** sum of the three largest EDC request counts divided by statewide requests.
 - **Year-over-year change:** current EDC request count divided by its prior reporting-year count, minus one.

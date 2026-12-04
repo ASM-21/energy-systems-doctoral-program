@@ -6,21 +6,21 @@ This is an open-ended synthesis project. There is no unique numerical optimizati
 
 The source panel has 33 observations: 11 EDCs in each of 2023, 2024, and 2025. Review-level counts reconcile to each EDC's total, and statewide totals reconcile as follows:
 
-| Reporting year | Statewide requests | PPL requests | PPL share | PPL rank | Request-count HHI | Top-three share |
+| Reporting year | Statewide requests | EDC-01 requests | EDC-01 share | EDC-01 rank | Request-count HHI | Top-three share |
 |---|---:|---:|---:|---:|---:|---:|
 | 2023 | 19,202 | 7,567 | 39.41% | 1 | 2,487.17 | 76.68% |
 | 2024 | 18,582 | 7,519 | 40.46% | 1 | 2,496.32 | 77.13% |
 | 2025 | 20,202 | 6,844 | 33.88% | 1 | 2,072.92 | 70.68% |
 
-PPL request counts changed by approximately -0.63% from 2023 to 2024, -8.98% from 2024 to 2025, and -9.55% from 2023 to 2025. These are changes in reported request counts, not changes in processing time, approval probability, installed DER, or utility performance.
+EDC-01 request counts changed by approximately -0.63% from 2023 to 2024, -8.98% from 2024 to 2025, and -9.55% from 2023 to 2025. These are changes in reported request counts, not changes in processing time, approval probability, installed DER, or utility performance.
 
-The 2025 large-request split reports 135 PPL Level 2 requests at or above 500 kW out of 196 statewide (68.88%) and 411 PPL Level 3 requests at or above 500 kW out of 954 statewide (43.08%). Do not compare these size-band counts to 2023–2024 because the report does not provide the same split for those years.
+The 2025 large-request split reports 135 EDC-01 Level 2 requests at or above 500 kW out of 196 statewide (68.88%) and 411 EDC-01 Level 3 requests at or above 500 kW out of 954 statewide (43.08%). Do not compare these size-band counts to 2023–2024 because the report does not provide the same split for those years.
 
 The HHI is calculated as (10{,}000\sum_i s_i^2), where (s_i) is EDC i's share of statewide request counts. It describes concentration of applications across service territories. It is not an HHI for retail electricity sales, generation ownership, or a product market. Service-territory population, load, customer count, installed DER, and reporting practices are not controlled.
 
 ## Part B. Identification
 
-The 2023–2025 panel ends May 31, 2025. It predates the January 2026 Rule 12 applicability/implementation milestones discussed in the casebook. Therefore, the panel contains no post-treatment observations for that change. It also contains no linked application-level receipt and completion dates, project outcomes, or treatment eligibility flags. No treatment effect is identified.
+The 2023–2025 panel ends May 31, 2025. It predates the January 2026 applicability and implementation milestones of EDC-01's revised DER interconnection rule. Therefore, the panel contains no post-treatment observations for that change. It also contains no linked application-level receipt and completion dates, project outcomes, or treatment eligibility flags. No treatment effect is identified.
 
 A plausible future estimand is the difference in restricted mean time from complete application to permission-to-operate over a pre-specified horizon among applications eligible under the new process, relative to a defensible counterfactual. Withdrawals and denials should be handled as competing events or explicitly modeled outcomes, not silently treated as independent censoring. Applications still open at the data cutoff are right-censored.
 

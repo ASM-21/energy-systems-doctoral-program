@@ -1,3 +1,9 @@
+## 2026-12-04: Generic utility labels
+
+- Replaced utility names with generic labels across course problem sets, worked solutions, labs, the capstone and resources. The focal utility is EDC-01; the capstone's 11 EDCs are EDC-01 to EDC-11, numbered by 2023 request count. Every count, share, rank and test value is unchanged.
+- Renamed the capstone's focal-utility output fields to `focal_edc_*` and added a test that the panel holds only generic codes.
+- Removed tariff links and docket numbers that would name the utility; the problem sets keep the public dates, paragraph numbers and figures they need.
+
 ## 2026-12-04: Utility-specific casebook and pipelines moved out of this repository
 
 - Moved the Pennsylvania DER interconnection casebook, the EIA-861 extraction and audit pipelines, the PJM distribution DER research proposal and their two EIA-861 workflows to a separate private repository. They are no longer published on this site.
@@ -281,7 +287,7 @@
 
 ## 2026-11-22 — Pennsylvania distribution interconnection research capstone
 - Added a reproducible 11-EDC, 2023–2025 PUC request-count analysis using the existing casebook source dataset without duplicating the raw data.
-- Added balanced-panel and statewide reconciliation checks, PPL peer rank/share, request-count concentration, top-three share, year-over-year changes, and the 2025 >=500 kW review-level composition.
+- Added balanced-panel and statewide reconciliation checks, focal-EDC (EDC-01) peer rank/share, request-count concentration, top-three share, year-over-year changes, and the 2025 >=500 kW review-level composition.
 - Added explicit measurement and identification limits: request counts are not outcomes or rates; the request-count HHI is not market power; aggregate annual data do not identify causal effects.
 - Added tests, a standalone CLI, Makefile and CI integration, and the published project index.
 
@@ -340,9 +346,9 @@
 - Validated the corrected EIA-861 Pennsylvania extraction: 249 utility-year rows, 33 EIA IDs, zero duplicate year/ID keys, zero invalid rows, and 17 IDs observed in all 11 years; TPO worksheets and adjustment rows are explicitly excluded and logged.
 - Added annual EIA respondent-frame linkage for 2016–2025 to capture short-form status, ownership, and net-metering schedule participation, with unmatched/duplicate IDs retained as audit findings.
 - Resolved the major FirstEnergy EIA respondent discontinuity against its 2023 Form 10-K: Pennsylvania operating companies consolidated into FE PA effective 2024-01-01. Documented why EIA respondent IDs and legacy PUC service-territory series must not be treated as a one-to-one panel.
-- Added the Pennsylvania PUC 2023–2025 Net-Metering and Interconnection Report as the primary public interconnection-outcome source, including structured request counts for all 11 EDC service territories and detailed PPL metrics.
-- Added reproducible peer-ranking and PPL descriptive scripts with unit tests; all EDC review-level counts reconcile to published statewide totals and PPL ranks first in request volume in all three reporting years.
-- Flagged the PPL 2025 status-table discrepancy: status categories are 357 below submitted requests, and the reported Completed field includes pending-EDC cases. CI tests ensure this issue is exposed rather than silently normalized.
+- Added the Pennsylvania PUC 2023–2025 Net-Metering and Interconnection Report as the primary public interconnection-outcome source, including structured request counts for all 11 EDC service territories and detailed metrics for the focal EDC.
+- Added reproducible peer-ranking and focal-EDC descriptive scripts with unit tests; all EDC review-level counts reconcile to published statewide totals and the focal EDC ranks first in request volume in all three reporting years.
+- Flagged the focal EDC's 2025 status-table discrepancy: status categories are 357 below submitted requests, and the reported Completed field includes pending-EDC cases. CI tests ensure this issue is exposed rather than silently normalized.
 - Added a Y1-03 empirical problem set and worked solutions on PUC interconnection outcomes, stock/flow distinctions, review-level counts, status reconciliation, policy timing, and causal-identification requirements.
 - Identified and documented conflicting Level 3 capacity thresholds in the PUC report and 52 Pa. Code §§ 75.34(3) and 75.39(a); added the relevant code sections to the primary-source register and the assignment.
 - Revised the public-data research design: PUC EDC service territories are the preferred unit for interconnection-process analysis; EIA-861 is complementary for cumulative utility-level adoption and other indicators.
@@ -390,7 +396,7 @@
 - Added a Pennsylvania public-data feasibility memo separating what can be observed from what remains unavailable or requires docket-level retrieval.
 - Updated the Pennsylvania DER casebook with the December 3, 2025 Commission-order milestone and the distinction between a proposed hosting-capacity increase and independently measured feeder headroom.
 - Added analysis of Pennsylvania's proposed Chapter 57 DER aggregation rules, current IRRC status, and a Y1-03 problem set with worked solutions. The materials explicitly distinguish proposed wholesale aggregation rules from distribution interconnection requirements.
-- Added current Pennsylvania hosting-capacity legislative context and refreshed PJM / PPL source verification.
+- Added current Pennsylvania hosting-capacity legislative context and refreshed PJM and utility tariff source verification.
 
 ## 2026-11-20 — Year 1 curriculum and research infrastructure expansion
 

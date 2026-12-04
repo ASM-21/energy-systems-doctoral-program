@@ -32,7 +32,7 @@ python feeder.py --der-bus 4 --sweep-max-kw 3000 --step-kw 100
 python -m unittest discover -s . -p "test_*.py" -v
 ```
 
-The script reads the synthetic feeder from `data/buses.csv` and `data/lines.csv`. It writes a scenario summary and detailed branch results to the requested output directory (default: `outputs/`). All input data are synthetic and chosen for instruction, not calibrated to PPL or any other utility.
+The script reads the synthetic feeder from `data/buses.csv` and `data/lines.csv`. It writes a scenario summary and detailed branch results to the requested output directory (default: `outputs/`). All input data are synthetic and chosen for instruction, not calibrated to any real utility.
 
 ## Required interpretation
 

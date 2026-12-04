@@ -1,7 +1,9 @@
 # Y1-03 Problem Set 3 — Pennsylvania DER Aggregation and Regulatory Boundaries
 
 **Estimated time:** 3–4 hours  
-**Primary sources:** PPL Rule 12 (PUC No. 202, Supplement No. 2); PA PUC NOPR in L-2023-3044115; FERC Order 2222; PJM DER Aggregator Participation Model materials.
+**Primary sources:** EDC-01's DER interconnection tariff rule; PA PUC NOPR in L-2023-3044115; FERC Order 2222; PJM DER Aggregator Participation Model materials.
+
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
 
 The Chapter 57 provisions discussed here are proposed rules, not final law. Your analysis must maintain that distinction throughout.
 
@@ -9,7 +11,7 @@ The Chapter 57 provisions discussed here are proposed rules, not final law. Your
 
 For each action below, identify the principal decision-maker and governing instrument. Explain where responsibilities overlap.
 
-1. A customer applies to physically connect a PV system to a PPL distribution feeder.
+1. A customer applies to physically connect a PV system to an EDC-01 distribution feeder.
 2. A DERA seeks to include the approved PV system in a PJM wholesale aggregation.
 3. PJM evaluates registration and wholesale market eligibility of the DERA.
 4. The distribution utility determines whether a component DER's operation could adversely affect safe and reliable distribution-system operation.
@@ -54,7 +56,7 @@ Write a 1,000–1,500 word memo evaluating whether Pennsylvania's proposed frame
 - cost allocation and ratepayer protection;
 - transparency and administrative burden.
 
-Your memo must identify at least three provisions that are proposed, not final. It must separately discuss PPL Rule 12 and the PPL Second DER Management Plan.
+Your memo must identify at least three provisions that are proposed, not final. It must separately discuss EDC-01's DER interconnection tariff rule and its second DER management plan.
 
 ## Submission
 

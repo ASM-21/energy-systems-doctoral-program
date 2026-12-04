@@ -9,7 +9,7 @@
 
 How much customer-sited PV energy can be utilized under different export arrangements when feeder export headroom varies over the day? Compare a fixed export cap, a pre-agreed scheduled cap, a dynamic operating envelope, and a hypothetical physical upgrade. Four arrangements are compared with a behind-the-meter battery, and a fifth fixed-cap reference is run without a battery.
 
-This lab follows the terminology in DOE's July 2024 Flexible DER & EV Connections paper: a **dynamic operating envelope** is a time-varying upper/lower import/export bound at a point of interconnection; **flexible interconnection** is a control arrangement that enables a DER to operate within those bounds. This model represents the export-envelope constraint and the customer's optimized response. It does not model the utility/customer control architecture, forecast production, or communication protocol. It is not an actual PPL tariff or a utility-grade hosting-capacity analysis. All profiles and costs are synthetic.
+This lab follows the terminology in DOE's July 2024 Flexible DER & EV Connections paper: a **dynamic operating envelope** is a time-varying upper/lower import/export bound at a point of interconnection; **flexible interconnection** is a control arrangement that enables a DER to operate within those bounds. This model represents the export-envelope constraint and the customer's optimized response. It does not model the utility/customer control architecture, forecast production, or communication protocol. It is not an actual utility tariff or a utility-grade hosting-capacity analysis. All profiles and costs are synthetic.
 
 ## Scenarios
 
@@ -30,7 +30,7 @@ For each hour t:
     export[t] <= export_envelope[t]
     0 <= SOC[t] <= energy_capacity
 
-The objective minimizes assumed retail import cost, minus export revenue, plus battery throughput degradation cost. These prices are pedagogical assumptions, not PPL rates or a social-welfare objective. The model does not allow grid charging.
+The objective minimizes assumed retail import cost, minus export revenue, plus battery throughput degradation cost. These prices are pedagogical assumptions, not actual utility rates or a social-welfare objective. The model does not allow grid charging.
 
 The dynamic export envelope is:
 

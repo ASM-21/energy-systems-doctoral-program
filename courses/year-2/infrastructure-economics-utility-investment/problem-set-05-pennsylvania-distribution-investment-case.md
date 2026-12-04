@@ -4,7 +4,7 @@
 **Suggested effort:** 5–7 hours  
 **Prerequisites:** Problem Sets 1–4; Y1-01 power systems, Y1-03 regulatory institutions, and basic empirical data handling
 
-This is a public-record case study. Do not use employer systems, internal work products, customer records, nonpublic planning data, or confidential information. Select a Pennsylvania electric distribution utility and a public distribution investment or rate proceeding. PPL Electric Utilities may be selected, but the assignment does not assume that any particular utility proposal is prudent or that interconnection volume proves a need for a specific capital project.
+This is a public-record case study. Do not use employer systems, internal work products, customer records, nonpublic planning data, or confidential information. Select a Pennsylvania electric distribution utility and a public distribution investment or rate proceeding. Any Pennsylvania EDC may be selected, but the assignment does not assume that any particular utility proposal is prudent or that interconnection volume proves a need for a specific capital project.
 
 ## Case context and evidence boundary
 

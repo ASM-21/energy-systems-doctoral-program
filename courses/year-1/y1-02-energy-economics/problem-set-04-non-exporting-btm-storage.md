@@ -4,6 +4,8 @@
 **Computational lab:** [Non-exporting BTM storage optimization](../../../projects/energy-economics/non-exporting-btm-storage/README.md)  
 **Data:** Synthetic 24-hour load, PV, and import-price profile
 
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
+
 ## Problem 1 — Energy balance and no-export constraint
 
 Run the baseline with no battery and then with the default 80 kW / 160 kWh battery. Verify the interval energy balance and show that grid import is never negative. Explain the economic role of PV curtailment when PV production exceeds onsite load and the battery cannot absorb all surplus.
@@ -22,7 +24,7 @@ Compare 90%, 95%, and 98% charge/discharge efficiencies. Then compare degradatio
 
 ## Problem 5 — Interconnection and policy memo
 
-Write a 750–1,000 word memo explaining what a utility would need to verify before approving a non-exporting BTM battery. Address export-limiting controls, inadvertent export, fail-safe behavior, metering, protection, communications loss, commissioning, inverter standards, and the difference between a policy review and an interconnection approval. Use the Pennsylvania casebook's settlement paragraph 124 and PPL's Energy Storage Interconnection Policy as sources. Appendix D cross-references this commitment as paragraph 123; the operative settlement body labels it paragraph 124.
+Write a 750–1,000 word memo explaining what a utility would need to verify before approving a non-exporting BTM battery. Address export-limiting controls, inadvertent export, fail-safe behavior, metering, protection, communications loss, commissioning, inverter standards, and the difference between a policy review and an interconnection approval. Use the settlement paragraph 124 from Y1-03 Problem Set 4 and EDC-01's energy storage interconnection guidance as sources. Appendix D cross-references this commitment as paragraph 123; the operative settlement body labels it paragraph 124.
 
 ## Deliverables
 

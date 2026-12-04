@@ -1,7 +1,7 @@
 """Reproducible descriptive analysis of Pennsylvania EDC DER interconnection counts.
 
 Reads the 2023-2025 PA PUC peer panel maintained in the casebook. Computes
-EDC request shares, PPL rank, request-count concentration, year-over-year
+EDC request shares, the focal EDC's rank, request-count concentration, year-over-year
 changes, and the 2025 >=500 kW review-level composition. It does not estimate
 approval rates, project-level processing times, or causal effects.
 """
@@ -16,6 +16,9 @@ from typing import Iterable
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_INPUT = Path(__file__).resolve().parent / "pa_edc_interconnection_2023_2025.csv"
+# EDCs carry generic codes EDC-01 to EDC-11, numbered by 2023 request volume.
+# The focal EDC is the territory the course problem sets follow.
+FOCAL_EDC = "EDC-01"
 
 
 def load_panel(path: Path) -> list[dict]:
@@ -105,8 +108,8 @@ def validate_panel(rows: Iterable[dict]) -> list[dict]:
                 raise ValueError(f"Pre-2025 size bands must remain unavailable for {key}")
 
     expected_edcs = edcs_by_year[2023]
-    if len(expected_edcs) != 11 or "PPL" not in expected_edcs:
-        raise ValueError("Expected the 11-EDC panel including PPL")
+    if len(expected_edcs) != 11 or FOCAL_EDC not in expected_edcs:
+        raise ValueError(f"Expected the 11-EDC panel including {FOCAL_EDC}")
     for year, edcs in edcs_by_year.items():
         if edcs != expected_edcs:
             raise ValueError(f"EDC coverage changes in {year}; panel is not balanced")
@@ -129,14 +132,14 @@ def analyze(rows: Iterable[dict]) -> dict:
     annual = []
     panel = []
     prior_by_edc = {}
-    ppl_baseline = next(_integer(row, "total_requests") for row in records
-                        if int(row["reporting_year"]) == years[0] and row["edc"] == "PPL")
+    focal_edc_baseline = next(_integer(row, "total_requests") for row in records
+                        if int(row["reporting_year"]) == years[0] and row["edc"] == FOCAL_EDC)
 
     for year in years:
         cohort = [row for row in records if int(row["reporting_year"]) == year]
         total = sum(_integer(row, "total_requests") for row in cohort)
         ranked = sorted(cohort, key=lambda row: _integer(row, "total_requests"), reverse=True)
-        ppl = next(row for row in cohort if row["edc"] == "PPL")
+        focal = next(row for row in cohort if row["edc"] == FOCAL_EDC)
         shares = [_integer(row, "total_requests") / total for row in cohort]
         hhi = 10000.0 * sum(share ** 2 for share in shares)
         top_three_share = 100.0 * sum(
@@ -147,10 +150,10 @@ def analyze(rows: Iterable[dict]) -> dict:
             "reporting_year": year,
             "edc_count": len(cohort),
             "statewide_requests": total,
-            "ppl_requests": _integer(ppl, "total_requests"),
-            "ppl_rank": next(i for i, row in enumerate(ranked, 1) if row["edc"] == "PPL"),
-            "ppl_request_share_pct": round(_integer(ppl, "total_requests") / total * 100, 2),
-            "ppl_change_from_2023_pct": round((_integer(ppl, "total_requests") / ppl_baseline - 1) * 100, 2),
+            "focal_edc_requests": _integer(focal, "total_requests"),
+            "focal_edc_rank": next(i for i, row in enumerate(ranked, 1) if row["edc"] == FOCAL_EDC),
+            "focal_edc_request_share_pct": round(_integer(focal, "total_requests") / total * 100, 2),
+            "focal_edc_change_from_2023_pct": round((_integer(focal, "total_requests") / focal_edc_baseline - 1) * 100, 2),
             "request_count_hhi": round(hhi, 2),
             "top_three_edc_request_share_pct": round(top_three_share, 2),
         })
@@ -177,11 +180,11 @@ def analyze(rows: Iterable[dict]) -> dict:
             prior_by_edc[edc] = count
 
     latest = [row for row in records if int(row["reporting_year"]) == 2025]
-    ppl_latest = next(row for row in latest if row["edc"] == "PPL")
+    focal_edc_latest = next(row for row in latest if row["edc"] == FOCAL_EDC)
     statewide_l2_ge500 = sum(_integer(row, "level2_ge500kw_requests") for row in latest)
     statewide_l3_ge500 = sum(_integer(row, "level3_ge500kw_requests") for row in latest)
-    ppl_l2_ge500 = _integer(ppl_latest, "level2_ge500kw_requests")
-    ppl_l3_ge500 = _integer(ppl_latest, "level3_ge500kw_requests")
+    focal_edc_l2_ge500 = _integer(focal_edc_latest, "level2_ge500kw_requests")
+    focal_edc_l3_ge500 = _integer(focal_edc_latest, "level3_ge500kw_requests")
 
     return {
         "title": "Pennsylvania EDC DER interconnection request-count analysis",
@@ -190,13 +193,13 @@ def analyze(rows: Iterable[dict]) -> dict:
         "reporting_year_definition": "June 1 through May 31",
         "annual_summary": annual,
         "edc_year_panel": panel,
-        "ppl_2025_large_request_composition": {
-            "level2_ge500kw_requests": ppl_l2_ge500,
+        "focal_edc_2025_large_request_composition": {
+            "level2_ge500kw_requests": focal_edc_l2_ge500,
             "statewide_level2_ge500kw_requests": statewide_l2_ge500,
-            "ppl_level2_share_pct": round(ppl_l2_ge500 / statewide_l2_ge500 * 100, 2),
-            "level3_ge500kw_requests": ppl_l3_ge500,
+            "focal_edc_level2_share_pct": round(focal_edc_l2_ge500 / statewide_l2_ge500 * 100, 2),
+            "level3_ge500kw_requests": focal_edc_l3_ge500,
             "statewide_level3_ge500kw_requests": statewide_l3_ge500,
-            "ppl_level3_share_pct": round(ppl_l3_ge500 / statewide_l3_ge500 * 100, 2),
+            "focal_edc_level3_share_pct": round(focal_edc_l3_ge500 / statewide_l3_ge500 * 100, 2),
         },
         "interpretation_limits": [
             "The HHI is concentration of reported request counts across EDC territories, not a market-power measure.",
@@ -226,6 +229,7 @@ def build_provenance(input_path: Path) -> dict:
         "unit_of_analysis": "EDC service territory by PUC reporting year",
         "transformations": [
             "Structured transcription of PUC EDC-level request-count tables into one row per EDC and reporting year.",
+            "EDC names are replaced with generic codes EDC-01 to EDC-11, numbered by 2023 total request count; counts are unchanged.",
             "Blank size-band cells in 2023-2024 are retained as unavailable and are treated as zero only in arithmetic that explicitly sums reported count fields.",
             "Review-level counts are reconciled to each EDC total and statewide totals are reconciled to the PUC report.",
             "Shares, ranks, HHI, top-three share, and year-over-year changes are derived by this script.",
