@@ -83,7 +83,7 @@ The Pennsylvania distribution investment case is now specified with a detailed e
 
 ## Research and practical relevance
 
-The course's applied work should use public commission dockets, utility annual reports, FERC Form 1, EIA data, tariff sheets, and publicly available planning documents. A Pennsylvania case may examine how distribution investment is proposed, reviewed, allocated, and recovered, but must distinguish PPL's public filings from internal utility information. Never use confidential customer, operational, or employer data.
+The course's applied work should use public commission dockets, utility annual reports, FERC Form 1, EIA data, tariff sheets, and publicly available planning documents. A Pennsylvania case may examine how distribution investment is proposed, reviewed, allocated, and recovered, but must distinguish a utility's public filings from internal utility information. Never use confidential customer, operational, or employer data.
 
 ## Computational and empirical work
 

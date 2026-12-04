@@ -5,6 +5,8 @@
 **Prerequisites:** Problem Sets 1–8 and introductory econometrics  
 **Case:** Pennsylvania distribution DER interconnection, public PUC data, and a prospective utility-planning decision
 
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
+
 ## Purpose
 
 This is the synthesis assessment for the advanced mathematical sequence. It requires the learner to connect graph theory, constrained optimization, uncertainty, numerical analysis, empirical measurement, institutional design, and economic interpretation.
@@ -18,10 +20,10 @@ The assignment is deliberately designed around what the data can and cannot supp
 1. Verify the panel dimensions, unique EDC-year keys, review-level totals, and statewide reconciliation for each year.
 2. Calculate for each reporting year:
    - statewide requests;
-   - PPL request count, rank, and statewide request share;
+   - EDC-01 request count, rank, and statewide request share;
    - top-three EDC request share;
    - HHI of EDC request-count shares, using the conventional 0–10,000 arithmetic but explicitly labeling it as an application-count concentration statistic.
-3. Calculate the PPL year-over-year request-count changes and the 2023–2025 percentage change.
+3. Calculate the EDC-01 year-over-year request-count changes and the 2023–2025 percentage change.
 4. Explain why the HHI is not a retail-market concentration measure and why request counts should not be interpreted as utility performance without exposure denominators and application outcomes.
 5. Identify at least five data fields that would be required to calculate a defensible time-to-decision measure.
 

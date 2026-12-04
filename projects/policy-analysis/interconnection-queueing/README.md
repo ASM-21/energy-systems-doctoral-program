@@ -1,7 +1,7 @@
 # Queueing Theory for DER Interconnection Review Capacity
 
 **Purpose:** Teach queueing theory, capacity utilization, waiting-time nonlinearities, and staffing trade-offs.  
-**Status:** Synthetic analytical and simulation lab, not an empirical model of PPL or any Pennsylvania EDC.  
+**Status:** Synthetic analytical and simulation lab, not an empirical model of any Pennsylvania EDC.  
 **Dependencies:** Python standard library only.
 
 ## Research question

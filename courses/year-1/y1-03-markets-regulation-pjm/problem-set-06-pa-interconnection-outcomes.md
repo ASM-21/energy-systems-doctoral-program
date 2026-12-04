@@ -5,6 +5,8 @@
 **Data:** Pennsylvania PUC, *Net-Metering and Interconnection Report 2023–2025*; structured extracts linked below.  
 **Research boundary:** Public-source analysis only. Do not use employer-confidential procedures, internal queue records, customer data, or nonpublic work product.
 
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
+
 ## Learning objectives
 
 By completing this assignment, you should be able to:
@@ -24,21 +26,21 @@ By completing this assignment, you should be able to:
 
 The report's reporting year runs from June 1 through May 31. The 2025 reporting year therefore covers June 1, 2024 through May 31, 2025.
 
-## Part A — Reconstruct the PPL request series
+## Part A — Reconstruct the EDC-01 request series
 
-Using Tables 4A–4C, produce a table with PPL request counts by review level for 2023, 2024, and 2025. Confirm that the review-level counts sum to the reported PPL total in each year.
+Using Tables 4A–4C, produce a table with EDC-01 request counts by review level for 2023, 2024, and 2025. Confirm that the review-level counts sum to the reported EDC-01 total in each year.
 
-1. Calculate the percentage change in PPL total requests from 2023 to 2025.
-2. Calculate PPL's share of statewide requests in each reporting year.
-3. Rank PPL among the 11 EDC service territories by total request volume for each year.
+1. Calculate the percentage change in EDC-01 total requests from 2023 to 2025.
+2. Calculate EDC-01's share of statewide requests in each reporting year.
+3. Rank EDC-01 among the 11 EDC service territories by total request volume for each year.
 4. Explain why the annual request count is a flow measure, while customer-generators and interconnected nameplate capacity are stock measures.
 
 ## Part B — Compare the 2025 large-project request mix
 
-The 2025 report splits Levels 2–4 at 500 kW. For PPL, calculate:
+The 2025 report splits Levels 2–4 at 500 kW. For EDC-01, calculate:
 1. The share of statewide Level 2 requests at or above 500 kW.
 2. The share of statewide Level 3 requests at or above 500 kW.
-3. The share of PPL's total requests represented by its Level 3 requests at or above 500 kW.
+3. The share of EDC-01's total requests represented by its Level 3 requests at or above 500 kW.
 
 Explain why the 2025 size-band split cannot be backfilled into the 2023–2024 tables without source-level data. Also explain why a request that moves between review levels should not be treated as a fixed project characteristic.
 
@@ -46,7 +48,7 @@ Explain why the 2025 size-band split cannot be backfilled into the 2023–2024 t
 
 ## Part C — Interpret stocks, flows, and approval times
 
-For PPL, calculate the 2023–2025 percentage change in:
+For EDC-01, calculate the 2023–2025 percentage change in:
 - customer-generators;
 - total interconnected nameplate capacity;
 - annual interconnection requests.
@@ -59,7 +61,7 @@ Then examine the reported mean Level 1 approval time (1, 1, and 10 days in 2023,
 
 ## Part D — Audit the 2025 status table
 
-For the 2025 PPL row, the report lists:
+For the 2025 EDC-01 row, the report lists:
 - submitted: 6,844;
 - reported completed: 6,487;
 - approved: 5,043;
@@ -78,12 +80,12 @@ Do not impute the difference or silently redefine a status field.
 
 ## Part E — Policy timing and causal identification
 
-PPL Rule 12's new applicability date is January 3, 2026. PPL states that implementation of its Second DER Management Program began January 5, 2026.
+EDC-01's revised DER interconnection tariff rule became applicable on January 3, 2026. EDC-01 states that implementation of its second DER management program began January 5, 2026.
 
 1. Explain why the 2023–2025 PUC report is a pre-implementation baseline for these milestones.
 2. Identify the exposure problem in the next reporting year, June 1, 2025–May 31, 2026.
 3. Propose a credible descriptive follow-up design.
-4. Assess whether the available three-year detailed PUC tables support a causal claim about Rule 12 or DERMS. State the missing identification assumptions and evidence.
+4. Assess whether the available three-year detailed PUC tables support a causal claim about the DER interconnection rule or DERMS. State the missing identification assumptions and evidence.
 
 ## Part F — Design a defensible data request
 
@@ -103,7 +105,7 @@ Explain which fields could be released in aggregated public form without exposin
 
 Submit:
 - one reproducible CSV or notebook with all calculations;
-- two figures (EDC request totals by year; PPL review-level composition);
+- two figures (EDC request totals by year; EDC-01 review-level composition);
 - a 1,000–1,500 word methods memo;
 - a one-page data dictionary and data-quality register.
 

@@ -44,7 +44,7 @@ These templates are scaffolds. Replace every bracketed instruction with evidence
 
 ### 5. Descriptive results (700–900 words)
 - Statewide totals and EDC shares.
-- PPL rank and request-share changes.
+- EDC-01 rank and request-share changes.
 - Request-count HHI and top-three share, with explicit non-market interpretation.
 - Review-level composition and the 2025-only 500 kW split.
 - No approval or completion rates without linked cohorts and denominators.

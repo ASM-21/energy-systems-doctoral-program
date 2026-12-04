@@ -37,7 +37,7 @@ The battery reduces fixed-cap curtailment by 3.158 MWh and grid imports by 1.425
 
 The battery can absorb PV that would otherwise be curtailed during high-output hours and discharge later to serve site load. Cyclic SOC prevents the model from ending the day with free stored energy. The battery cannot charge from the grid. More energy capacity is useful only if there is sufficient charging power, discharge opportunity, export headroom, and temporal spread to use it.
 
-The model's assumed import price, export price, and throughput degradation cost drive customer dispatch. A higher import price tends to increase the value of discharging to serve load; a higher export price can make direct exports more attractive; higher degradation cost discourages cycling. These assumptions do not represent actual PPL tariffs or customer compensation.
+The model's assumed import price, export price, and throughput degradation cost drive customer dispatch. A higher import price tends to increase the value of discharging to serve load; a higher export price can make direct exports more attractive; higher degradation cost discourages cycling. These assumptions do not represent any actual utility's tariffs or customer compensation.
 
 ## Problem 4 — Upgrade versus flexible connection
 

@@ -57,4 +57,4 @@ For each, report the change in the first screened violation and explain the phys
 | Sensitivity analysis | 15% |
 | Model limitations and validation plan | 20% |
 
-Do not use employer or customer data. Do not describe this synthetic feeder as representative of a PPL circuit.
+Do not use employer or customer data. Do not describe this synthetic feeder as representative of a real utility circuit.

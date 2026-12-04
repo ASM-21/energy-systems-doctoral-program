@@ -5,6 +5,8 @@
 **Prerequisites:** Problem Sets 1–2, OLS, fixed effects, potential outcomes  
 **Application:** Utility policy changes and DER interconnection outcomes
 
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
+
 ## Problem 1. Two-group, two-period difference-in-differences
 
 A policy is introduced for one group of utilities between periods 0 and 1. A second group is not exposed during the observation window. The mean outcome is:
@@ -64,7 +66,7 @@ Three utility groups adopt a policy in periods 2, 3, and never, respectively. Tr
 
 ## Problem 6. Application to Pennsylvania DER interconnection
 
-The PUC aggregate panel covers reporting years 2023–2025, ending May 31, 2025. Relevant PPL Rule 12 applicability and DER Management implementation milestones occur in January 2026.
+The PUC aggregate panel covers reporting years 2023–2025, ending May 31, 2025. Relevant EDC-01 DER interconnection rule applicability and DER management implementation milestones occur in January 2026.
 
 1. Explain why the existing panel cannot estimate a post-policy effect.
 2. Identify the minimum additional time periods and outcome measures needed for a difference-in-differences design.

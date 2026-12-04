@@ -4,6 +4,8 @@
 **Companion lab:** [EIA state residential electricity panel](../../../projects/econometrics/eia-state-residential-panel/README.md)  
 **Data source:** [EIA Form 861 annual detailed files](https://www.eia.gov/electricity/data/eia861/)
 
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
+
 This assignment evaluates measurement and identification. It does not assume that a balanced panel exists or that a causal policy effect can be estimated.
 
 ## Problem 1 — Survey architecture and measurement
@@ -26,7 +28,7 @@ Suppose a comparable utility-level PV installation series reports 8,000 installa
 
 ## Problem 3 — Missingness and unbalanced panels
 
-The historical coverage audit finds utility-level PPL observations in only some years and some schedules.
+The historical coverage audit finds utility-level EDC-01 observations in only some years and some schedules.
 
 1. Distinguish missing-at-random, missing-completely-at-random, and missing-not-at-random mechanisms.
 2. Explain why listwise deletion or linear interpolation may be inappropriate.
@@ -35,10 +37,10 @@ The historical coverage audit finds utility-level PPL observations in only some 
 
 ## Problem 4 — Difference-in-differences critique
 
-A researcher proposes estimating the effect of PPL's Second DER Management Plan by comparing PPL's net-metered PV capacity before and after approval with the statewide Pennsylvania series.
+A researcher proposes estimating the effect of EDC-01's second DER management plan by comparing EDC-01's net-metered PV capacity before and after approval with the statewide Pennsylvania series.
 
 1. Define treatment and control in the proposed design.
-2. Explain why a statewide series that includes PPL is not an independent control group.
+2. Explain why a statewide series that includes EDC-01 is not an independent control group.
 3. List the identifying assumptions required for a difference-in-differences interpretation.
 4. Explain why projected hosting-capacity benefits are not a realized treatment outcome.
 5. Propose a better comparison design, or explain why no causal estimate is currently justified.
@@ -46,7 +48,7 @@ A researcher proposes estimating the effect of PPL's Second DER Management Plan 
 ## Problem 5 — Research decision memo
 
 Write a 1,000–1,500 word memo that recommends one of the following:
-- a PPL utility-year descriptive series;
+- a EDC-01 utility-year descriptive series;
 - a multi-utility panel;
 - a state-level comparative descriptive analysis;
 - a qualitative regulatory case study with no quantitative outcome model.

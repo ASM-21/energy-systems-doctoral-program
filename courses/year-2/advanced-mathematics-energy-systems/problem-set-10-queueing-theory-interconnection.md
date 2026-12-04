@@ -96,7 +96,7 @@ Run the [interconnection queueing lab](../../../projects/policy-analysis/interco
 
 ## Submission
 
-Submit the derivations, a compact staffing sensitivity table, a process map, and a 500–700 word methodological critique. Label every numerical example as synthetic. Do not infer actual PPL reviewer staffing, queue times, or service rates from this assignment.
+Submit the derivations, a compact staffing sensitivity table, a process map, and a 500–700 word methodological critique. Label every numerical example as synthetic. Do not infer any actual utility's reviewer staffing, queue times, or service rates from this assignment.
 
 
 ## Problem 9. Service-time variability and the M/G/1 queue

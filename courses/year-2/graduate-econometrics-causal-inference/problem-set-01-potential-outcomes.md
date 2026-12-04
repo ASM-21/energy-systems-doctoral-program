@@ -5,6 +5,8 @@
 **Prerequisites:** OLS, conditional expectation, probability, basic regression  
 **Application:** DER interconnection process evaluation
 
+**Utility label:** EDC-01 is the Pennsylvania EDC with the most DER interconnection requests in each year of the PUC's 2023–2025 Net-Metering and Interconnection Report. This program uses generic labels (EDC-01 to EDC-11) rather than utility names; the underlying public sources are unchanged.
+
 ## Problem 1. Potential outcomes and estimands
 
 Let \(D_i\in\{0,1\}\) denote whether application i is exposed to an expedited interconnection review process. Let \(Y_i(1)\) and \(Y_i(0)\) be potential outcomes, where Y is an indicator for receiving a utility decision (approval or denial, excluding applicant withdrawal) within 90 days of a complete application.
@@ -83,7 +85,7 @@ Two DER applications connect to the same constrained feeder. Approval or export 
 
 Write a 400–600 word memo answering:
 
-“Can the Pennsylvania PUC's 2023–2025 aggregate EDC interconnection panel identify the causal effect of PPL's 2026 Rule 12 / DER Management changes?”
+“Can the Pennsylvania PUC's 2023–2025 aggregate EDC interconnection panel identify the causal effect of EDC-01's 2026 DER interconnection rule and DER management changes?”
 
 Your memo must define the proposed treatment, outcome, unit, timing, and estimand. It must state what the panel can describe, what it cannot identify, and the minimum additional data needed for a credible evaluation.
 

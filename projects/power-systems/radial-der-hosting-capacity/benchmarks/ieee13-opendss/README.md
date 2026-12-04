@@ -2,7 +2,7 @@
 
 This benchmark runs the published IEEE 13-node test feeder using DSS-Python, an open-source Python interface to an OpenDSS-compatible distribution-system simulation engine. It provides a nonlinear, unbalanced three-phase benchmark for the curriculum's simpler balanced radial-feeder screening model.
 
-**Important:** This is a separate benchmark model. It does not validate the synthetic feeder's numerical outputs, and the IEEE 13-node feeder is not representative of PPL's system. The benchmark's purpose is to establish a repeatable AC-capable simulation workflow and expose the limitations of first-order balanced approximations.
+**Important:** This is a separate benchmark model. It does not validate the synthetic feeder's numerical outputs, and the IEEE 13-node feeder is not representative of any real utility's system. The benchmark's purpose is to establish a repeatable AC-capable simulation workflow and expose the limitations of first-order balanced approximations.
 
 ## Reproducibility and source
 

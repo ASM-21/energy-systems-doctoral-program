@@ -1,6 +1,6 @@
 # Competing-Risks Survival Analysis for DER Interconnection
 
-A transparent standard-library implementation of the Kaplan-Meier net-approval curve and Aalen-Johansen cause-specific cumulative-incidence functions. The examples are synthetic. This lab exists to teach the methods needed for future application-level interconnection data; it does not estimate PPL or Pennsylvania processing outcomes.
+A transparent standard-library implementation of the Kaplan-Meier net-approval curve and Aalen-Johansen cause-specific cumulative-incidence functions. The examples are synthetic. This lab exists to teach the methods needed for future application-level interconnection data; it does not estimate any Pennsylvania EDC's processing outcomes.
 
 ## Run
 

@@ -32,7 +32,7 @@ Compare the unbalanced OpenDSS benchmark with the curriculum's balanced first-or
 - nonlinear power flow and losses;
 - inverter phase connection, power factor, and reactive-power controls;
 - why a voltage-only criterion does not establish hosting capacity;
-- why this benchmark cannot be treated as a PPL feeder model.
+- why this benchmark cannot be treated as a real utility feeder model.
 
 ## Deliverables
 
