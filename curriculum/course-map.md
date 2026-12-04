@@ -1,6 +1,6 @@
 # Curriculum Map and Course Dependencies
 
-This page is the program's navigation map. It distinguishes the current foundation sequence from planned advanced study and optional extensions. Course status describes curriculum design, not the learner's personal completion. Use the [competency framework](competency-framework.md) to see how courses, assessments, and projects map to program outcomes.
+This page is the program's dependency map; the [learning path](learning-path.md) is the same program as an ordered route with hours and exit checks. It distinguishes the current foundation sequence from planned advanced study and optional extensions. Course status describes curriculum design, not the learner's personal completion. Use the [competency framework](competency-framework.md) to see how courses, assessments, and projects map to program outcomes.
 
 ## Program structure
 
@@ -9,7 +9,7 @@ This page is the program's navigation map. It distinguishes the current foundati
 | Orientation and prerequisites | Identify gaps and establish a reproducible study environment | Diagnostic, environment check, study plan | Active |
 | Year 1 foundations | Understand grid physics, energy economics, institutions, and applied quantitative analysis | Four course deliverables and an integrated public-data project | Active |
 | Year 2 analytical methods | Develop mathematical maturity, causal identification, optimization, and advanced market analysis | Derivations, tested models, research design, reproducible study | Planned sequence |
-| Year 3 policy and strategic systems | Evaluate transition policy, infrastructure strategy, and energy security | Comparative policy or infrastructure study | Roadmap |
+| [Year 3 policy and strategic systems](../courses/year-3/README.md) | Evaluate transition policy, infrastructure strategy, and energy security | Comparative policy or infrastructure study | Roadmap; three courses scoped |
 | Year 4+ specialization | Produce original research in a focused concentration | Working paper, presentation, reproducibility package | Open-ended |
 
 ## Year 1: foundation sequence

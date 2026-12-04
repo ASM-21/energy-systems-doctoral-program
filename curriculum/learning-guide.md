@@ -16,6 +16,9 @@ Use the [curriculum map](course-map.md) to identify the current course and its p
 
 ## 2. Recommended learning path
 
+The [learning path](learning-path.md) page sets this out stage by stage with hours, weeks and an exit check for each stage. In short:
+
+
 1. **Orient and diagnose.** Read the [program overview](program-overview.md), [prerequisite diagnostic](prerequisites.md), and [academic standards](../ACADEMIC_STANDARDS.md). Complete only the prerequisite remediation indicated by the diagnostic.
 2. **Build Year 1 foundations.** Work through power systems, energy economics, quantitative methods, and then electricity markets/regulation. Quantitative methods can overlap with the other courses once the relevant mathematics and basic data skills are comfortable.
 3. **Complete the Year 1 integration project.** Choose a narrow question, assemble public evidence, produce an analysis, and write a short policy or technical brief.

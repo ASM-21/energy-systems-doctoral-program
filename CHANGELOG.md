@@ -1,3 +1,13 @@
+## 2026-12-04: Learning path page and Year 3 scope
+
+- Added a Learning path page as the site's first navigation item: a flow diagram of the whole program, a stage table with prerequisites, hours, weeks at 4 hours per week and status, and a short exit check for every stage from orientation through the Year 2 synthesis. Hours come from the Year 1 study plan and the Year 2 course guides; the page records no learner progress.
+- Scoped Year 3 as three roadmap-stage courses (climate economics and policy evaluation; grid integration; energy institutions, security, and industrial policy), each tied to the existing labs it can reuse. No readings, assignments or workload baseline are claimed yet.
+- Listed the author's separate public research repositories as optional applied companions by stage, marked as independent and not course materials.
+- Replaced the home page's duplicated link list with one route table; linked the learning path from the README, getting started, learning guide, curriculum map and roadmap.
+- Put Y2-03 and Y2-04 navigation into the same problem set and solutions structure as the other courses; added the software setup guide, research log, annual review template and OLS data dictionary to navigation.
+- Added Mermaid diagram support to the site build.
+- Synchronized the Makefile with the CI matrix: the utility regulatory economics, unit commitment and three-bus DC-OPF labs were tested in CI but missing from `make test`.
+
 ## 2026-12-01: Y1-04 EIA state residential panel lab
 
 - Added a tested end-to-end econometrics lab on a state-year panel of residential electricity use and average price: scripted EIA Open Data API v2 acquisition (key read from `EIA_API_KEY`, raw pages cached with SHA-256 manifest, never committed), a parser that drops national and census-division aggregates and keeps missing values missing, and a data audit run before any model.
