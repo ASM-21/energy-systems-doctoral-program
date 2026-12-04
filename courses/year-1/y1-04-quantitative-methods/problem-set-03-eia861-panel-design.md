@@ -1,7 +1,7 @@
 # Y1-04 Problem Set 3 — EIA-861 Measurement, Panel Data, and Causal Identification
 
 **Estimated time:** 4–5 hours  
-**Companion protocol:** [EIA-861 Research Design](../../../research/data-pipelines/eia861/research-design.md)  
+**Companion lab:** [EIA state residential electricity panel](../../../projects/econometrics/eia-state-residential-panel/README.md)  
 **Data source:** [EIA Form 861 annual detailed files](https://www.eia.gov/electricity/data/eia861/)
 
 This assignment evaluates measurement and identification. It does not assume that a balanced panel exists or that a causal policy effect can be estimated.

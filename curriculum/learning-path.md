@@ -97,7 +97,7 @@ Each stage lists what it needs first, what to do, and an **exit check**. The exi
 
 **Needs first:** probability and statistics, linear algebra, Python or R, basic Git.
 
-**Do:** Problem Sets 1–3; the [OLS and robust inference](../projects/econometrics/ols-energy-demand/README.md) lab and the [EIA-861 pipeline](../research/data-pipelines/eia861/README.md); the final reproducible analysis. The [EIA state residential panel](../projects/econometrics/eia-state-residential-panel/README.md) is an optional extension.
+**Do:** Problem Sets 1–3; the [OLS and robust inference](../projects/econometrics/ols-energy-demand/README.md) lab and the [EIA state residential panel](../projects/econometrics/eia-state-residential-panel/README.md) lab; the final reproducible analysis.
 
 **Exit check:**
 
@@ -110,7 +110,7 @@ Each stage lists what it needs first, what to do, and an **exit check**. The exi
 
 **Needs first:** Y1-01 and Y1-02, or equivalent. Y1-04 before or alongside.
 
-**Do:** Problem Sets 1–6; the [two-node congestion](../projects/power-systems/two-node-congestion/README.md) and [energy and reserve co-optimization](../projects/energy-economics/energy-reserve-cooptimization/README.md) labs and the source exercise; the final report and brief. Use the [Pennsylvania DER and PJM casebook](../research/casebooks/pa-der-interconnection/README.md) for primary sources.
+**Do:** Problem Sets 1–6; the [two-node congestion](../projects/power-systems/two-node-congestion/README.md) and [energy and reserve co-optimization](../projects/energy-economics/energy-reserve-cooptimization/README.md) labs and the source exercise; the final report and brief.
 
 **Exit check:**
 

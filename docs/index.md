@@ -24,7 +24,7 @@ The objective is to understand energy infrastructure as a coupled technical, eco
 | Year 3 policy and strategic systems | [Year 3 scope](../courses/year-3/README.md) | Roadmap |
 | Year 4+ specialization | [Specialization pathways](../curriculum/course-map.md#specialization-pathways) | Open-ended |
 
-Reference: [program overview](../curriculum/program-overview.md) · [curriculum map](../curriculum/course-map.md) · [four-year roadmap](../ROADMAP.md) · [academic standards](../ACADEMIC_STANDARDS.md) · [glossary](../curriculum/glossary.md) · [course references](../library/course-catalog.md) · [core reading list](../library/reading-list.md) · [computational projects](../projects/README.md) · [Pennsylvania DER / PJM casebook](../research/casebooks/pa-der-interconnection/README.md) · [research workflow](../resources/research-workflow.md)
+Reference: [program overview](../curriculum/program-overview.md) · [curriculum map](../curriculum/course-map.md) · [four-year roadmap](../ROADMAP.md) · [academic standards](../ACADEMIC_STANDARDS.md) · [glossary](../curriculum/glossary.md) · [course references](../library/course-catalog.md) · [core reading list](../library/reading-list.md) · [computational projects](../projects/README.md) · [research workflow](../resources/research-workflow.md)
 
 ## The six departments
 
@@ -34,7 +34,7 @@ Power systems engineering; energy economics and electricity markets; regulation 
 
 The initial flagship research candidate examines distribution infrastructure, DER interconnection, and deployment outcomes in Pennsylvania. It begins with institutional mapping and a data-feasibility review; it does not assume public data can support causal claims.
 
-See the [research proposal](../projects/policy-analysis/pjm-distribution-der-research-proposal.md).
+The public-data baseline is the [Pennsylvania distribution interconnection capstone](../projects/policy-analysis/pa-distribution-interconnection-capstone/README.md).
 
 ## Academic standard
 

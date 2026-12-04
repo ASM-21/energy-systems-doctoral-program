@@ -57,7 +57,7 @@ class PaDistributionInterconnectionCapstoneTests(unittest.TestCase):
         provenance = build_provenance(DEFAULT_INPUT)
         self.assertEqual(len(provenance["source_dataset_sha256"]), 64)
         self.assertEqual(provenance["reporting_period"], "June 1 through May 31; reporting years 2023-2025")
-        self.assertEqual(provenance["source_dataset_path"], "research/casebooks/pa-der-interconnection/pa_edc_interconnection_2023_2025.csv")
+        self.assertEqual(provenance["source_dataset_path"], "projects/policy-analysis/pa-distribution-interconnection-capstone/pa_edc_interconnection_2023_2025.csv")
 
     def test_reporting_period_and_size_band_integrity(self):
         bad_period = [dict(row) for row in self.rows]

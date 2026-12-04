@@ -49,12 +49,10 @@ The learner enters with graduate mechanical-engineering preparation, economics e
 - [x] Source, research, and computational standards
 - [x] Structured problem sets, worked solution notes, and applied assessments across the Year 1 courses
 - [x] Computational labs across power systems, energy economics, econometrics, and policy analysis, with automated tests and documented model limitations
-- [x] Initial verified course catalog, core reading list, and primary-source casebook
+- [x] Initial verified course catalog and core reading list
 - [x] GitHub Pages deployment and strict documentation build
-- [x] Pennsylvania DER / PJM casebook and preliminary public-data feasibility assessment
 - [x] Advanced mathematical methods sequence and graduate econometrics / causal-inference course architecture, including problem sets and worked solutions
 - [x] Non-exporting BTM storage optimization lab and Pennsylvania storage-policy exercise
-- [x] EIA-861 2025 public-data inventory pipeline with source hash, workbook inventory, and schema previews
 - [ ] First independent research paper
 
 This repository is the program's source of truth. Chat discussions are not the academic record. See [repository guide](docs/repository-guide.md).

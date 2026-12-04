@@ -1,6 +1,6 @@
 # Pennsylvania EDC Interconnection Panel: Data Dictionary
 
-**Source file:** `research/casebooks/pa-der-interconnection/pa_edc_interconnection_2023_2025.csv`  
+**Source file:** [`pa_edc_interconnection_2023_2025.csv`](pa_edc_interconnection_2023_2025.csv)  
 **Rows:** 33 (11 EDC territories × 3 reporting years)  
 **Source:** Pennsylvania PUC, *Net-Metering and Interconnection Report 2023–2025*, tables 4A–4C and 5A–5C.  
 **Reporting period:** June 1 through May 31.

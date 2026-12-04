@@ -1,7 +1,6 @@
 # Y1-03 Problem Set 3 — Pennsylvania DER Aggregation and Regulatory Boundaries
 
 **Estimated time:** 3–4 hours  
-**Casebook:** [Pennsylvania DER interconnection and PJM wholesale aggregation](../../../research/casebooks/pa-der-interconnection/README.md)  
 **Primary sources:** PPL Rule 12 (PUC No. 202, Supplement No. 2); PA PUC NOPR in L-2023-3044115; FERC Order 2222; PJM DER Aggregator Participation Model materials.
 
 The Chapter 57 provisions discussed here are proposed rules, not final law. Your analysis must maintain that distinction throughout.

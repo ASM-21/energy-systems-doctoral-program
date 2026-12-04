@@ -7,7 +7,6 @@ These projects connect public utility/regulatory evidence to operational-process
 - [Pennsylvania distribution interconnection capstone](pa-distribution-interconnection-capstone/README.md) — descriptive analysis of published Pennsylvania EDC interconnection outcomes, with reconciliation and inference limits.
 - [Interconnection queueing and process capacity](interconnection-queueing/README.md) — M/M/c and M/G/1 queueing metrics, Little's Law, staffing sensitivity, and a fixed-seed simulation. Inputs are synthetic.
 - [Data requirements](interconnection-queueing/data-requirements.md) — evidence needed before moving from a queueing screen to an empirical process model.
-- [PJM/Pennsylvania DER research proposal](pjm-distribution-der-research-proposal.md) — a broader research design proposal, not a completed finding.
 
 ## Recommended sequence
 
