@@ -8,7 +8,7 @@ This is a public-record case study. Do not use employer systems, internal work p
 
 ## Case context and evidence boundary
 
-The [Pennsylvania DER interconnection casebook](../../../research/casebooks/pa-der-interconnection/README.md) contains a public-data baseline, source register, responsibility matrix, and research limitations. Its 2023–2025 aggregate interconnection dataset documents request volumes and reported process outcomes by electric distribution company. It is useful for describing administrative workload and motivating research questions. It does not, by itself, establish:
+The [Pennsylvania distribution interconnection capstone](../../../projects/policy-analysis/pa-distribution-interconnection-capstone/README.md) contains a public-data baseline and its research limitations. Its 2023–2025 aggregate interconnection dataset documents request volumes and reported process outcomes by electric distribution company. It is useful for describing administrative workload and motivating research questions. It does not, by itself, establish:
 - the physical location or magnitude of distribution constraints;
 - the cost of specific upgrades or the utility's incremental capital requirement;
 - project-level customer benefits or avoided costs;

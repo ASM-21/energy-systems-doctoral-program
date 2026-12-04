@@ -17,9 +17,8 @@ By completing this assignment, you should be able to:
 ## Source packet
 
 - PUC report: [Net-Metering and Interconnection Report 2023–2025](https://www.puc.pa.gov/media/3770/net-metering-interconnection-report-2023-2025_final.pdf).
-- [All-EDC request-count and mean-time extract](../../../research/casebooks/pa-der-interconnection/pa_edc_interconnection_2023_2025.csv).
-- [PPL detailed metric and status extract](../../../research/casebooks/pa-der-interconnection/ppl_interconnection_2023_2025.csv).
-- [Research note and measurement caveats](../../../research/casebooks/pa-der-interconnection/puc-interconnection-report-2023-2025.md).
+- [All-EDC request-count and mean-time extract](../../../projects/policy-analysis/pa-distribution-interconnection-capstone/pa_edc_interconnection_2023_2025.csv) and its [data dictionary](../../../projects/policy-analysis/pa-distribution-interconnection-capstone/data-dictionary.md).
+- Transcribe any detailed single-EDC metric or status table you need directly from the PUC report, and record the table number and page.
 - [52 Pa. Code § 75.34 — Review procedures](https://www.pacodeandbulletin.gov/secure/pacode/data/052/chapter75/s75.34.html).
 - [52 Pa. Code § 75.39 — Level 3 interconnection review](https://www.pacodeandbulletin.gov/secure/pacode/data/052/chapter75/s75.39.html).
 

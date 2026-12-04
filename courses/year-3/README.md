@@ -11,7 +11,7 @@
 |---|---|---|---|---|
 | Y3-01 | Climate economics and policy evaluation | Y1-02, Y2-02 | [Market-design sequence](../../projects/energy-economics/market-design-sequence/README.md) (carbon pass-through), [synthetic control](../../projects/econometrics/synthetic-control/README.md), [difference-in-differences](../../projects/econometrics/difference-in-differences/README.md) | Roadmap |
 | Y3-02 | Grid integration: storage, transmission, demand response and DER aggregation | Y1-01, Y1-03, Y2-04 | [Stochastic adequacy](../../projects/power-systems/stochastic-adequacy/README.md), [battery arbitrage](../../projects/energy-economics/storage-arbitrage/README.md), [flexible interconnection](../../projects/power-systems/flexible-interconnection/README.md), [frequency response](../../projects/power-systems/frequency-response-dynamics/README.md), [stochastic and robust capacity planning](../../projects/energy-economics/stochastic-robust-capacity-planning/README.md) | Roadmap |
-| Y3-03 | Energy institutions, security, and industrial policy | Y1-03, Y2-03 | [Network-flow resilience](../../projects/power-systems/network-flow-resilience/README.md), [Pennsylvania DER and PJM casebook](../../research/casebooks/pa-der-interconnection/README.md) | Roadmap |
+| Y3-03 | Energy institutions, security, and industrial policy | Y1-03, Y2-03 | [Network-flow resilience](../../projects/power-systems/network-flow-resilience/README.md), [Pennsylvania distribution interconnection capstone](../../projects/policy-analysis/pa-distribution-interconnection-capstone/README.md) | Roadmap |
 
 Three courses, not four: the roadmap's federal and state policy theme is folded into Y3-03 rather than given its own course, to keep the catalog small at this workload.
 

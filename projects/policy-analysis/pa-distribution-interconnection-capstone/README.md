@@ -4,7 +4,7 @@
 **Data window:** PUC reporting years 2023–2025 (June 1 through May 31)  
 **Unit:** Electric distribution company (EDC) service territory × reporting year  
 **Data source:** Pennsylvania PUC, *Net-Metering and Interconnection Report 2023–2025*  
-**Source data:** `research/casebooks/pa-der-interconnection/pa_edc_interconnection_2023_2025.csv`
+**Source data:** [`pa_edc_interconnection_2023_2025.csv`](pa_edc_interconnection_2023_2025.csv)
 
 ## Research question
 
@@ -60,7 +60,7 @@ Do not estimate approval rates from aggregate request counts. The PUC report's s
 
 ### 4. Follow-on identification design
 
-The full [application-level evaluation data specification](../../../research/casebooks/pa-der-interconnection/application-level-evaluation-data-spec.md) defines the relational event-history schema, target-trial elements, policy-regime assignment, competing outcomes, and privacy safeguards. It is a proposed data specification, not evidence that these data are available.
+A follow-on study needs an application-level data specification: a relational event-history schema, target-trial elements, policy-regime assignment, competing outcomes, and privacy safeguards. Such a specification is a design, not evidence that these data are available.
 
 A credible evaluation of a process change would require application-level records with, at minimum:
 

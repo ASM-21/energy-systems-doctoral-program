@@ -32,7 +32,7 @@ By the end, the learner should be able to:
 | 3 | Descriptive statistics, sampling, and uncertainty | PS1 and exploratory notebook |
 | 4 | Simple/multiple OLS, functional form, interpretation | PS2 and regression notebook |
 | 5 | Diagnostics, robust standard errors, specification | Diagnostic memo |
-| 6 | Public-data measurement and panel feasibility | PS3 and EIA-861 audit |
+| 6 | Public-data measurement and panel feasibility | PS3 and the public-data panel lab |
 | 7 | Reproducibility, sensitivity, and communication | Clean rerun and final project |
 
 ## Core materials
@@ -51,9 +51,8 @@ By the end, the learner should be able to:
 | PS2 | [Multiple regression and model diagnostics](problem-set-02.md) / [solution notes](problem-set-02-solutions.md) | 3 | Specification and interpretation |
 | PS3 | [EIA-861 measurement and panel feasibility](problem-set-03-eia861-panel-design.md) / [solution notes](problem-set-03-eia861-panel-design-solutions.md) | 4 | Data measurement and identification audit |
 | LAB1 | [OLS and robust inference](../../../projects/econometrics/ols-energy-demand/README.md) | 4 | Reproducible regression workflow |
-| LAB2 | [EIA-861 data audit and reproducible pipeline](../../../research/data-pipelines/eia861/README.md) | 5 | Source ingestion, schema, identity, coverage |
+| LAB2 | [EIA state residential electricity panel](../../../projects/econometrics/eia-state-residential-panel/README.md) | 5 | Source ingestion, schema, coverage, and an end-to-end public-data workflow that serves as a template for the final project |
 | COURSE | Empirical analysis and self-assessment | 21 | Integrated final project |
-| EXT1 | [EIA state residential electricity panel](../../../projects/econometrics/eia-state-residential-panel/README.md) | 5 | Optional extension, outside the 40-hour total: end-to-end public-data workflow and a worked template for the final project |
 
 Total planned effort: **40 hours**. The course tracker is the planning baseline.
 
@@ -68,7 +67,7 @@ Use the [program rubric](../../../ACADEMIC_STANDARDS.md). These are internal sel
 
 ## Required final project
 
-Select a narrow descriptive or associational question using public energy, economic, or infrastructure data. The EIA-861 project may be used if the data feasibility review supports it. Submit:
+Select a narrow descriptive or associational question using public energy, economic, or infrastructure data. The EIA state residential panel lab is a worked template. Submit:
 - a research question and unit-of-analysis statement;
 - a data dictionary and source register;
 - raw-data provenance and documented cleaning scripts;

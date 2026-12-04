@@ -1,3 +1,10 @@
+## 2026-12-04: Utility-specific casebook and pipelines moved out of this repository
+
+- Moved the Pennsylvania DER interconnection casebook, the EIA-861 extraction and audit pipelines, the PJM distribution DER research proposal and their two EIA-861 workflows to a separate private repository. They are no longer published on this site.
+- Moved the 11-EDC PUC interconnection extract into the Pennsylvania distribution interconnection capstone folder, which now owns it; the capstone's default input, provenance path and tests are updated.
+- Y1-04 LAB2 is now the EIA state residential electricity panel (same 5 hours; the 40-hour total is unchanged). Y1-03 Problem Set 6 points to the capstone extract and asks for any single-EDC table to be transcribed from the PUC report.
+- Repointed or removed every link to the moved material in course pages, the learning path, the competency framework, project and research indexes, the home page and site navigation. Fixed a broken line in the utility regulatory economics lab index.
+
 ## 2026-12-04: Y2-04 market power, pivotal suppliers, and mitigation
 
 - Added Y2-04 Problem Set 5 with worked solutions: a synthetic five-owner, eight-unit stack used for HHI, residual supply and pivotal tests (single and joint), physical and economic withholding at peak and shoulder demand, cost-based mitigation, conduct-and-impact triggers, and a Cournot duopoly with the Lerner identity, welfare decomposition and a forward-contract case. Problem 6 is a primary-source exercise on the PJM market monitor's State of the Market report and the governing three-pivotal-supplier language; it asks for documents, versions and page references and gives no answer key.

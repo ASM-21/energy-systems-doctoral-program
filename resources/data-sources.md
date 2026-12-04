@@ -30,4 +30,3 @@ Identify exact dataset/table/series; definition and collection method; unit, fre
 - FERC Order No. 2222, Docket RM18-9-000: [original order](https://www.ferc.gov/sites/default/files/2020-09/E-1_0.pdf).
 - FERC Order No. 2023, Docket RM22-14-000: [final rule](https://ferc.gov/sites/default/files/2023-07/20230728-3060.PDF).
 
-See the [Pennsylvania DER/PJM casebook](../research/casebooks/pa-der-interconnection/README.md) and its [source register](../research/casebooks/pa-der-interconnection/source-register.csv) for a versioned source log.

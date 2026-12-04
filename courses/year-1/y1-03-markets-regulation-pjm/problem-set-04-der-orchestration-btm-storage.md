@@ -1,7 +1,6 @@
 # Y1-03 Problem Set 4 — DER Orchestration, Cost Recovery, and Non-Exporting BTM Storage
 
 **Estimated time:** 4–5 hours  
-**Casebook:** [Pennsylvania DER interconnection and PJM wholesale aggregation](../../../research/casebooks/pa-der-interconnection/README.md)  
 **Primary sources:** PPL 2025 rate-case settlement in R-2025-3057164; PPL Q3 2026 Form 10-Q; PPL Energy Storage Interconnection Policy and Guidance; current PPL Rule 12.
 
 ## Problem 1 — Regulatory chronology and source hierarchy

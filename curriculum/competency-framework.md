@@ -68,7 +68,7 @@ On completion of the full planned program, the learner should be able to:
 |---|---|---:|---|
 | QM-1 | Use linear algebra, calculus, probability, and dynamical systems | 3 | Advanced mathematics problem sets |
 | QM-2 | Formulate constrained optimization, duality, and sensitivity analysis | 3–4 | KKT derivations and capacity-planning models |
-| QM-3 | Build reproducible data pipelines and audit measurement quality | 3 | EIA-861 ingestion, schema and panel audit |
+| QM-3 | Build reproducible data pipelines and audit measurement quality | 3 | EIA state panel ingestion, schema and coverage audit |
 | QM-4 | Estimate regression models and diagnose specification/inference | 3 | OLS, robust inference, time-series diagnostics |
 | QM-5 | Design credible causal studies and assess identification threats | 4 | Experiments, DID, IV/RD, synthetic control, ITS |
 | QM-6 | Model uncertainty, stochastic processes, and network exposure | 3–4 | Stochastic adequacy, robust optimization, spatial interference |
@@ -119,7 +119,7 @@ The table identifies the primary contribution of each course. A dash means the c
 | Three-bus and distribution-network labs | PS-1–PS-3, QM-1, QM-7 | Units, topology, sign conventions, benchmark values, model boundaries |
 | Dispatch, congestion, storage, and energy/reserve co-optimization labs | PS-5, EM-2–EM-4, QM-2 | Feasibility, coupled energy/reserve awards, marginal values, dual interpretation, sensitivity |
 | Stochastic adequacy and capacity planning | PS-4–PS-5, EM-4, QM-2, QM-6 | Dependence, calibration, convergence, uncertainty, scenario interpretation |
-| EIA-861 public-data pipeline | QM-3, EM-6, RP-5 | Respondent population, identity changes, exclusions, schema drift, panel comparability |
+| EIA state residential panel | QM-3, EM-6, RP-5 | Respondent population, reporting changes, exclusions, schema drift, panel comparability |
 | Econometrics labs | QM-4–QM-6, RP-5 | Estimand, identification, inference, diagnostics, robustness, external validity |
 
 ## Coverage gaps and development priorities

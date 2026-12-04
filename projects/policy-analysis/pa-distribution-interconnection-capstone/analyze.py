@@ -15,10 +15,7 @@ from pathlib import Path
 from typing import Iterable
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
-DEFAULT_INPUT = (
-    REPO_ROOT / "research" / "casebooks" / "pa-der-interconnection"
-    / "pa_edc_interconnection_2023_2025.csv"
-)
+DEFAULT_INPUT = Path(__file__).resolve().parent / "pa_edc_interconnection_2023_2025.csv"
 
 
 def load_panel(path: Path) -> list[dict]:
