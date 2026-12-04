@@ -1,6 +1,6 @@
 # Y2-04 — Electricity Market Design and Optimization
 
-**Status:** Planned; Problem Sets 1–2 and worked solutions are available. The remaining analytical assignments, PJM case, and complete computational assessment sequence are in development.  
+**Status:** Planned; Problem Sets 1–5, worked solutions and four tested computational labs are available. The resource adequacy and transmission assignments, the version-specific PJM case, and the final project specification are in development.  
 **Level:** Advanced graduate / doctoral preparation  
 **Prerequisites:** Y1-01 Power Systems, Y1-02 Energy Economics, and Y1-03 Markets/Regulation or equivalent; linear algebra, calculus, constrained optimization, and introductory probability. Complete the relevant modules of [Y2-01 Advanced Mathematical Methods](../advanced-mathematics-energy-systems/README.md) before beginning the optimization sequence.  
 **Planned effort:** 45–60 hours over approximately 20–24 modular weeks, usually 2–3 hours per week within the total program budget.  
@@ -38,7 +38,7 @@ By the end, the learner should be able to:
 | 3 | AC OPF and model limits | Voltage, reactive power, losses, security | Formulation comparison and model-risk memo |
 | 4 | Operating reserves and co-optimization | Energy/reserve capacity coupling | PS3 and tested LP lab published |
 | 5 | Unit commitment | Startup, minimum output, ramping, minimum up/down time | PS4 and tested two-period MILP published |
-| 6 | Market power and monitoring | Pivotal supply, withholding incentives, mitigation | Market-monitor report critique |
+| 6 | Market power and monitoring | Pivotal supply, withholding incentives, mitigation | PS5 and tested market power lab published, including a market-monitor report exercise |
 | 7 | Resource adequacy and capacity mechanisms | Accreditation, scarcity, capacity procurement | PJM manual and design comparison |
 | 8 | Transmission planning and cost allocation | Congestion, reliability, beneficiaries, regional planning | Public project case analysis |
 | 9 | Synthesis | Compare market design alternatives | Research paper or technical memo |
@@ -65,6 +65,7 @@ These projects provide prerequisites and examples, but they do not yet constitut
 - [Energy and reserve co-optimization](../../../projects/energy-economics/energy-reserve-cooptimization/README.md)
 - [Three-bus DC-OPF](../../../projects/power-systems/three-bus-dc-opf/README.md)
 - [Stochastic and robust capacity planning](../../../projects/energy-economics/stochastic-robust-capacity-planning/README.md)
+- [Market power screens and Cournot benchmarks](../../../projects/energy-economics/market-power-screens/README.md)
 
 The models are intentionally simplified. Their READMEs state the assumptions and omissions. In particular, a single-period LP is not a unit-commitment model, and a DC network approximation is not an AC security-constrained dispatch model.
 
@@ -78,6 +79,9 @@ The models are intentionally simplified. Their READMEs state the assumptions and
 - [Problem Set 3 solution notes](problem-set-03-energy-reserve-cooptimization-solutions.md)
 - [Problem Set 4: Unit commitment, startup costs, and nonconvex dispatch](problem-set-04-unit-commitment.md)
 - [Problem Set 4 solution notes](problem-set-04-unit-commitment-solutions.md)
+- [Problem Set 5: Market power, pivotal suppliers, and mitigation](problem-set-05-market-power-monitoring.md)
+- [Problem Set 5 solution notes](problem-set-05-market-power-monitoring-solutions.md)
+- [Computational lab: Market power screens and Cournot benchmarks](../../../projects/energy-economics/market-power-screens/README.md)
 - [Computational lab: Two-period unit commitment](../../../projects/energy-economics/unit-commitment/README.md)
 - [Computational lab: Energy and reserve co-optimization](../../../projects/energy-economics/energy-reserve-cooptimization/README.md)
 - [Computational lab: Three-bus DC-OPF](../../../projects/power-systems/three-bus-dc-opf/README.md)
@@ -93,7 +97,7 @@ The full course should include:
 - one market-monitoring or market-power critique;
 - a final paper or technical study with reproducible code, sensitivity analysis, and model-risk discussion.
 
-Problem Sets 1–3 establish single-node dispatch/duality, three-bus DC-OPF, and joint energy/reserve procurement foundations. The full assessment sequence remains incomplete. Do not mark this course active or schedule it as required work until the remaining assignments, solution notes, and validation checks are complete.
+Problem Sets 1–5 cover single-node dispatch and duality, three-bus DC-OPF, joint energy and reserve procurement, unit commitment, and market power and mitigation. The resource adequacy, transmission and PJM case assignments remain, so the full assessment sequence is incomplete. Do not mark this course active or schedule it as required work until the remaining assignments, solution notes, and validation checks are complete.
 
 ## Completion standard
 
@@ -101,4 +105,4 @@ The eventual final project should contain a mathematical formulation, reproducib
 
 ## Next step
 
-The next development step is a network-constrained dispatch and LMP assignment that builds on the existing two-node congestion and DC power-flow labs. This course should follow the relevant mathematical foundations in Y2-01 and can be selected after the learner identifies whether the primary research direction is wholesale market design, resource adequacy, transmission, or infrastructure investment. For utility finance and regulation, see [Y2-03 Infrastructure Economics and Utility Investment](../infrastructure-economics-utility-investment/README.md).
+The next development step is a resource adequacy and capacity mechanism assignment (stage 7) that builds on the stochastic adequacy lab and the scarcity pricing step of the market-design sequence. This course should follow the relevant mathematical foundations in Y2-01 and can be selected after the learner identifies whether the primary research direction is wholesale market design, resource adequacy, transmission, or infrastructure investment. For utility finance and regulation, see [Y2-03 Infrastructure Economics and Utility Investment](../infrastructure-economics-utility-investment/README.md).

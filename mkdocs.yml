@@ -177,11 +177,13 @@ nav:
                   - PS2 Three-bus DC-OPF: courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf.md
                   - PS3 Energy and reserve co-optimization: courses/year-2/electricity-market-design-optimization/problem-set-03-energy-reserve-cooptimization.md
                   - PS4 Unit commitment: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment.md
+                  - PS5 Market power and mitigation: courses/year-2/electricity-market-design-optimization/problem-set-05-market-power-monitoring.md
               - Worked solutions:
                   - PS1: courses/year-2/electricity-market-design-optimization/problem-set-01-economic-dispatch-duality-solutions.md
                   - PS2: courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf-solutions.md
                   - PS3: courses/year-2/electricity-market-design-optimization/problem-set-03-energy-reserve-cooptimization-solutions.md
                   - PS4: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment-solutions.md
+                  - PS5: courses/year-2/electricity-market-design-optimization/problem-set-05-market-power-monitoring-solutions.md
       - Year 3 — Policy and strategic systems:
           - Scope (roadmap): courses/year-3/README.md
       - Course references: library/course-catalog.md
@@ -214,6 +216,7 @@ nav:
           - Stochastic and robust capacity planning: projects/energy-economics/stochastic-robust-capacity-planning/README.md
           - Utility regulatory economics: projects/energy-economics/utility-regulatory-economics/README.md
           - Unit commitment: projects/energy-economics/unit-commitment/README.md
+          - Market power screens: projects/energy-economics/market-power-screens/README.md
       - Econometrics:
           - Learning path: projects/econometrics/README.md
           - OLS and robust inference: projects/econometrics/ols-energy-demand/README.md

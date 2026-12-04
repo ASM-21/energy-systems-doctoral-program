@@ -161,6 +161,7 @@ Pick by research question. Choose **Y2-02** for policy evaluation, interconnecti
 - [ ] Formulate a three-bus DC-OPF, solve it, and check every LMP against a finite difference.
 - [ ] Co-optimize energy and reserves and explain the reserve price as an opportunity cost.
 - [ ] Explain why unit commitment needs uplift and what a pricing rule does about it.
+- [ ] Show that a non-pivotal supplier can still profit from withholding, and say what a pivotal-supplier test does and does not detect.
 
 ### Stage 2c. Y2-03 Infrastructure economics (if the question needs it)
 
