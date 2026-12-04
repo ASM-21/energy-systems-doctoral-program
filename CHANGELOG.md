@@ -1,3 +1,9 @@
+## 2026-12-04: Y2-04 market power, pivotal suppliers, and mitigation
+
+- Added Y2-04 Problem Set 5 with worked solutions: a synthetic five-owner, eight-unit stack used for HHI, residual supply and pivotal tests (single and joint), physical and economic withholding at peak and shoulder demand, cost-based mitigation, conduct-and-impact triggers, and a Cournot duopoly with the Lerner identity, welfare decomposition and a forward-contract case. Problem 6 is a primary-source exercise on the PJM market monitor's State of the Market report and the governing three-pivotal-supplier language; it asks for documents, versions and page references and gives no answer key.
+- Key results: a pivotal owner offering at the cap earns 784,000 against 30,000 at cost, and mitigation restores the competitive outcome; at shoulder demand no owner is pivotal, yet withholding one unit still raises the owner's profit by a third, which a structural screen does not detect. Cournot deadweight loss is 91,250, split 30,000 production inefficiency and 61,250 allocative loss; a 1,500 MW forward position lowers the price from 45 to 40.
+- Added a tested companion lab (22 tests) to CI, the Makefile, site navigation and project indexes. Updated the Y2-04 status, stage 6 evidence and next step (resource adequacy), the Year 2 and course map status, the competency gap note, and the Y2-04 exit check on the learning path. Y2-04 remains planned.
+
 ## 2026-12-04: Learning path page and Year 3 scope
 
 - Added a Learning path page as the site's first navigation item: a flow diagram of the whole program, a stage table with prerequisites, hours, weeks at 4 hours per week and status, and a short exit check for every stage from orientation through the Year 2 synthesis. Hours come from the Year 1 study plan and the Year 2 course guides; the page records no learner progress.

@@ -9,6 +9,7 @@ PROJECTS := \
 	projects/energy-economics/stochastic-robust-capacity-planning \
 	projects/energy-economics/utility-regulatory-economics \
 	projects/energy-economics/unit-commitment \
+	projects/energy-economics/market-power-screens \
 	projects/policy-analysis/pa-distribution-interconnection-capstone \
 	projects/policy-analysis/interconnection-queueing \
 	projects/power-systems/two-node-congestion \
