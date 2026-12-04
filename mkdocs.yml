@@ -29,10 +29,15 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
 
 nav:
   - Home: docs/index.md
+  - Learning path: curriculum/learning-path.md
   - Getting started: docs/getting-started.md
   - Program:
       - Overview: curriculum/program-overview.md
@@ -43,6 +48,7 @@ nav:
       - Four-year roadmap: ROADMAP.md
       - Prerequisites: curriculum/prerequisites.md
       - Academic standards: ACADEMIC_STANDARDS.md
+      - Software setup: resources/software-setup.md
       - Departments:
           - Power systems: curriculum/departments/power-systems.md
           - Energy economics: curriculum/departments/energy-economics-markets.md
@@ -152,26 +158,32 @@ nav:
                   - PS7: courses/year-2/graduate-econometrics-causal-inference/problem-set-07-spatial-interference-solutions.md
           - Y2-03 Infrastructure economics and utility investment:
               - Course guide: courses/year-2/infrastructure-economics-utility-investment/README.md
-              - Problem Set 1: courses/year-2/infrastructure-economics-utility-investment/problem-set-01-revenue-requirement.md
-              - Problem Set 1 solutions: courses/year-2/infrastructure-economics-utility-investment/problem-set-01-revenue-requirement-solutions.md
-              - "Problem Set 2: Cost allocation and rate design": courses/year-2/infrastructure-economics-utility-investment/problem-set-02-cost-allocation-rate-design.md
-              - Problem Set 2 solutions: courses/year-2/infrastructure-economics-utility-investment/problem-set-02-cost-allocation-rate-design-solutions.md
-              - "Problem Set 3: Regulatory lag and incentives": courses/year-2/infrastructure-economics-utility-investment/problem-set-03-regulatory-lag-incentives.md
-              - Problem Set 3 solutions: courses/year-2/infrastructure-economics-utility-investment/problem-set-03-regulatory-lag-incentives-solutions.md
-              - "Problem Set 4: Capital budgeting under uncertainty": courses/year-2/infrastructure-economics-utility-investment/problem-set-04-capital-budgeting-uncertainty.md
-              - Problem Set 4 solutions: courses/year-2/infrastructure-economics-utility-investment/problem-set-04-capital-budgeting-uncertainty-solutions.md
-              - "Problem Set 5: Pennsylvania distribution investment case": courses/year-2/infrastructure-economics-utility-investment/problem-set-05-pennsylvania-distribution-investment-case.md
-              - Problem Set 5 assessment guide: courses/year-2/infrastructure-economics-utility-investment/problem-set-05-pennsylvania-distribution-investment-case-guide.md
+              - Problem sets:
+                  - PS1 Revenue requirement: courses/year-2/infrastructure-economics-utility-investment/problem-set-01-revenue-requirement.md
+                  - PS2 Cost allocation and rate design: courses/year-2/infrastructure-economics-utility-investment/problem-set-02-cost-allocation-rate-design.md
+                  - PS3 Regulatory lag and incentives: courses/year-2/infrastructure-economics-utility-investment/problem-set-03-regulatory-lag-incentives.md
+                  - PS4 Capital budgeting under uncertainty: courses/year-2/infrastructure-economics-utility-investment/problem-set-04-capital-budgeting-uncertainty.md
+                  - PS5 Pennsylvania distribution investment case: courses/year-2/infrastructure-economics-utility-investment/problem-set-05-pennsylvania-distribution-investment-case.md
+              - Solutions and guides:
+                  - PS1: courses/year-2/infrastructure-economics-utility-investment/problem-set-01-revenue-requirement-solutions.md
+                  - PS2: courses/year-2/infrastructure-economics-utility-investment/problem-set-02-cost-allocation-rate-design-solutions.md
+                  - PS3: courses/year-2/infrastructure-economics-utility-investment/problem-set-03-regulatory-lag-incentives-solutions.md
+                  - PS4: courses/year-2/infrastructure-economics-utility-investment/problem-set-04-capital-budgeting-uncertainty-solutions.md
+                  - PS5 Assessment guide: courses/year-2/infrastructure-economics-utility-investment/problem-set-05-pennsylvania-distribution-investment-case-guide.md
           - Y2-04 Electricity market design and optimization:
               - Course guide: courses/year-2/electricity-market-design-optimization/README.md
-              - "Problem Set 1: Economic dispatch and duality": courses/year-2/electricity-market-design-optimization/problem-set-01-economic-dispatch-duality.md
-              - Problem Set 1 solutions: courses/year-2/electricity-market-design-optimization/problem-set-01-economic-dispatch-duality-solutions.md
-              - "Problem Set 2: Three-bus DC-OPF": courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf.md
-              - Problem Set 2 solutions: courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf-solutions.md
-              - "Problem Set 3: Energy and reserve co-optimization": courses/year-2/electricity-market-design-optimization/problem-set-03-energy-reserve-cooptimization.md
-              - Problem Set 3 solutions: courses/year-2/electricity-market-design-optimization/problem-set-03-energy-reserve-cooptimization-solutions.md
-              - "Problem Set 4: Unit commitment": courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment.md
-              - Problem Set 4 solutions: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment-solutions.md
+              - Problem sets:
+                  - PS1 Economic dispatch and duality: courses/year-2/electricity-market-design-optimization/problem-set-01-economic-dispatch-duality.md
+                  - PS2 Three-bus DC-OPF: courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf.md
+                  - PS3 Energy and reserve co-optimization: courses/year-2/electricity-market-design-optimization/problem-set-03-energy-reserve-cooptimization.md
+                  - PS4 Unit commitment: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment.md
+              - Worked solutions:
+                  - PS1: courses/year-2/electricity-market-design-optimization/problem-set-01-economic-dispatch-duality-solutions.md
+                  - PS2: courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf-solutions.md
+                  - PS3: courses/year-2/electricity-market-design-optimization/problem-set-03-energy-reserve-cooptimization-solutions.md
+                  - PS4: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment-solutions.md
+      - Year 3 — Policy and strategic systems:
+          - Scope (roadmap): courses/year-3/README.md
       - Course references: library/course-catalog.md
       - Core reading list: library/reading-list.md
       - Course page template: curriculum/course-template.md
@@ -205,6 +217,7 @@ nav:
       - Econometrics:
           - Learning path: projects/econometrics/README.md
           - OLS and robust inference: projects/econometrics/ols-energy-demand/README.md
+          - OLS lab data dictionary: projects/econometrics/ols-energy-demand/data-dictionary.md
           - EIA state residential panel: projects/econometrics/eia-state-residential-panel/README.md
           - Randomized experiments: projects/econometrics/randomized-experiments/README.md
           - Difference-in-differences: projects/econometrics/difference-in-differences/README.md
@@ -249,5 +262,7 @@ nav:
       - Year 1 study plan: progress/year-1-study-plan.md
       - Year 1 assessment tracker: progress/year-1-assessment-tracker.csv
       - Academic transcript: progress/academic-transcript.md
+      - Research log: progress/research-log.md
+      - Annual review template: progress/annual-review-template.md
       - Repository guide: docs/repository-guide.md
       - Maintainer changelog: CHANGELOG.md

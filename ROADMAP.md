@@ -1,5 +1,7 @@
 # Program Roadmap
 
+For the ordered route with hours, prerequisites and exit checks, see the [learning path](curriculum/learning-path.md).
+
 ## Design assumptions
 3–5 hours/week (150–225 hours/year); existing graduate mechanical-engineering preparation and economics exposure; primary focus on U.S. electricity systems, with PJM and Pennsylvania recurring as applied cases.
 
@@ -24,6 +26,7 @@ Understand the physical grid, economic logic of dispatch and investment, market/
 The mathematical sequence should precede or run alongside advanced optimization. It must fit within the existing 3–5 hour/week workload by displacing or slowing other course work, not by quietly increasing total hours. See [Year 2 course sequence](courses/year-2/README.md) and the [advanced mathematical methods course](courses/year-2/advanced-mathematics-energy-systems/README.md).
 
 ## Year 3 — Policy, transition, and strategic systems
+Scoped in the [Year 3 guide](courses/year-3/README.md) as three roadmap-stage courses: Y3-01 climate economics and policy evaluation, Y3-02 grid integration, and Y3-03 energy institutions, security, and industrial policy.
 - Climate economics and policy evaluation.
 - Renewable integration, storage, transmission, demand response, DER aggregation.
 - Federal and state energy policy; FERC and state commission institutions.

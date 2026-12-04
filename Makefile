@@ -7,10 +7,13 @@ PROJECTS := \
 	projects/energy-economics/storage-arbitrage \
 	projects/energy-economics/non-exporting-btm-storage \
 	projects/energy-economics/stochastic-robust-capacity-planning \
+	projects/energy-economics/utility-regulatory-economics \
+	projects/energy-economics/unit-commitment \
 	projects/policy-analysis/pa-distribution-interconnection-capstone \
 	projects/policy-analysis/interconnection-queueing \
 	projects/power-systems/two-node-congestion \
 	projects/power-systems/three-bus-dc-power-flow \
+	projects/power-systems/three-bus-dc-opf \
 	projects/power-systems/ac-power-flow-newton \
 	projects/power-systems/der-interconnection-screens \
 	projects/power-systems/radial-der-hosting-capacity \

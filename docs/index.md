@@ -14,24 +14,17 @@ The objective is to understand energy infrastructure as a coupled technical, eco
 
 ## Begin
 
-- [How to use the program](../curriculum/learning-guide.md)
-- [Curriculum map and course dependencies](../curriculum/course-map.md)
-- [Energy systems and research methods glossary](../curriculum/glossary.md)
+**[Follow the learning path](../curriculum/learning-path.md)**: the whole program in order, with prerequisites, hours, weeks at the program's pace, and an exit check for every stage.
 
-- [Program overview](../curriculum/program-overview.md)
-- [Four-year roadmap](../ROADMAP.md)
-- [Academic standards and assessment](../ACADEMIC_STANDARDS.md)
-- [Year 1 course sequence](../courses/year-1/README.md)
-- [Planned Year 2 advanced analytical sequence](../courses/year-2/README.md)
-- [Year 2 course sequence and status](../courses/year-2/README.md)
-- [Y2-01 Advanced mathematical methods](../courses/year-2/advanced-mathematics-energy-systems/README.md)
-- [Y2-02 Graduate econometrics and causal inference](../courses/year-2/graduate-econometrics-causal-inference/README.md)
-- [Y2-03 Infrastructure economics and utility investment](../courses/year-2/infrastructure-economics-utility-investment/README.md)
-- [Y2-04 Electricity market design and optimization](../courses/year-2/electricity-market-design-optimization/README.md)
-- [Verified university course references](../library/course-catalog.md)
-- [Core reading list](../library/reading-list.md)
-- [Pennsylvania DER / PJM casebook](../research/casebooks/pa-der-interconnection/README.md)
-- [Research workflow](../resources/research-workflow.md)
+| Stage | Where to go | Status |
+|---|---|---|
+| Orientation | [Getting started](getting-started.md), [prerequisite diagnostic](../curriculum/prerequisites.md), [software setup](../resources/software-setup.md) | Active |
+| Year 1 foundations | [Year 1 sequence](../courses/year-1/README.md): power systems, energy economics, quantitative methods, markets and regulation | Active |
+| Year 2 analytical methods | [Year 2 sequence](../courses/year-2/README.md): mathematics, econometrics, infrastructure economics, market design | Planned |
+| Year 3 policy and strategic systems | [Year 3 scope](../courses/year-3/README.md) | Roadmap |
+| Year 4+ specialization | [Specialization pathways](../curriculum/course-map.md#specialization-pathways) | Open-ended |
+
+Reference: [program overview](../curriculum/program-overview.md) · [curriculum map](../curriculum/course-map.md) · [four-year roadmap](../ROADMAP.md) · [academic standards](../ACADEMIC_STANDARDS.md) · [glossary](../curriculum/glossary.md) · [course references](../library/course-catalog.md) · [core reading list](../library/reading-list.md) · [computational projects](../projects/README.md) · [Pennsylvania DER / PJM casebook](../research/casebooks/pa-der-interconnection/README.md) · [research workflow](../resources/research-workflow.md)
 
 ## The six departments
 
