@@ -165,6 +165,7 @@ Pick by research question. Choose **Y2-02** for policy evaluation, interconnecti
 - [ ] Compute LOLE and EUE from a capacity outage table, and explain why a one-day-in-ten-years standard implies a value of lost load far above survey estimates.
 - [ ] Explain why a lumpy unit and the fifth solar tranche accredit below their UCAP or nameplate share, and what a sloped capacity demand curve does to price in a shortfall.
 - [ ] Split a transmission upgrade's benefit into production cost savings and transfers between load, generators and congestion rent, and show why the zone that pays may still lose.
+- [ ] Check a DC-OPF dispatch in AC, report losses, MVA loading and reactive output, and say which decisions should not rest on the DC result alone.
 
 ### Stage 2c. Y2-03 Infrastructure economics (if the question needs it)
 

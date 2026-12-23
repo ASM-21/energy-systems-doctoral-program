@@ -24,6 +24,7 @@ PROJECTS := \
 	projects/power-systems/stochastic-adequacy \
 	projects/power-systems/network-flow-resilience \
 	projects/power-systems/transmission-expansion-benefits \
+	projects/power-systems/ac-feasibility-of-dc-opf \
 	projects/econometrics/ols-energy-demand \
 	projects/econometrics/eia-state-residential-panel \
 	projects/econometrics/competing-risks-survival \
