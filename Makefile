@@ -10,6 +10,7 @@ PROJECTS := \
 	projects/energy-economics/utility-regulatory-economics \
 	projects/energy-economics/unit-commitment \
 	projects/energy-economics/market-power-screens \
+	projects/energy-economics/resource-adequacy-capacity \
 	projects/policy-analysis/pa-distribution-interconnection-capstone \
 	projects/policy-analysis/interconnection-queueing \
 	projects/power-systems/two-node-congestion \

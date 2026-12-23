@@ -31,6 +31,7 @@ Use the [computational project template](project-template.md) for new or substan
 - [Utility regulatory economics](energy-economics/utility-regulatory-economics/README.md) — cost allocation, tariff arithmetic, regulatory incentive comparisons, and capital budgeting under uncertainty
 - [Unit commitment](energy-economics/unit-commitment/README.md) — binary commitment, startup costs, and nonconvex dispatch
 - [Market power screens and Cournot benchmarks](energy-economics/market-power-screens/README.md): HHI, residual supply and pivotal tests, physical and economic withholding, cost-based mitigation, Lerner index, and forward contracts
+- [Resource adequacy, accreditation, and capacity markets](energy-economics/resource-adequacy-capacity/README.md): exact capacity outage tables, LOLE/LOLH/EUE, the VOLL implied by a reliability standard, load-carrying ELCC for lumpy units and solar tranches, and a capacity auction on a sloped demand curve
 - [Stochastic and robust capacity planning](energy-economics/stochastic-robust-capacity-planning/README.md) — two-stage recourse, expected-value benchmarking, EVPI/VSS, and min-max robust capacity
 - [Three-bus DC power flow](power-systems/three-bus-dc-power-flow/README.md) — per-unit network matrix, slack bus, angles, and branch flows
 - [Three-bus DC optimal power flow](power-systems/three-bus-dc-opf/README.md) — network-constrained dispatch, nodal prices, line shadow values, and finite-difference checks
