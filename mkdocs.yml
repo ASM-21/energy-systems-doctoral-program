@@ -179,6 +179,7 @@ nav:
                   - PS4 Unit commitment: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment.md
                   - PS5 Market power and mitigation: courses/year-2/electricity-market-design-optimization/problem-set-05-market-power-monitoring.md
                   - PS6 Resource adequacy and capacity: courses/year-2/electricity-market-design-optimization/problem-set-06-resource-adequacy-capacity.md
+                  - PS7 Transmission planning and cost allocation: courses/year-2/electricity-market-design-optimization/problem-set-07-transmission-planning-cost-allocation.md
               - Worked solutions:
                   - PS1: courses/year-2/electricity-market-design-optimization/problem-set-01-economic-dispatch-duality-solutions.md
                   - PS2: courses/year-2/electricity-market-design-optimization/problem-set-02-three-bus-dc-opf-solutions.md
@@ -186,6 +187,7 @@ nav:
                   - PS4: courses/year-2/electricity-market-design-optimization/problem-set-04-unit-commitment-solutions.md
                   - PS5: courses/year-2/electricity-market-design-optimization/problem-set-05-market-power-monitoring-solutions.md
                   - PS6: courses/year-2/electricity-market-design-optimization/problem-set-06-resource-adequacy-capacity-solutions.md
+                  - PS7: courses/year-2/electricity-market-design-optimization/problem-set-07-transmission-planning-cost-allocation-solutions.md
       - Year 3 — Policy and strategic systems:
           - Scope (roadmap): courses/year-3/README.md
       - Course references: library/course-catalog.md
@@ -207,6 +209,7 @@ nav:
           - Frequency response dynamics: projects/power-systems/frequency-response-dynamics/README.md
           - Stochastic resource adequacy: projects/power-systems/stochastic-adequacy/README.md
           - Network-flow resilience: projects/power-systems/network-flow-resilience/README.md
+          - Transmission expansion benefits: projects/power-systems/transmission-expansion-benefits/README.md
           - IEEE 13-node OpenDSS benchmark: projects/power-systems/radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md
       - Energy economics:
           - Learning path: projects/energy-economics/README.md

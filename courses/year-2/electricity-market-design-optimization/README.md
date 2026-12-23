@@ -1,6 +1,6 @@
 # Y2-04 — Electricity Market Design and Optimization
 
-**Status:** Planned; Problem Sets 1–6, worked solutions and five tested computational labs are available. The transmission assignment, the version-specific PJM case, and the final project specification are in development.  
+**Status:** Planned; Problem Sets 1–7, worked solutions and six tested computational labs are available. The AC-OPF model-risk memo, the version-specific PJM case, and the final project specification are in development.  
 **Level:** Advanced graduate / doctoral preparation  
 **Prerequisites:** Y1-01 Power Systems, Y1-02 Energy Economics, and Y1-03 Markets/Regulation or equivalent; linear algebra, calculus, constrained optimization, and introductory probability. Complete the relevant modules of [Y2-01 Advanced Mathematical Methods](../advanced-mathematics-energy-systems/README.md) before beginning the optimization sequence.  
 **Planned effort:** 45–60 hours over approximately 20–24 modular weeks, usually 2–3 hours per week within the total program budget.  
@@ -40,7 +40,7 @@ By the end, the learner should be able to:
 | 5 | Unit commitment | Startup, minimum output, ramping, minimum up/down time | PS4 and tested two-period MILP published |
 | 6 | Market power and monitoring | Pivotal supply, withholding incentives, mitigation | PS5 and tested market power lab published, including a market-monitor report exercise |
 | 7 | Resource adequacy and capacity mechanisms | Accreditation, scarcity, capacity procurement | PS6 and tested resource adequacy lab published, including a PJM manual and design comparison |
-| 8 | Transmission planning and cost allocation | Congestion, reliability, beneficiaries, regional planning | Public project case analysis |
+| 8 | Transmission planning and cost allocation | Congestion, reliability, beneficiaries, regional planning | PS7 and tested transmission benefits lab published, including a public project case analysis |
 | 9 | Synthesis | Compare market design alternatives | Research paper or technical memo |
 
 ## Required materials and references
@@ -68,6 +68,7 @@ These projects provide prerequisites and examples, but they do not yet constitut
 - [Market power screens and Cournot benchmarks](../../../projects/energy-economics/market-power-screens/README.md)
 - [Stochastic resource-adequacy screen](../../../projects/power-systems/stochastic-adequacy/README.md)
 - [Resource adequacy, accreditation, and capacity markets](../../../projects/energy-economics/resource-adequacy-capacity/README.md)
+- [Transmission expansion benefits and cost allocation](../../../projects/power-systems/transmission-expansion-benefits/README.md)
 
 The models are intentionally simplified. Their READMEs state the assumptions and omissions. In particular, a single-period LP is not a unit-commitment model, and a DC network approximation is not an AC security-constrained dispatch model.
 
@@ -86,6 +87,9 @@ The models are intentionally simplified. Their READMEs state the assumptions and
 - [Problem Set 6: Resource adequacy, accreditation, and capacity mechanisms](problem-set-06-resource-adequacy-capacity.md)
 - [Problem Set 6 solution notes](problem-set-06-resource-adequacy-capacity-solutions.md)
 - [Computational lab: Resource adequacy, accreditation, and capacity markets](../../../projects/energy-economics/resource-adequacy-capacity/README.md)
+- [Problem Set 7: Transmission planning, benefits, and cost allocation](problem-set-07-transmission-planning-cost-allocation.md)
+- [Problem Set 7 solution notes](problem-set-07-transmission-planning-cost-allocation-solutions.md)
+- [Computational lab: Transmission expansion benefits and cost allocation](../../../projects/power-systems/transmission-expansion-benefits/README.md)
 - [Computational lab: Market power screens and Cournot benchmarks](../../../projects/energy-economics/market-power-screens/README.md)
 - [Computational lab: Two-period unit commitment](../../../projects/energy-economics/unit-commitment/README.md)
 - [Computational lab: Energy and reserve co-optimization](../../../projects/energy-economics/energy-reserve-cooptimization/README.md)
@@ -102,7 +106,7 @@ The full course should include:
 - one market-monitoring or market-power critique;
 - a final paper or technical study with reproducible code, sensitivity analysis, and model-risk discussion.
 
-Problem Sets 1–6 cover single-node dispatch and duality, three-bus DC-OPF, joint energy and reserve procurement, unit commitment, market power and mitigation, and resource adequacy, accreditation and capacity demand curves. Problem Set 6's Problem 6 is a first primary-source exercise on PJM's capacity market rules. The transmission and full PJM case assignments remain, so the full assessment sequence is incomplete. Do not mark this course active or schedule it as required work until the remaining assignments, solution notes, and validation checks are complete.
+Problem Sets 1–7 cover single-node dispatch and duality, three-bus DC-OPF, joint energy and reserve procurement, unit commitment, market power and mitigation, resource adequacy, accreditation and capacity demand curves, and transmission benefits and cost allocation. Problem 6 of Problem Sets 6 and 7 are primary-source exercises on PJM's capacity market and on FERC and PJM transmission planning rules. The AC-OPF model-risk memo (stage 3), the full PJM case and the final project specification remain, so the full assessment sequence is incomplete. Do not mark this course active or schedule it as required work until the remaining assignments, solution notes, and validation checks are complete.
 
 ## Completion standard
 
@@ -110,4 +114,4 @@ The eventual final project should contain a mathematical formulation, reproducib
 
 ## Next step
 
-The next development step is a transmission planning and cost allocation assignment (stage 8) that builds on the DC-OPF lab and the two-zone congestion step of the market-design sequence. This course should follow the relevant mathematical foundations in Y2-01 and can be selected after the learner identifies whether the primary research direction is wholesale market design, resource adequacy, transmission, or infrastructure investment. For utility finance and regulation, see [Y2-03 Infrastructure Economics and Utility Investment](../infrastructure-economics-utility-investment/README.md).
+The next development steps are the stage 3 AC-OPF formulation comparison and model-risk memo, built on the AC power flow lab, and the final project specification (stage 9). This course should follow the relevant mathematical foundations in Y2-01 and can be selected after the learner identifies whether the primary research direction is wholesale market design, resource adequacy, transmission, or infrastructure investment. For utility finance and regulation, see [Y2-03 Infrastructure Economics and Utility Investment](../infrastructure-economics-utility-investment/README.md).
