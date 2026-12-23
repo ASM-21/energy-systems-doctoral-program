@@ -13,6 +13,7 @@ These projects progress from single-period dispatch to intertemporal storage, re
 6. [Utility regulatory economics](utility-regulatory-economics/README.md) — cost allocation, three-part rates, regulatory lag, earnings sharing, and capital-budgeting sensitivity.
 7. [Unit commitment](unit-commitment/README.md) — startup and no-load costs, binary commitment, and LP-relaxation comparison.
 8. [Market power screens](market-power-screens/README.md): pivotal suppliers, withholding incentives, mitigation, and Cournot benchmarks with forward contracts.
+9. [Resource adequacy and capacity markets](resource-adequacy-capacity/README.md): capacity outage tables, reliability metrics, ELCC accreditation, missing money, and capacity demand curves.
 
 ## Prerequisites
 

@@ -31,6 +31,7 @@ Use the [computational project template](project-template.md) for new or substan
 - [Utility regulatory economics](energy-economics/utility-regulatory-economics/README.md) — cost allocation, tariff arithmetic, regulatory incentive comparisons, and capital budgeting under uncertainty
 - [Unit commitment](energy-economics/unit-commitment/README.md) — binary commitment, startup costs, and nonconvex dispatch
 - [Market power screens and Cournot benchmarks](energy-economics/market-power-screens/README.md): HHI, residual supply and pivotal tests, physical and economic withholding, cost-based mitigation, Lerner index, and forward contracts
+- [Resource adequacy, accreditation, and capacity markets](energy-economics/resource-adequacy-capacity/README.md): exact capacity outage tables, LOLE/LOLH/EUE, the VOLL implied by a reliability standard, load-carrying ELCC for lumpy units and solar tranches, and a capacity auction on a sloped demand curve
 - [Stochastic and robust capacity planning](energy-economics/stochastic-robust-capacity-planning/README.md) — two-stage recourse, expected-value benchmarking, EVPI/VSS, and min-max robust capacity
 - [Three-bus DC power flow](power-systems/three-bus-dc-power-flow/README.md) — per-unit network matrix, slack bus, angles, and branch flows
 - [Three-bus DC optimal power flow](power-systems/three-bus-dc-opf/README.md) — network-constrained dispatch, nodal prices, line shadow values, and finite-difference checks
@@ -42,6 +43,8 @@ Use the [computational project template](project-template.md) for new or substan
 - [Frequency response and state-space dynamics](power-systems/frequency-response-dynamics/README.md) — eigenvalue stability, governor response, RK4 simulation, and explicit-Euler numerical stability
 - [Stochastic resource-adequacy screen](power-systems/stochastic-adequacy/README.md) — Markov weather regimes, repairable unit outages, Monte Carlo LOLE/EUE, and simulation uncertainty
 - [Network-flow and resilience screen](power-systems/network-flow-resilience/README.md) — Edmonds-Karp maximum flow, minimum-cut certificates, and capacity-aware contingency screening
+- [Transmission expansion benefits and cost allocation](power-systems/transmission-expansion-benefits/README.md): two-zone dispatch with a transfer limit, surplus decomposition by zone and party, scenario benefit-cost screening with an incremental test, and four cost allocation rules
+- [AC feasibility of a DC-OPF dispatch](power-systems/ac-feasibility-of-dc-opf/README.md): Newton-Raphson AC power flow at the Problem Set 2 dispatch, losses, MVA loading, reactive output, marginal loss factors, and the redispatch that restores feasibility
 - [IEEE 13-node OpenDSS benchmark](power-systems/radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md) — AC-capable, unbalanced three-phase benchmark with PV scenario comparisons
 - [OLS and robust inference](econometrics/ols-energy-demand/README.md) — reproducible synthetic regression workflow
 - [EIA state residential electricity panel](econometrics/eia-state-residential-panel/README.md): scripted EIA API v2 acquisition with a synthetic fallback, state-year data audit, year and two-way fixed-effects OLS with state-clustered inference, diagnostics, grouped cross-validation, and a known-truth check that separates association from elasticity

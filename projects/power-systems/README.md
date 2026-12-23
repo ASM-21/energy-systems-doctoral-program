@@ -15,6 +15,8 @@ These projects move from network equations to distribution screening, operating 
 8. [Frequency response](frequency-response-dynamics/README.md) — study state-space dynamics, eigenvalues, and numerical integration.
 9. [Stochastic resource adequacy](stochastic-adequacy/README.md) — introduce Monte Carlo adequacy metrics and simulation uncertainty.
 10. [Network-flow resilience](network-flow-resilience/README.md) — study graph connectivity and transfer bottlenecks as a structural screen.
+11. [Transmission expansion benefits](transmission-expansion-benefits/README.md): value a tie upgrade, split the benefit among load, generators and congestion rent, and compare cost allocation rules.
+12. [AC feasibility of a DC-OPF dispatch](ac-feasibility-of-dc-opf/README.md): check the DC-OPF answer against AC physics and price the error.
 
 ## Entry requirements
 

@@ -44,6 +44,7 @@ jobs:
           - projects/energy-economics/utility-regulatory-economics
           - projects/energy-economics/unit-commitment
           - projects/energy-economics/market-power-screens
+          - projects/energy-economics/resource-adequacy-capacity
           - projects/policy-analysis/pa-distribution-interconnection-capstone
           - projects/policy-analysis/interconnection-queueing
           - projects/power-systems/two-node-congestion
@@ -56,6 +57,8 @@ jobs:
           - projects/power-systems/frequency-response-dynamics
           - projects/power-systems/stochastic-adequacy
           - projects/power-systems/network-flow-resilience
+          - projects/power-systems/transmission-expansion-benefits
+          - projects/power-systems/ac-feasibility-of-dc-opf
           - projects/econometrics/ols-energy-demand
           - projects/econometrics/eia-state-residential-panel
           - projects/econometrics/competing-risks-survival
