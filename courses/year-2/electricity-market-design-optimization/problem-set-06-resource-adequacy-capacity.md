@@ -46,7 +46,7 @@ Use the lab (`reliability_metrics`, `perfect_capacity_for_target`).
 ## Problem 4: Accreditation
 
 1. A new 150 MW unit and five new 30 MW units have the same UCAP (141 MW) at FOR 0.06. Compute each option's ELCC against the base fleet using EUE. Explain the difference and what it means for accrediting capacity by UCAP.
-2. Add solar in five 100 MW tranches. Report each tranche's marginal ELCC and the average ELCC of the cumulative fleet. Explain why marginal ELCC falls as solar grows, and why the timing of the load peak (hour 17) matters.
+2. Add solar in five 100 MW tranches. Measure each cumulative solar fleet against the base fleet's reliability, then report each tranche's marginal ELCC (the difference between adjacent cumulative values) and the average ELCC of the cumulative fleet. Explain why marginal ELCC falls as solar grows, and why the timing of the load peak (hour 17) matters.
 3. Repeat part 2 using day-based LOLE as the ELCC metric. Where do the two sequences differ, and why? What should an accreditation method require of its metric?
 4. A market accredits every solar plant at the marginal ELCC of the last tranche. Compare total accredited solar MW with the cumulative ELCC at 500 MW. Who gains and who loses relative to accreditation at average ELCC, and which rule gives efficient entry signals?
 5. Independent outages are this model's strongest assumption. Describe how correlated cold-weather outages of gas-fired units would change the ELCC of the baseload, combined-cycle and peaker classes, and why UCAP from historical forced outage rates would miss it.

@@ -51,7 +51,7 @@ The one-day-in-ten-years convention is LOLE = 0.1 days/year. Planning authoritie
 | Optimum at CONE $120,000/MW-yr, VOLL $10,000/MWh | −118.3 MW (LOLH 12.0 h/yr, LOLE 3.78 d/yr) |
 | VOLL that makes 0.1 d/yr optimal | about $478,000/MWh |
 | ELCC of one new 150 MW unit / five new 30 MW units (both 141 MW UCAP) | 113.7 MW / 138.1 MW |
-| Marginal solar ELCC, tranches 1–5 of 100 MW | 29.4, 23.0, 17.5, 13.3, 9.9 MW |
+| Marginal solar ELCC, tranches 1–5 of 100 MW | 29.4, 22.7, 17.1, 12.8, 9.5 MW (cumulative 91.5 MW at 500 MW) |
 | Net CONE | $80,000/MW-yr = $219.18/MW-day |
 | Long-run auction (entry available) | $219.18/MW-day, 1,253.8 MW cleared |
 | Short-run auction, no entry, without / with 30 MW demand response | $328.77 / $303.11 per MW-day |

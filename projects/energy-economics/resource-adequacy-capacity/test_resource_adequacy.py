@@ -139,7 +139,8 @@ class ReliabilityTests(unittest.TestCase):
     def test_economic_optimum_first_order_condition(self):
         cone, voll = 120_000.0, 10_000.0
         opt = ra.optimal_perfect_capacity(self.cap, self.load, cone, voll)
-        self.assertAlmostEqual(opt["lolh_hours_per_year"], cone / voll, places=2)
+        # LOLH moves in small steps (integer-MW capacity), so allow 0.02 h.
+        self.assertAlmostEqual(opt["lolh_hours_per_year"], cone / voll, delta=0.02)
         k = opt["added_perfect_mw"]
         here = ra.total_cost(self.cap, self.load, k, cone, voll)
         for d in (-10.0, 10.0):
@@ -182,6 +183,17 @@ class EconomicsTests(unittest.TestCase):
         self.assertAlmostEqual(r["price_per_mw_day"], 260.0)
         self.assertAlmostEqual(r["cleared_mw"], 970.0)
 
+    def test_auction_accumulates_repeated_offer_names(self):
+        r = ra.clear_capacity_auction([("g", 10.0, 10.0), ("g", 10.0, 20.0)], 1000.0, 200.0)
+        self.assertAlmostEqual(r["cleared_mw"], 20.0)
+        self.assertAlmostEqual(r["cleared_by_offer"]["g"], 20.0)
+
+    def test_bisect_returns_satisfying_side_of_a_step(self):
+        cap = AvailableCapacity.from_units([Unit("u", 1, 0.10)])
+        load = [1.123987] + [0.0] * 23
+        k = ra.perfect_capacity_for_target(cap, load, 0.5)
+        self.assertLessEqual(ra.reliability_metrics(cap, load, added_perfect_mw=k)["lole_days_per_year"], 0.5)
+
     def test_auction_offer_above_curve_not_cleared(self):
         r = ra.clear_capacity_auction([("a", 1000.0, 10.0), ("b", 50.0, 250.0)], 1000.0, 200.0)
         self.assertEqual(r["cleared_by_offer"]["b"], 0.0)
@@ -205,7 +217,10 @@ class DefaultCaseTests(unittest.TestCase):
         self.assertAlmostEqual(r["accreditation"]["one_150_elcc_mw"], 113.7, delta=0.05)
         self.assertAlmostEqual(r["accreditation"]["five_30_elcc_mw"], 138.1, delta=0.05)
         marg = [row["marginal_elcc_mw"] for row in r["solar_tranches_eue"]]
-        self.assertEqual([round(m, 1) for m in marg], [29.4, 23.0, 17.5, 13.3, 9.9])
+        self.assertEqual([round(m, 1) for m in marg], [29.4, 22.7, 17.1, 12.8, 9.5])
+        cum = r["solar_tranches_eue"][-1]["cumulative_elcc_mw"]
+        self.assertAlmostEqual(sum(marg), cum, places=5)
+        self.assertAlmostEqual(cum, 91.5, delta=0.05)
 
     def test_auction_cases(self):
         a = self.r["auction"]

@@ -1,3 +1,10 @@
+## 2026-12-23: Y2-04 Problem Set 6 review fixes
+
+- Solar ELCC tranches are now measured the standard way: each cumulative solar fleet against the base fleet's reliability, with marginal ELCC as the difference between adjacent totals. The earlier method measured each tranche against the previous tranche's reliability, which overstated the 500 MW cumulative ELCC (93.1 MW instead of 91.5 MW). Marginal ELCC is now 29.4, 22.7, 17.1, 12.8 and 9.5 MW; the Problem Set 6 solutions, the lab README and the problem wording are updated.
+- The bisection used for the 0.1 days/year target and for ELCC now returns the side of a step that meets the target, instead of the bracket midpoint, which could land on the side that misses it on small systems. Default-case numbers are unchanged.
+- The capacity auction now adds up cleared MW for offers that share a name instead of keeping only the last block.
+- Added three tests (25 in the lab). Found by automated review of PR 17.
+
 ## 2026-12-23: Y2-04 AC feasibility, model risk, and final project
 
 - Added Y2-04 Problem Set 8 with worked solutions: the Problem Set 2 DC-OPF dispatch re-solved in AC with series resistance and 0.95 power factor loads; what each DC assumption removes; MVA loading, losses, voltages and generator reactive output; marginal loss factors and the loss component of LMP; the cheapest redispatch that restores feasibility and the DC limit that reproduces it; power factor sensitivity; and a two-page model-risk memo with a grading checklist.
