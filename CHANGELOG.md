@@ -1,3 +1,9 @@
+## 2026-12-23: Y2-04 resource adequacy, accreditation, and capacity mechanisms
+
+- Added Y2-04 Problem Set 6 with worked solutions: a three-unit capacity outage table done by hand, LOLP and unserved energy, and why a UCAP check misses tail risk; reliability of a synthetic 18-unit, 1,250 MW fleet; the first-order condition LOLH = CONE / VOLL and the value of lost load implied by a one-day-in-ten-years standard; load-carrying ELCC for a lumpy unit against small units and for five solar tranches; and a capacity auction on a stylized sloped demand curve. Problem 6 is a primary-source exercise on PJM's capacity market manual, VRR curve, ELCC accreditation and latest auction results; it gives no answer key.
+- Key results: the base fleet has LOLE 0.478 days/year and needs 78.0 MW of perfect capacity to reach 0.1; at CONE $120,000/MW-year and VOLL $10,000/MWh the optimum instead retires 118.3 MW, and the standard is optimal only at a VOLL of about $478,000/MWh. One 150 MW unit and five 30 MW units have the same 141 MW UCAP but ELCCs of 113.7 and 138.1 MW. Marginal solar ELCC falls from 29.4% to 9.9% over five 100 MW tranches. Without new entry, 30 MW of demand response lowers annual capacity payments by $7.7 million.
+- Added a standard-library companion lab (22 tests, including brute-force checks of the outage table) to CI, the Makefile, site navigation and project indexes. Updated the Y2-04 status, stage 7 evidence and next step (transmission planning), the Year 2 and course map status, the competency gap note, and the Y2-04 exit check on the learning path. Y2-04 remains planned.
+
 ## 2026-12-04: Generic utility labels
 
 - Replaced utility names with generic labels across course problem sets, worked solutions, labs, the capstone and resources. The focal utility is EDC-01; the capstone's 11 EDCs are EDC-01 to EDC-11, numbered by 2023 request count. Every count, share, rank and test value is unchanged.
