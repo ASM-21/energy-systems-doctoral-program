@@ -51,6 +51,15 @@ class ParseRetailSalesTest(unittest.TestCase):
         self.assertTrue(np.isnan(wy["kwh_per_customer"]))
         self.assertAlmostEqual(wy["price_cents_per_kwh"], 11.5)
 
+    def test_unit_spellings_accepted(self):
+        for spelling in ("million kilowatthours", "million kilowatt hours", "Million Kilowatt-Hours"):
+            records = fixture_records()
+            for rec in records:
+                rec["sales-units"] = spelling
+                rec["price-units"] = "cents per kilowatt-hour"
+            frame = panel.parse_retail_sales(records)
+            self.assertGreater(len(frame), 0)
+
     def test_unexpected_units_rejected(self):
         records = fixture_records()
         records[0]["sales-units"] = "thousand megawatthours"

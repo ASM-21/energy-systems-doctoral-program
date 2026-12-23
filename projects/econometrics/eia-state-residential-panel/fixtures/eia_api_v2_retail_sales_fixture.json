@@ -16,9 +16,9 @@
     "revenue": "648",
     "sales": "4800",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2023",
@@ -31,9 +31,9 @@
     "revenue": "658.07",
     "sales": "4700.5",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2022",
@@ -46,9 +46,9 @@
     "revenue": "420",
     "sales": "2100",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2023",
@@ -61,9 +61,9 @@
     "revenue": "430.5",
     "sales": "2,050",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2022",
@@ -76,9 +76,9 @@
     "revenue": "330",
     "sales": "3000",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2023",
@@ -91,9 +91,9 @@
     "revenue": null,
     "sales": "",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2023",
@@ -106,9 +106,9 @@
     "revenue": "1499.85",
     "sales": "9999",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2023",
@@ -121,9 +121,9 @@
     "revenue": "1250",
     "sales": "5000",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    },
    {
     "period": "2023",
@@ -136,9 +136,9 @@
     "revenue": "300",
     "sales": "2727.27",
     "customers-units": "number of customers",
-    "price-units": "cents per kilowatt-hour",
+    "price-units": "cents per kilowatthour",
     "revenue-units": "million dollars",
-    "sales-units": "million kilowatt hours"
+    "sales-units": "million kilowatthours"
    }
   ],
   "description": "fixture"

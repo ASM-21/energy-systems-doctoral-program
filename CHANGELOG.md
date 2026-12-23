@@ -1,3 +1,8 @@
+## 2026-12-23: Y1-04 EIA panel accepts the live API's unit spellings
+
+- The EIA state residential panel lab refused every real EIA record: the parser expected "million kilowatt hours" and "cents per kilowatt-hour", while the live API v2 writes "million kilowatthours" and "cents per kilowatthour". `run.py --source public` therefore stopped with a units error on the first state-year, and no real-data results could be produced. Synthetic runs and CI were unaffected because the test fixture used the same wrong spelling.
+- Units are now compared after lower-casing and removing spaces and hyphens, so the documented and live spellings both pass while a real change of unit (for example "thousand megawatthours") is still rejected. The fixture now uses the live spellings, and a test covers the variants.
+
 ## 2026-12-23: Y2-04 Problem Set 6 review fixes
 
 - Solar ELCC tranches are now measured the standard way: each cumulative solar fleet against the base fleet's reliability, with marginal ELCC as the difference between adjacent totals. The earlier method measured each tranche against the previous tranche's reliability, which overstated the 500 MW cumulative ELCC (93.1 MW instead of 91.5 MW). Marginal ELCC is now 29.4, 22.7, 17.1, 12.8 and 9.5 MW; the Problem Set 6 solutions, the lab README and the problem wording are updated.

@@ -14,6 +14,7 @@ Missing source values stay missing. They are never coded as zero.
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Iterable
 
@@ -33,12 +34,21 @@ STATE_CODES: tuple[str, ...] = (
 
 # Units EIA documents for each retail-sales data column. The parser refuses
 # records whose declared units differ, so a silent unit change cannot pass.
+# The live API spells them "million kilowatthours" and "cents per
+# kilowatthour"; EIA's documentation sometimes writes "kilowatt hours" or
+# "kilowatt-hour". Units are compared after normalize_units(), so spacing,
+# hyphens and case do not matter but a real change of unit still fails.
 EXPECTED_UNITS = {
     "customers": "number of customers",
-    "price": "cents per kilowatt-hour",
+    "price": "cents per kilowatthour",
     "revenue": "million dollars",
-    "sales": "million kilowatt hours",
+    "sales": "million kilowatthours",
 }
+
+
+def normalize_units(text: str) -> str:
+    """Lower-case a unit string and drop spaces and hyphens for comparison."""
+    return re.sub(r"[\s\-]+", "", str(text).lower())
 
 PANEL_COLUMNS = [
     "state",
@@ -100,7 +110,7 @@ def parse_retail_sales(records: Iterable[dict], sector: str = "RES") -> pd.DataF
             continue
         for field, unit in EXPECTED_UNITS.items():
             declared = rec.get(f"{field}-units")
-            if declared is not None and declared != unit:
+            if declared is not None and normalize_units(declared) != normalize_units(unit):
                 raise ValueError(
                     f"{state} {rec.get('period')}: {field} declared in '{declared}', expected '{unit}'"
                 )

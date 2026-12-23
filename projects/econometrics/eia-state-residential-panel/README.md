@@ -51,16 +51,16 @@ One row per state-year in `outputs/<source>/panel.csv` (the full panel, includin
 | `state` | string | | Two-letter postal code (public) or `S01`..`S51` (synthetic) |
 | `year` | integer | calendar year | EIA `period` |
 | `customers` | float | count | Residential customer accounts, EIA `customers` (`number of customers`) |
-| `sales_mwh` | float | MWh | Residential retail sales, EIA `sales` (`million kilowatt hours`) times 1000 |
+| `sales_mwh` | float | MWh | Residential retail sales, EIA `sales` (`million kilowatthours`) times 1000 |
 | `revenue_million_usd` | float | million nominal USD | Residential retail revenue, EIA `revenue` (`million dollars`) |
-| `price_cents_per_kwh` | float | nominal cents/kWh | Average revenue per kWh, EIA `price` (`cents per kilowatt-hour`); not a marginal tariff rate |
+| `price_cents_per_kwh` | float | nominal cents/kWh | Average revenue per kWh, EIA `price` (`cents per kilowatthour`); not a marginal tariff rate |
 | `kwh_per_customer` | float | kWh per account per year | `sales_mwh * 1000 / customers` |
 | `log_kwh_per_customer` | float | log kWh | Outcome `y[s,t]` |
 | `log_price` | float | log cents/kWh | Regressor `p[s,t]` |
 | `revenue_identity_gap` | float | fraction | `(revenue - price * sales) / revenue`; should be near zero because EIA price is revenue over sales |
 | `source` | string | | `eia_api_v2` or `synthetic` |
 
-Missing source values (`null`, blank, `NA`, `NM`, `W`, `--`) stay missing; they are never coded as zero. The parser refuses records whose declared units differ from the table above, duplicate state-year keys, and non-positive values.
+Missing source values (`null`, blank, `NA`, `NM`, `W`, `--`) stay missing; they are never coded as zero. The parser refuses records whose declared units differ from the table above (ignoring case, spaces and hyphens, since the live API writes `kilowatthours`), duplicate state-year keys, and non-positive values.
 
 ## Provenance
 
