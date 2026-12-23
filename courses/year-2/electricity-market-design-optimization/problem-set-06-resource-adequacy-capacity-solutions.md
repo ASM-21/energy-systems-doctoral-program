@@ -77,16 +77,16 @@ A standard set to protect against model error is a reason to fix the model, not 
 | Tranche | Installed (MW) | Marginal ELCC (MW) | Average ELCC |
 |---:|---:|---:|---:|
 | 1 | 100 | 29.4 | 29.4% |
-| 2 | 200 | 23.0 | 26.2% |
-| 3 | 300 | 17.5 | 23.3% |
-| 4 | 400 | 13.3 | 20.8% |
-| 5 | 500 | 9.9 | 18.6% |
+| 2 | 200 | 22.7 | 26.0% |
+| 3 | 300 | 17.1 | 23.1% |
+| 4 | 400 | 12.8 | 20.5% |
+| 5 | 500 | 9.5 | 18.3% |
 
 The load peaks at hour 17, when solar output is already falling. Each tranche removes late-afternoon risk and pushes the riskiest hours later, toward and past sunset, where the next tranche produces little. Marginal ELCC falls because solar's own success moves the net peak out of its production window. With an earlier load peak, the first tranche would be worth more and the decline would start later.
 
-**Day-based LOLE as the metric.** Marginal ELCC is 30.3, 23.6, 14.9, 13.2 and 8.3 MW (average 18.1% at 500 MW). It tracks the EUE sequence for the first two tranches, then diverges: tranche 3 drops further (14.9 against 17.5) and tranche 4 barely below it (13.2), so the decline is uneven. LOLE looks only at each day's peak net-load hour and moves in integer-MW jumps, so the answer depends on which daily peaks cross a step. An accreditation metric should be smooth and monotone in added capacity, and the same metric should define both the reliability requirement and the accreditation, so that accredited MW add up to the reliability they claim.
+**Day-based LOLE as the metric.** Marginal ELCC is 30.3, 24.0, 15.4, 12.4 and 6.9 MW (cumulative 89.0 MW, average 17.8% at 500 MW). It tracks the EUE sequence for the first two tranches, then the decline turns uneven: the steps are 6.3, 8.6, 3.0 and 5.5 MW against a smooth 6.7, 5.5, 4.4 and 3.3 MW under EUE, and the fifth tranche is worth 6.9 MW against 9.5. LOLE looks only at each day's peak net-load hour and moves in integer-MW jumps, so the answer depends on which daily peaks cross a step. An accreditation metric should be smooth and monotone in added capacity, and the same metric should define both the reliability requirement and the accreditation, so that accredited MW add up to the reliability they claim.
 
-**Marginal versus average accreditation.** At the 500 MW tranche's marginal ELCC (9.9%), total solar is accredited at **49.5 MW**; its cumulative ELCC is **93.1 MW**. Marginal accreditation pays the solar fleet for 43.6 MW less than the reliability it provides as a whole; unless the requirement is computed on the same accounting, accredited MW and the reliability they represent no longer add up. Marginal accreditation gives the right entry signal: a new plant is paid for what it adds. Average accreditation pays the next solar entrant 18.6% when it adds 9.9%, so it encourages more of the resource whose value is falling. The cost of the marginal rule falls on existing plants whose ELCC has been eroded by later entry of their own kind; those plants gain under the average rule.
+**Marginal versus average accreditation.** At the 500 MW tranche's marginal ELCC (9.5%), total solar is accredited at **47.4 MW**; its cumulative ELCC, measured against the base fleet's reliability, is **91.5 MW**. Marginal accreditation pays the solar fleet for 44.1 MW less than the reliability it provides as a whole; unless the requirement is computed on the same accounting, accredited MW and the reliability they represent no longer add up. Marginal accreditation gives the right entry signal: a new plant is paid for what it adds. Average accreditation pays the next solar entrant 18.3% when it adds 9.5%, so it encourages more of the resource whose value is falling. The cost of the marginal rule falls on existing plants whose ELCC has been eroded by later entry of their own kind; those plants gain under the average rule.
 
 **Correlated outages.** If cold weather takes out gas-fired units together, their joint outage probability in winter peak hours is far above the product of their individual forced outage rates. ELCC falls most for the class most exposed to that common cause, often gas peakers and combined cycles without firm fuel, and the system's risk shifts toward winter mornings. UCAP from historical forced outage rates averages over all hours and treats outages as independent, so it misses both the correlation and its timing.
 

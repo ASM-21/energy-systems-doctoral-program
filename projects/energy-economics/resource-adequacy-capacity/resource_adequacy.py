@@ -185,7 +185,13 @@ def reliability_metrics(
 
 
 def _bisect(fn, lo: float, hi: float, target: float, tol: float = 1e-3, increasing: bool = True) -> float:
-    """Find x in [lo, hi] with fn(x) == target for a monotone fn."""
+    """Find x in [lo, hi] where a monotone fn crosses target.
+
+    Returns the bracket end on the satisfying side, so a step function
+    never comes back on the side that misses: for an increasing fn the
+    result has fn(x) < target (the largest such x, to tol); for a
+    decreasing fn it has fn(x) < target (the smallest such x, to tol).
+    """
     flo, fhi = fn(lo), fn(hi)
     if increasing and not (flo <= target <= fhi):
         raise ValueError("target not bracketed")
@@ -200,7 +206,7 @@ def _bisect(fn, lo: float, hi: float, target: float, tol: float = 1e-3, increasi
             hi = mid
         if hi - lo < tol:
             break
-    return 0.5 * (lo + hi)
+    return lo if increasing else hi
 
 
 def perfect_capacity_for_target(
@@ -262,20 +268,26 @@ def solar_elcc_tranches(
     tranches: int,
     metric: str = "eue_mwh_per_year",
 ) -> list[dict[str, float]]:
-    """Marginal and average ELCC for successive equal solar tranches."""
+    """Marginal and average ELCC for successive equal solar tranches.
+
+    Every cumulative ELCC is measured against the base fleet's reliability
+    without solar; a tranche's marginal ELCC is the difference between
+    adjacent cumulative values, so marginal values sum to the cumulative.
+    """
     unit_profile = synthetic_solar_profile(1.0)
     rows = []
-    cumulative = 0.0
+    previous = 0.0
     for k in range(1, tranches + 1):
-        prior = [tranche_mw * (k - 1) * s for s in unit_profile] if k > 1 else None
-        step = [tranche_mw * s for s in unit_profile]
-        marginal = elcc_mw(cap, load, step, base_resource=prior, metric=metric)
-        cumulative += marginal
+        fleet_solar = [tranche_mw * k * s for s in unit_profile]
+        cumulative = elcc_mw(cap, load, fleet_solar, metric=metric)
+        marginal = cumulative - previous
+        previous = cumulative
         rows.append({
             "tranche": k,
             "installed_mw": tranche_mw * k,
             "marginal_elcc_mw": marginal,
             "marginal_elcc_pct": 100.0 * marginal / tranche_mw,
+            "cumulative_elcc_mw": cumulative,
             "average_elcc_pct": 100.0 * cumulative / (tranche_mw * k),
         })
     return rows
@@ -388,7 +400,7 @@ def clear_capacity_auction(
             return _result(curve.price(q, requirement_mw, net_cone_per_mw_day), q, cleared)
         demand_price_end = curve.price(q + mw, requirement_mw, net_cone_per_mw_day)
         if demand_price_end >= price:
-            cleared[name] = mw
+            cleared[name] += mw
             q += mw
             continue
         # Demand price crosses this offer's price inside the step: partial clear.
@@ -399,7 +411,7 @@ def clear_capacity_auction(
                 lo = mid
             else:
                 hi = mid
-        cleared[name] = lo - q
+        cleared[name] += lo - q
         return _result(price, lo, cleared)
     return _result(curve.price(q, requirement_mw, net_cone_per_mw_day), q, cleared)
 
