@@ -1,6 +1,6 @@
 # Y2-04 — Electricity Market Design and Optimization
 
-**Status:** Planned; Problem Sets 1–7, worked solutions and six tested computational labs are available. The AC-OPF model-risk memo, the version-specific PJM case, and the final project specification are in development.  
+**Status:** Planned; the full assessment sequence is drafted: Problem Sets 1–8 with worked solutions, seven tested computational labs, and the final project specification with its version-specific PJM case. The course becomes active when the learner schedules it after Y2-01.  
 **Level:** Advanced graduate / doctoral preparation  
 **Prerequisites:** Y1-01 Power Systems, Y1-02 Energy Economics, and Y1-03 Markets/Regulation or equivalent; linear algebra, calculus, constrained optimization, and introductory probability. Complete the relevant modules of [Y2-01 Advanced Mathematical Methods](../advanced-mathematics-energy-systems/README.md) before beginning the optimization sequence.  
 **Planned effort:** 45–60 hours over approximately 20–24 modular weeks, usually 2–3 hours per week within the total program budget.  
@@ -35,13 +35,13 @@ By the end, the learner should be able to:
 |---|---|---|---|
 | 1 | Constrained dispatch and marginal pricing | Merit-order clearing and scarcity | PS1 published: analytical dispatch derivation and KKT/duality |
 | 2 | Network-constrained dispatch | DC power flow, congestion, LMP | PS2 and tested three-bus DC-OPF lab published |
-| 3 | AC OPF and model limits | Voltage, reactive power, losses, security | Formulation comparison and model-risk memo |
+| 3 | AC OPF and model limits | Voltage, reactive power, losses, security | PS8 and tested AC feasibility lab published, ending in a model-risk memo |
 | 4 | Operating reserves and co-optimization | Energy/reserve capacity coupling | PS3 and tested LP lab published |
 | 5 | Unit commitment | Startup, minimum output, ramping, minimum up/down time | PS4 and tested two-period MILP published |
 | 6 | Market power and monitoring | Pivotal supply, withholding incentives, mitigation | PS5 and tested market power lab published, including a market-monitor report exercise |
 | 7 | Resource adequacy and capacity mechanisms | Accreditation, scarcity, capacity procurement | PS6 and tested resource adequacy lab published, including a PJM manual and design comparison |
 | 8 | Transmission planning and cost allocation | Congestion, reliability, beneficiaries, regional planning | PS7 and tested transmission benefits lab published, including a public project case analysis |
-| 9 | Synthesis | Compare market design alternatives | Research paper or technical memo |
+| 9 | Synthesis | Compare market design alternatives | Final project specification published: research paper or technical memo with a version-specific PJM case |
 
 ## Required materials and references
 
@@ -69,6 +69,7 @@ These projects provide prerequisites and examples, but they do not yet constitut
 - [Stochastic resource-adequacy screen](../../../projects/power-systems/stochastic-adequacy/README.md)
 - [Resource adequacy, accreditation, and capacity markets](../../../projects/energy-economics/resource-adequacy-capacity/README.md)
 - [Transmission expansion benefits and cost allocation](../../../projects/power-systems/transmission-expansion-benefits/README.md)
+- [AC feasibility of a DC-OPF dispatch](../../../projects/power-systems/ac-feasibility-of-dc-opf/README.md)
 
 The models are intentionally simplified. Their READMEs state the assumptions and omissions. In particular, a single-period LP is not a unit-commitment model, and a DC network approximation is not an AC security-constrained dispatch model.
 
@@ -90,6 +91,10 @@ The models are intentionally simplified. Their READMEs state the assumptions and
 - [Problem Set 7: Transmission planning, benefits, and cost allocation](problem-set-07-transmission-planning-cost-allocation.md)
 - [Problem Set 7 solution notes](problem-set-07-transmission-planning-cost-allocation-solutions.md)
 - [Computational lab: Transmission expansion benefits and cost allocation](../../../projects/power-systems/transmission-expansion-benefits/README.md)
+- [Problem Set 8: AC feasibility, losses, and model risk](problem-set-08-ac-feasibility-model-risk.md)
+- [Problem Set 8 solution notes](problem-set-08-ac-feasibility-model-risk-solutions.md)
+- [Computational lab: AC feasibility of a DC-OPF dispatch](../../../projects/power-systems/ac-feasibility-of-dc-opf/README.md)
+- [Final project specification and PJM case](final-project-specification.md)
 - [Computational lab: Market power screens and Cournot benchmarks](../../../projects/energy-economics/market-power-screens/README.md)
 - [Computational lab: Two-period unit commitment](../../../projects/energy-economics/unit-commitment/README.md)
 - [Computational lab: Energy and reserve co-optimization](../../../projects/energy-economics/energy-reserve-cooptimization/README.md)
@@ -106,7 +111,7 @@ The full course should include:
 - one market-monitoring or market-power critique;
 - a final paper or technical study with reproducible code, sensitivity analysis, and model-risk discussion.
 
-Problem Sets 1–7 cover single-node dispatch and duality, three-bus DC-OPF, joint energy and reserve procurement, unit commitment, market power and mitigation, resource adequacy, accreditation and capacity demand curves, and transmission benefits and cost allocation. Problem 6 of Problem Sets 6 and 7 are primary-source exercises on PJM's capacity market and on FERC and PJM transmission planning rules. The AC-OPF model-risk memo (stage 3), the full PJM case and the final project specification remain, so the full assessment sequence is incomplete. Do not mark this course active or schedule it as required work until the remaining assignments, solution notes, and validation checks are complete.
+Problem Sets 1–7 cover single-node dispatch and duality, three-bus DC-OPF, joint energy and reserve procurement, unit commitment, market power and mitigation, resource adequacy, accreditation and capacity demand curves, and transmission benefits and cost allocation. Problem 6 of Problem Sets 6 and 7 are primary-source exercises on PJM's capacity market and on FERC and PJM transmission planning rules. Problem Set 8 checks the Problem Set 2 dispatch against the AC power flow equations and ends in a model-risk memo (stage 3). The final project specification sets the version-specific PJM case and the synthesis paper (stage 9). The assessment sequence is therefore drafted end to end; it has not yet been worked through by a learner, so expect corrections on first use. Do not mark this course active or schedule it as required work until the remaining assignments, solution notes, and validation checks are complete.
 
 ## Completion standard
 
@@ -114,4 +119,4 @@ The eventual final project should contain a mathematical formulation, reproducib
 
 ## Next step
 
-The next development steps are the stage 3 AC-OPF formulation comparison and model-risk memo, built on the AC power flow lab, and the final project specification (stage 9). This course should follow the relevant mathematical foundations in Y2-01 and can be selected after the learner identifies whether the primary research direction is wholesale market design, resource adequacy, transmission, or infrastructure investment. For utility finance and regulation, see [Y2-03 Infrastructure Economics and Utility Investment](../infrastructure-economics-utility-investment/README.md).
+The next development step is a learner pass through Problem Sets 6–8 to calibrate the hour estimates, followed by an independent review of the solution notes. This course should follow the relevant mathematical foundations in Y2-01 and can be selected after the learner identifies whether the primary research direction is wholesale market design, resource adequacy, transmission, or infrastructure investment. For utility finance and regulation, see [Y2-03 Infrastructure Economics and Utility Investment](../infrastructure-economics-utility-investment/README.md).
