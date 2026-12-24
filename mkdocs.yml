@@ -215,6 +215,7 @@ nav:
           - Transmission expansion benefits: projects/power-systems/transmission-expansion-benefits/README.md
           - AC feasibility of a DC-OPF dispatch: projects/power-systems/ac-feasibility-of-dc-opf/README.md
           - IEEE 13-node OpenDSS benchmark: projects/power-systems/radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md
+          - Y1-01 lab validation record: projects/power-systems/VALIDATION-Y1-01.md
       - Energy economics:
           - Learning path: projects/energy-economics/README.md
           - Merit-order dispatch: projects/energy-economics/merit-order-dispatch/README.md
