@@ -1,0 +1,12 @@
+column,type,units,definition,source_field
+state,string,,"Two-letter postal code (public source) or S01 to S51 (synthetic source)",stateid
+year,integer,calendar year,Reporting year,period
+customers,float,count,Residential customer accounts,customers (number of customers)
+sales_mwh,float,MWh,Residential retail sales,sales (million kilowatthours) times 1000
+revenue_million_usd,float,million nominal USD,Residential retail revenue,revenue (million dollars)
+price_cents_per_kwh,float,nominal cents/kWh,"Average revenue per kWh; not a marginal tariff rate",price (cents per kilowatthour)
+kwh_per_customer,float,kWh per account per year,sales_mwh * 1000 / customers,derived
+log_kwh_per_customer,float,log kWh,"Outcome y[s,t]: natural log of kwh_per_customer",derived
+log_price,float,log cents/kWh,"Regressor p[s,t]: natural log of price_cents_per_kwh",derived
+revenue_identity_gap,float,fraction,"(revenue - price * sales) / revenue; near zero because EIA price is revenue over sales",derived
+source,string,,eia_api_v2 or synthetic,set by the pipeline

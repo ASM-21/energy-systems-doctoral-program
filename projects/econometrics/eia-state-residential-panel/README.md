@@ -44,7 +44,7 @@ which the tests check against the regression. The default is unweighted (each st
 
 ## Data dictionary
 
-One row per state-year in `outputs/<source>/panel.csv` (the full panel, including rows dropped from models). Units are as listed; prices and revenues are **nominal** dollars.
+One row per state-year in `outputs/<source>/panel.csv` (the full panel, including rows dropped from models). Units are as listed; prices and revenues are **nominal** dollars. The same dictionary is kept machine-readable in [`data-dictionary.csv`](data-dictionary.csv); `test_data_dictionary.py` fails if it, this table, the panel schema or the committed synthetic panel disagree.
 
 | Column | Type | Units | Definition |
 |---|---|---|---|
@@ -76,7 +76,7 @@ Missing source values (`null`, blank, `NA`, `NM`, `W`, `--`) stay missing; they 
     python -m unittest discover -s . -p "test_*.py" -v
     python run.py --source synthetic --output-dir outputs/synthetic
 
-`requirements.txt` pins exact versions (the environment CI tests on Python 3.12), so tables and the report reproduce byte for byte (a test checks this) and figures are regenerated from the same numbers.
+`requirements.txt` pins exact versions (the environment CI tests on Python 3.12), so tables, the report and the six figures reproduce byte for byte across reruns (a test checks all three; figures are saved without timestamp or software metadata).
 
 ### Fetching the real EIA data
 
@@ -132,7 +132,7 @@ These numbers describe a simulated world and are **not evidence about any real s
 
 ## Tests
 
-`test_panel.py` covers parsing (sector and aggregate filtering, unit conversion, thousands separators, missing values kept missing, unit-change, duplicate and non-positive rejection), the audit, the synthetic generator (determinism, exact match to the committed CSV, labels that cannot be mistaken for real states), and acquisition (URL contents, key redaction, pagination, cache reuse, hash invalidation, retry, refusal without a key). `test_analysis.py` covers exact slope recovery on noise-free data, the Frisch-Waugh-Lovell identity, two-way demeaning on an unbalanced panel, the complete-case sample, clustered versus conventional SEs, diagnostics, grouped cross-validation, sensitivity, and full runs on both the synthetic and the public code path, including byte-identical tables across reruns.
+`test_data_dictionary.py` keeps the data dictionary, the README table, the panel schema and the committed synthetic CSV in agreement. `test_panel.py` covers parsing (sector and aggregate filtering, unit conversion, thousands separators, missing values kept missing, unit-change, duplicate and non-positive rejection), the audit, the synthetic generator (determinism, exact match to the committed CSV, labels that cannot be mistaken for real states), and acquisition (URL contents, key redaction, pagination, cache reuse, hash invalidation, retry, refusal without a key). `test_analysis.py` covers exact slope recovery on noise-free data, the Frisch-Waugh-Lovell identity, two-way demeaning on an unbalanced panel, the complete-case sample, clustered versus conventional SEs, diagnostics, grouped cross-validation, sensitivity, and full runs on both the synthetic and the public code path, including byte-identical tables across reruns.
 
 ## Limitations
 

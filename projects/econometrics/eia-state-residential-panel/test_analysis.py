@@ -137,6 +137,9 @@ class EndToEndTest(unittest.TestCase):
                 self.assertEqual((Path(a) / name).read_bytes(), (Path(b) / name).read_bytes(), name)
             for fig in res["figures"]:
                 self.assertGreater((Path(a) / fig).stat().st_size, 1000)
+                # Figures carry no timestamp or software metadata, so a rerun in
+                # the pinned environment reproduces them byte for byte.
+                self.assertEqual((Path(a) / fig).read_bytes(), (Path(b) / fig).read_bytes(), fig)
             self.assertEqual(len(res["figures"]), 6)
             self.assertIn(run.BANNER, (Path(a) / "report.md").read_text(encoding="utf-8"))
             stored = json.loads((Path(a) / "results.json").read_text(encoding="utf-8"))
