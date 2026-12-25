@@ -155,6 +155,7 @@ Pick by research question. Choose **Y2-02** for policy evaluation, interconnecti
 - [ ] Write a pre-analysis plan with an estimand, an assignment mechanism and a falsification test before touching outcome data.
 - [ ] Defend a difference-in-differences or synthetic-control design against the strongest threat to it.
 - [ ] Explain when staggered adoption breaks two-way fixed effects and what to use instead.
+- [ ] Estimate cumulative incidence with competing exits and censoring, explain why one minus Kaplan-Meier overstates it, and say which question a cause-specific and a Fine-Gray hazard ratio each answer.
 
 **Y2-04 exit check:**
 

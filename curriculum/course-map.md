@@ -44,7 +44,7 @@ Year 2 is a flexible advanced-study stage rather than a fixed 12-month calendar.
 | ID | Course | Dependencies | Planned effort | Status |
 |---|---|---|---:|---|
 | Y2-01 | [Advanced Mathematical Methods](../courses/year-2/advanced-mathematics-energy-systems/README.md) | Year 1 math foundations; prerequisite diagnostic | 60–75 h | Planned |
-| Y2-02 | [Graduate Econometrics and Causal Inference](../courses/year-2/graduate-econometrics-causal-inference/README.md) | Y1-04 regression, probability, Python/R | 60–75 h | Planned |
+| Y2-02 | [Graduate Econometrics and Causal Inference](../courses/year-2/graduate-econometrics-causal-inference/README.md) | Y1-04 regression, probability, Python/R | 60–75 h | Planned; PS1–8, solutions and final project specification available |
 | Y2-03 | [Infrastructure Economics and Utility Investment](../courses/year-2/infrastructure-economics-utility-investment/README.md) | Y1-02 economics, Y1-03 regulation, introductory finance | 30–40 h | Planned; PS1–5 and assessment guidance available |
 | Y2-04 | [Electricity Market Design and Optimization](../courses/year-2/electricity-market-design-optimization/README.md) | Y1-01/Y1-02/Y1-03 and relevant Y2-01 optimization modules | 45–60 h | Planned; PS1–8, solutions and final project specification available |
 

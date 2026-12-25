@@ -1,7 +1,7 @@
 # Problem Set 1: Potential Outcomes, Selection, and Causal Graphs
 
 **Level:** Graduate econometrics / doctoral preparation  
-**Suggested effort:** 2–3 hours  
+**Suggested effort:** 3–4 hours (Problem 8 adds about 1 hour)  
 **Prerequisites:** OLS, conditional expectation, probability, basic regression  
 **Application:** DER interconnection process evaluation
 
@@ -88,6 +88,27 @@ Write a 400–600 word memo answering:
 “Can the Pennsylvania PUC's 2023–2025 aggregate EDC interconnection panel identify the causal effect of EDC-01's 2026 DER interconnection rule and DER management changes?”
 
 Your memo must define the proposed treatment, outcome, unit, timing, and estimand. It must state what the panel can describe, what it cannot identify, and the minimum additional data needed for a credible evaluation.
+
+## Problem 8. Omitted-variable bias, weighting, and what OLS averages (module 2)
+
+This problem covers module 2 (regression and selection). An EDC offers optional application assistance. Uptake \(D\) is voluntary, and large projects (\(X=1\)) take it up less often. The outcome \(Y\) is a utility decision within 90 days. The cells are synthetic.
+
+| Cell | Applications | Took assistance | Mean \(Y\), assisted | Mean \(Y\), not assisted |
+|---|---:|---:|---:|---:|
+| Small (\(X=0\)) | 600 | 400 | 0.80 | 0.70 |
+| Large (\(X=1\)) | 400 | 100 | 0.50 | 0.35 |
+
+Assume conditional independence given \(X\) holds.
+
+1. Compute the naive difference in mean outcomes between assisted and unassisted applications.
+2. Compute the propensity score \(e(x)=P(D=1\mid X=x)\) in each cell and check overlap.
+3. Compute the ATE, ATT and ATU by the g-formula from Problem 3.
+4. Compute the ATE by inverse-probability weighting, \(N^{-1}\sum_i [D_iY_i/e(X_i)-(1-D_i)Y_i/(1-e(X_i))]\), and the ATT by weighting controls by \(e(X)/(1-e(X))\). Explain why both equal the g-formula here.
+5. The short regression is \(Y=\alpha+\beta_s D+u\); the long regression is \(Y=\alpha+\beta_l D+\gamma X+v\). Derive the omitted-variable-bias formula \(\beta_s=\beta_l+\gamma\delta\), where \(\delta\) is the slope from regressing \(X\) on \(D\). Compute \(\beta_s\), \(\delta\), \(\gamma\) and \(\beta_l\), and sign the bias.
+6. Show that \(\beta_l\) is neither the ATE nor the ATT. Explain which weights OLS with an additive \(X\) term places on the cell effects, and which specification or estimator would target the ATE instead.
+7. Name one variable that would break conditional independence in this setting and give the direction in which it would bias the adjusted estimates.
+
+Run `python selection_adjustment.py` in the [randomized-experiments lab](../../../projects/econometrics/randomized-experiments/README.md) to check your arithmetic; it computes every quantity above exactly.
 
 ## Submission standard
 

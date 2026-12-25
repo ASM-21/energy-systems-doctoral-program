@@ -1,9 +1,9 @@
 # Y2-02 — Graduate Econometrics and Causal Inference for Energy Policy
 
-**Status:** Planned; activate after Y1-04 and the Year 1 progression gate.  
+**Status:** Planned; activate after Y1-04 and the Year 1 progression gate. The assessment sequence is drafted end to end: Problem Sets 1–8 with worked solutions, tested computational labs, and the [final project specification](final-project-specification.md). It has not yet been worked through by a learner.  
 **Level:** Advanced graduate / doctoral preparation  
 **Prerequisites:** Y1-04 or equivalent introductory econometrics; OLS, probability, statistical inference, linear algebra, and Python or R. Review the [OLS and robust inference lab](../../../projects/econometrics/ols-energy-demand/README.md) and complete the [pre-analysis plan template](pre-analysis-plan-template.md) before the applied modules.  
-**Planned effort:** Approximately 60–75 hours over 24–30 modular weeks, averaging about 2.5 hours per week within the program's total 3–5 hour budget. Study this as the primary course rather than stacking it with another full 2–3 hour course.  
+**Planned effort:** Approximately 60–75 hours over 24–30 modular weeks, averaging about 2.5 hours per week within the program's total 3–5 hour budget (see the workload table under Assessment). Study this as the primary course rather than stacking it with another full 2–3 hour course.  
 **Position in sequence:** Second Year 2 methods course. It builds on Y1-04 and supports original policy evaluation and the Pennsylvania DER research program.
 
 ## Why this course is necessary
@@ -44,16 +44,16 @@ By the end, the learner should be able to:
 |---|---|---|
 | 0. Causal foundations | Potential outcomes, counterfactuals, estimands, SUTVA, DAGs, assignment mechanisms | Define effects of interconnection process changes |
 | 1. Randomized experiments | Random assignment, ITT, TOT, compliance, randomization inference, precision | Randomized application assistance or pilot-program offers |
-| 2. Regression and selection | OLS, conditional independence, omitted-variable bias, functional form, weighting | Project mix and interconnection outcomes |
+| 2. Regression and selection | OLS, conditional independence, omitted-variable bias, functional form, weighting (PS1 Problems 2–4 and 8) | Project mix and interconnection outcomes |
 | 3. Panel data | Fixed effects, first differences, clustered inference, dynamic panels | EDC/feeder-year outcomes and utility investment |
 | 4. Difference-in-differences | Parallel trends, event studies, treatment heterogeneity, staggered adoption | Regulatory and DERMS policy changes |
 | 5. Instrumental variables | 2SLS, LATE, weak instruments, exclusion, monotonicity, overidentification | Quasi-random policy eligibility or geography-based instruments |
 | 6. Regression discontinuity | Sharp/fuzzy designs, bandwidth, continuity, manipulation, local effects | Program size thresholds and tariff eligibility |
 | 7. Synthetic control | Donor pools, pre-fit, placebo tests, inference, multiple treated units | Utility-specific policy or investment interventions |
-| 8. Survival and competing risks | Kaplan-Meier, Aalen-Johansen, cause-specific hazards, multi-state models | Application time-to-disposition and PTO |
+| 8. Survival and competing risks | Kaplan-Meier, Aalen-Johansen, cause-specific and subdistribution hazards, censoring, multi-state models (PS8) | Application time-to-disposition and PTO |
 | 9. Time series and forecasting | Stationarity, unit roots, cointegration, ARIMA, structural breaks, HAC | Load, prices, investment and DER trends |
 | 10. Interference and spatial designs | Spillovers, network exposure, partial interference, spatial dependence | Shared feeders, neighboring projects, congestion displacement |
-| 11. Research synthesis | Design-based reasoning, robustness, sensitivity, external validity, replication | Integrated energy-policy evaluation |
+| 11. Research synthesis | Design-based reasoning, robustness, sensitivity, external validity, replication ([final project](final-project-specification.md)) | Integrated energy-policy evaluation |
 
 Use the [pre-analysis plan template](pre-analysis-plan-template.md) to freeze the estimand, treatment definition, identification assumptions, primary outcome, inference method, censoring rules, power assumptions, and robustness checks before inspecting outcomes.
 
@@ -65,6 +65,15 @@ Use the [pre-analysis plan template](pre-analysis-plan-template.md) to freeze th
 - Final empirical or policy-evaluation proposal: 25%.
 
 A passing assignment must state the estimand and identification assumptions before presenting an estimator. Robustness checks do not rescue a fundamentally unidentified design.
+
+**Workload.** The published assessments account for the course's 60–75 hours as follows. These are planning estimates until a learner records actual hours.
+
+| Component | Hours |
+|---|---:|
+| Readings and module study, modules 0–11 (core texts, assigned papers, lab walk-throughs) | 19–20 |
+| Problem Sets 1–8 (3–4, 2–3, 3–4, 3–4, 3–4, 4–5, 5–7 and 4–6 hours), including their computational parts and memos | 27–37 |
+| [Final project](final-project-specification.md), including the pre-analysis plan and defense | 14–18 |
+| **Total** | **60–75** |
 
 ## Suggested pacing
 
@@ -90,8 +99,13 @@ A passing assignment must state the estimand and identification assumptions befo
 5. [Problem Set 5: Synthetic Control and Comparative Case Studies](problem-set-05-synthetic-control.md) and [worked solutions](problem-set-05-synthetic-control-solutions.md). Covers simplex-constrained weights, convex-hull support, pre-fit, in-space placebos, donor-pool design, and augmented methods.
 6. [Problem Set 6: Time-Series Interventions, Dynamic Models, and Forecasting](problem-set-06-time-series-interventions.md) and [worked solutions](problem-set-06-time-series-interventions-solutions.md). Covers segmented regression, HAC covariance, unit roots, cointegration, error correction, forecasting validation, and structural breaks.
 7. [Problem Set 7: Spatial Exposure, Network Spillovers, and Interference](problem-set-07-spatial-interference.md) and [worked solutions](problem-set-07-spatial-interference-solutions.md). Covers exposure mappings, direct and spillover estimands, randomized saturation, network reflection, spatial dependence, and interference in DID.
+8. [Problem Set 8: Survival Analysis, Competing Risks, and Multi-State Models](problem-set-08-survival-competing-risks.md) and [worked solutions](problem-set-08-survival-competing-risks-solutions.md). Covers Kaplan-Meier by hand, why one minus Kaplan-Meier overstates a cause-specific outcome, Aalen-Johansen cumulative incidence, cause-specific versus Fine-Gray hazards, administrative versus informative censoring with bounds, a multi-state model of study stages, and a design memo on causal limits, on a labeled synthetic cohort with known answers.
 
-**Computational companions:** [Randomized experiments and power lab](../../../projects/econometrics/randomized-experiments/README.md), [difference-in-differences lab](../../../projects/econometrics/difference-in-differences/README.md), [synthetic-control lab](../../../projects/econometrics/synthetic-control/README.md), and [interrupted-time-series lab](../../../projects/econometrics/interrupted-time-series/README.md). The synthetic-control lab fits simplex-constrained donor weights using pre-period data only; its placebo rank is descriptive, not a design-based p-value. The interrupted-time-series lab compares Newey–West HAC OLS with AR(1)-error feasible GLS, and reports raw/whitened residual diagnostics. All labs use synthetic data and do not estimate real utility effects.
+Problem Set 1 covers module 2 as well as module 0: Problems 2–4 treat selection bias, conditional independence, overlap and the g-formula, and Problem 8 adds the omitted-variable-bias formula, inverse-probability weighting, and the variance weights OLS places on heterogeneous effects. Functional-form choice beyond saturated cells is not yet assessed separately.
+
+**Final project:** [Final project specification](final-project-specification.md), tied to the [pre-analysis plan template](pre-analysis-plan-template.md): an empirical policy-evaluation paper or a research-design paper, with a plan frozen before outcomes are examined and a rubric.
+
+**Computational companions:** [Randomized experiments and power lab](../../../projects/econometrics/randomized-experiments/README.md) (with `selection_adjustment.py` for PS1 Problem 8), [competing-risks survival lab](../../../projects/econometrics/competing-risks-survival/README.md) (with `ps8_solutions.py` for PS8), [difference-in-differences lab](../../../projects/econometrics/difference-in-differences/README.md), [synthetic-control lab](../../../projects/econometrics/synthetic-control/README.md), and [interrupted-time-series lab](../../../projects/econometrics/interrupted-time-series/README.md). The synthetic-control lab fits simplex-constrained donor weights using pre-period data only; its placebo rank is descriptive, not a design-based p-value. The interrupted-time-series lab compares Newey–West HAC OLS with AR(1)-error feasible GLS, and reports raw/whitened residual diagnostics. All labs use synthetic data and do not estimate real utility effects.
 
 ## Core texts and references
 
@@ -114,7 +128,7 @@ The [PA distribution DER interconnection capstone](../../../projects/policy-anal
 
 ## Final project and completion gate
 
-The final project should answer a focused energy-policy or infrastructure question, or document why available evidence cannot support the proposed estimand. Required components:
+The [final project specification](final-project-specification.md) gives the tracks, milestones and rubric. The final project should answer a focused energy-policy or infrastructure question, or document why available evidence cannot support the proposed estimand. Required components:
 - a pre-analysis plan specifying the estimand, treatment, comparison, sample, outcomes, identification assumptions, and inference strategy;
 - a literature and institutional review;
 - data provenance, a data dictionary, exclusions, and measurement audit;
@@ -128,4 +142,4 @@ A causal claim is not required if the design is not credible. A well-supported d
 
 ## Next step
 
-After completing the core identification and panel/time-series modules, apply the methods to a feasible research question or continue to [Y2-04 — Electricity Market Design and Optimization](../electricity-market-design-optimization/README.md). Use the Pennsylvania capstone only within its documented data limits. A causal research paper requires a credible design and suitable data, not simply completion of this course.
+The next development step is a learner pass through Problem Sets 1 and 8 and the final project milestones to calibrate the hour estimates, followed by an independent review of the solution notes. After completing the core identification and panel/time-series modules, apply the methods to a feasible research question or continue to [Y2-04 — Electricity Market Design and Optimization](../electricity-market-design-optimization/README.md). Use the Pennsylvania capstone only within its documented data limits. A causal research paper requires a credible design and suitable data, not simply completion of this course.

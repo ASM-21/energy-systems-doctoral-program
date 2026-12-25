@@ -140,6 +140,7 @@ nav:
           - Y2-02 Graduate econometrics and causal inference:
               - Course guide: courses/year-2/graduate-econometrics-causal-inference/README.md
               - Pre-analysis plan template: courses/year-2/graduate-econometrics-causal-inference/pre-analysis-plan-template.md
+              - Final project specification: courses/year-2/graduate-econometrics-causal-inference/final-project-specification.md
               - Problem sets:
                   - PS1 Potential outcomes: courses/year-2/graduate-econometrics-causal-inference/problem-set-01-potential-outcomes.md
                   - PS2 Randomized experiments: courses/year-2/graduate-econometrics-causal-inference/problem-set-02-randomized-experiments.md
@@ -148,6 +149,7 @@ nav:
                   - PS5 Synthetic control: courses/year-2/graduate-econometrics-causal-inference/problem-set-05-synthetic-control.md
                   - PS6 Time-series interventions: courses/year-2/graduate-econometrics-causal-inference/problem-set-06-time-series-interventions.md
                   - PS7 Spatial interference: courses/year-2/graduate-econometrics-causal-inference/problem-set-07-spatial-interference.md
+                  - PS8 Survival and competing risks: courses/year-2/graduate-econometrics-causal-inference/problem-set-08-survival-competing-risks.md
               - Worked solutions:
                   - PS1: courses/year-2/graduate-econometrics-causal-inference/problem-set-01-potential-outcomes-solutions.md
                   - PS2: courses/year-2/graduate-econometrics-causal-inference/problem-set-02-randomized-experiments-solutions.md
@@ -156,6 +158,7 @@ nav:
                   - PS5: courses/year-2/graduate-econometrics-causal-inference/problem-set-05-synthetic-control-solutions.md
                   - PS6: courses/year-2/graduate-econometrics-causal-inference/problem-set-06-time-series-interventions-solutions.md
                   - PS7: courses/year-2/graduate-econometrics-causal-inference/problem-set-07-spatial-interference-solutions.md
+                  - PS8: courses/year-2/graduate-econometrics-causal-inference/problem-set-08-survival-competing-risks-solutions.md
           - Y2-03 Infrastructure economics and utility investment:
               - Course guide: courses/year-2/infrastructure-economics-utility-investment/README.md
               - Problem sets:
