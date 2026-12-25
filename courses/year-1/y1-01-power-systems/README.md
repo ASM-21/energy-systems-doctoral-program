@@ -84,7 +84,7 @@ The report must include equations, units, input provenance, solver/software vers
 
 ## Model boundaries
 
-The balanced first-order radial feeder screen is a screening approximation. The IEEE 13-node OpenDSS benchmark is a nonlinear unbalanced AC simulation of a published test feeder. They are not a direct numerical validation pair because their network data and assumptions differ. A matched reduced-network comparison is a separate validation exercise.
+The balanced first-order radial feeder screen is a screening approximation. The IEEE 13-node OpenDSS benchmark is a nonlinear unbalanced AC simulation of a published test feeder. They are not a direct numerical validation pair because their network data and assumptions differ. The matched comparison is EXT1: the [AC power-flow lab](../../../projects/power-systems/ac-power-flow-newton/README.md) solves the LAB2 feeder itself with balanced AC Newton-Raphson and reports the screen's error envelope and the solver's convergence limits. The [Y1-01 validation record](../../../projects/power-systems/VALIDATION-Y1-01.md) maps each lab acceptance criterion to its evidence.
 
 The three-bus DC power-flow lab omits voltage magnitude, reactive power, losses, and AC feasibility. The learner must identify these exclusions when interpreting results.
 

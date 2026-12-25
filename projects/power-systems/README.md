@@ -32,4 +32,4 @@ The first three projects assume Y1-01 power-system foundations and basic Python.
 - Flexible export envelopes are synthetic operating constraints, not approved tariffs or protection settings.
 - Reliability and network-flow outputs are not PJM/utility reliability metrics or N-1 security certification.
 
-Use each project README for its equations, data provenance, run commands, tests, benchmark, and limits.
+Use each project README for its equations, data provenance, run commands, tests, benchmark, and limits. The [Y1-01 validation record](VALIDATION-Y1-01.md) maps the Y1-01 lab acceptance criteria to this evidence, including the screen-versus-AC error envelope and the Newton solver's convergence limits.
