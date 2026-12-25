@@ -39,7 +39,7 @@ Solid arrows are the main sequence. Dashed arrows are taken when the research qu
 | 1e. [Year 1 integration project](../courses/year-1/README.md) | One question answered end to end with public evidence | 25 | 6 | 51 | Active |
 | 2a. [Y2-01 Advanced mathematics](../courses/year-2/advanced-mathematics-energy-systems/README.md) | Proof, optimization, duality, stochastic and network methods | 60–75 | 15–19 | 66–70 | Planned |
 | 2b. Primary branch: [Y2-02 Econometrics](../courses/year-2/graduate-econometrics-causal-inference/README.md) **or** [Y2-04 Market design](../courses/year-2/electricity-market-design-optimization/README.md) | Identification **or** OPF, reserves, commitment, market power | 45–75 | 11–19 | 77–89 | Planned |
-| 2c. [Y2-03 Infrastructure economics](../courses/year-2/infrastructure-economics-utility-investment/README.md) (if needed) | Revenue requirements, rate design, investment incentives | 30–40 | 8–10 | 85–99 | Planned |
+| 2c. [Y2-03 Infrastructure economics](../courses/year-2/infrastructure-economics-utility-investment/README.md) (if needed) | Revenue requirements, cost allocation, rate design, investment timing | 30–40 | 8–10 | 85–99 | Planned |
 | 2d. Year 2 research synthesis | Reproducible paper with sensitivity analysis | 25–40 | 6–10 | 91–109 | Planned |
 | 3. [Year 3 policy and strategic systems](../courses/year-3/README.md) | Climate policy, grid integration, institutions, energy security | To be set | To be set | — | Roadmap |
 | 4+. Specialization | Original research in one concentration | Open-ended | — | — | Open-ended |
@@ -176,6 +176,9 @@ Pick by research question. Choose **Y2-02** for policy evaluation, interconnecti
 
 - [ ] Build a revenue requirement from rate base, cost of capital and depreciation, and reconcile it to class revenues.
 - [ ] Show who bears a cost overrun under cost-of-service, formula rates and a performance-based plan.
+- [ ] Show how much class revenue moves between coincident-peak, non-coincident and average-and-excess allocators and between minimum-system and zero-intercept classification, and why a revenue-neutral fixed-charge increase raises most customers' bills when usage is right-skewed.
+- [ ] Value the option to defer a lumpy upgrade, separate it from the value of timing under certainty, and say what lead time or a planning criterion would change the trigger.
+- [ ] Write a source-traceable memo on a public docket that passes the [final synthesis rubric](../courses/year-2/infrastructure-economics-utility-investment/final-synthesis-specification.md#rubric).
 
 ### Stage 2d. Year 2 research synthesis
 
