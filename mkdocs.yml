@@ -195,6 +195,7 @@ nav:
           - Scope (roadmap): courses/year-3/README.md
       - Course references: library/course-catalog.md
       - Core reading list: library/reading-list.md
+      - Source registry: library/source-registry.md
       - Course page template: curriculum/course-template.md
       - Glossary: curriculum/glossary.md
   - Computational projects:
