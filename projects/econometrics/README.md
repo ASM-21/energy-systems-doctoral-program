@@ -6,11 +6,11 @@ These projects build from regression diagnostics toward experimental design, pan
 
 1. [OLS and robust inference](ols-energy-demand/README.md) — regression, heteroskedasticity-robust standard errors, and diagnostics.
     - Public-data companion: [EIA state residential electricity panel](eia-state-residential-panel/README.md), a state-year panel from the EIA API with a synthetic fallback, fixed effects, clustered inference, and an explicit association, prediction and causation split.
-2. [Randomized experiments](randomized-experiments/README.md) — ITT, Neyman inference, randomization inference, power, and cluster design.
+2. [Randomized experiments](randomized-experiments/README.md) — ITT, Neyman inference, randomization inference, power, cluster design, and a selection-on-observables companion (OVB, g-formula, weighting).
 3. [Difference-in-differences](difference-in-differences/README.md) — 2×2 DID and cohort-time ATT with never-treated controls.
 4. [Synthetic control](synthetic-control/README.md) — pre-period-only donor weights, fit diagnostics, and placebo comparisons.
 5. [Interrupted time series](interrupted-time-series/README.md) — segmented regression, HAC inference, autocorrelation, and placebo dates.
-6. [Competing-risks survival analysis](competing-risks-survival/README.md) — censoring, Kaplan-Meier net risk, and Aalen-Johansen cumulative incidence.
+6. [Competing-risks survival analysis](competing-risks-survival/README.md) — censoring, Kaplan-Meier net risk, Aalen-Johansen cumulative incidence, cause-specific and Fine-Gray hazards, and multi-state models (Y2-02 Problem Set 8).
 
 ## Prerequisites
 
