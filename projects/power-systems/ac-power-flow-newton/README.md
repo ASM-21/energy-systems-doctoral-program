@@ -38,10 +38,11 @@ python -m pip install -r requirements.txt
 python run.py                                  # both parts, 12.47 kV feeder
 python run.py --v-base-kv 4.16 --step-kw 10    # a feeder where voltage binds
 python run.py --der-kvar-per-kw -0.3           # DER absorbing reactive power
+python validation.py                           # balance check, error envelope, convergence limits
 python -m unittest discover -s . -p "test_*.py" -v
 ```
 
-Outputs go to `outputs/` (`part_a_buses.csv`, `part_b_feeder_sweep.csv`).
+Outputs go to `outputs/` (`part_a_buses.csv`, `part_b_feeder_sweep.csv`, `validation_summary.json`).
 
 ## Results this code produces
 
@@ -57,6 +58,25 @@ Outputs go to `outputs/` (`part_a_buses.csv`, `part_b_feeder_sweep.csv`).
 | 4.16 kV, DER absorbing 0.3 kvar/kW | 720 kW (screen has no DER kvar) | 850 kW | Voltage relieved, then thermal |
 
 At 12.47 kV the feeder is short enough that the screen's largest max-voltage error over a 0 to 3 MW sweep is 0.0013 pu and the hosting answer is identical. At 4.16 kV the same impedances matter about nine times more, the screen overstates voltage rise (it holds |V| at 1.0 in the denominator and ignores losses), and it under-reports hosting capacity by 40 kW, about 5%. Reactive absorption cuts thermal headroom on the 12.47 kV feeder but adds 90 kW on the 4.16 kV one, which a screen without a DER reactive term cannot see at all.
+
+## Validation and convergence limits
+
+`validation.py` adds three checks that the tests also run. All numbers below come from `python validation.py` (DER at bus 4, 10 kW steps from 0 to 3 MW).
+
+**Independent nodal balance.** Each bus's net injection is rebuilt from the per-branch pi-equivalent flows, not from the admittance matrix the solver used. On the three-bus case the branch sums match the Ybus injections to 2.1e-15 pu and the specified P and Q to 2.4e-13 pu; on the feeder at 900 kW (12.47 kV) the branch sums match the specification to 5.8e-14 pu. A test confirms the check does flag an unconverged flat start.
+
+**Screen error envelope.** "Inside band" counts only points where every AC voltage is within 0.95 to 1.05 pu.
+
+| Case | Largest max-voltage error, whole sweep | Inside band | Screen vs AC first violation |
+|---|---:|---:|---|
+| 12.47 kV, unity power factor | 0.0013 pu | 0.0013 pu | 900 kW, 900 kW |
+| 4.16 kV, unity power factor | 0.0700 pu | 0.0041 pu | 720 kW, 760 kW |
+| 12.47 kV, DER absorbing 0.3 kvar/kW | 0.0076 pu | 0.0076 pu | 900 kW, 850 kW |
+| 4.16 kV, DER absorbing 0.3 kvar/kW | 0.1256 pu | 0.0248 pu | 720 kW, 850 kW |
+
+In every exporting point the screen's maximum voltage is at or above the AC value, so on this feeder the screen errs on the conservative side for overvoltage. The large whole-sweep errors at 4.16 kV occur far outside the band, where the linear recursion has no meaning. The reactive-absorption rows mostly measure a scope gap (the screen has no DER kvar term), not an approximation error. Newton needs at most 4 iterations at 12.47 kV and 5 at 4.16 kV anywhere in these sweeps.
+
+**Convergence boundary.** Newton from a flat start keeps converging far beyond any hosting answer. Scanning DER export in 1 MW steps, it converges through 184,000 kW at 12.47 kV (maximum voltage 1.907 pu) and through 20,000 kW at 4.16 kV (1.883 pu), more than 20 times the AC hosting answer, at voltages no feeder could operate at. **Convergence shows the equations were solved; it does not show the operating point is acceptable.** Near the limit the behaviour is erratic: in an even 21-point probe of the last 1 MW interval, only 14 points converge at 12.47 kV (8 of them to a second, low-voltage solution) and 11 at 4.16 kV (1 low-voltage). Scaling all loads with no DER, Newton converges up to 86.22 times the base snapshot at 12.47 kV and 9.59 times at 4.16 kV, ending with a minimum voltage near 0.45 pu, which is the approach to voltage collapse rather than a usable operating point. Because convergence need not be monotone in the scanned quantity, these are located boundaries on the scanned path, not proofs that every smaller case converges.
 
 ## Required interpretation
 

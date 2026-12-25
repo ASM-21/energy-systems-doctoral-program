@@ -195,6 +195,7 @@ nav:
           - Scope (roadmap): courses/year-3/README.md
       - Course references: library/course-catalog.md
       - Core reading list: library/reading-list.md
+      - Source registry: library/source-registry.md
       - Course page template: curriculum/course-template.md
       - Glossary: curriculum/glossary.md
   - Computational projects:
@@ -215,6 +216,7 @@ nav:
           - Transmission expansion benefits: projects/power-systems/transmission-expansion-benefits/README.md
           - AC feasibility of a DC-OPF dispatch: projects/power-systems/ac-feasibility-of-dc-opf/README.md
           - IEEE 13-node OpenDSS benchmark: projects/power-systems/radial-der-hosting-capacity/benchmarks/ieee13-opendss/README.md
+          - Y1-01 lab validation record: projects/power-systems/VALIDATION-Y1-01.md
       - Energy economics:
           - Learning path: projects/energy-economics/README.md
           - Merit-order dispatch: projects/energy-economics/merit-order-dispatch/README.md
@@ -232,6 +234,7 @@ nav:
           - OLS and robust inference: projects/econometrics/ols-energy-demand/README.md
           - OLS lab data dictionary: projects/econometrics/ols-energy-demand/data-dictionary.md
           - EIA state residential panel: projects/econometrics/eia-state-residential-panel/README.md
+          - Y1-04 lab validation record: projects/econometrics/VALIDATION-Y1-04.md
           - Randomized experiments: projects/econometrics/randomized-experiments/README.md
           - Difference-in-differences: projects/econometrics/difference-in-differences/README.md
           - Synthetic control: projects/econometrics/synthetic-control/README.md

@@ -3,6 +3,8 @@
 **Verification date:** 2026-11-20  
 **Policy:** This is a curriculum benchmarking catalog, not a list of courses the learner is enrolled in. Catalog presence, recent offering information, public syllabus availability, and enrollment availability are separate facts. Recheck each before using a course as a current offering.
 
+Page status and syllabus status for every course page cited in the curriculum, including the MIT OpenCourseWare and Stanford ECON 256 pages cited in course READMEs, are tracked separately in [`course-catalog.csv`](course-catalog.csv) and checked with the [source registry](source-registry.md).
+
 ## Verified institutional references
 
 | Institution | Course | Official evidence | Status and relevance |

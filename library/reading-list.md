@@ -1,6 +1,6 @@
 # Core Reading List
 
-**Last bibliographic verification:** 2026-11-22. Links point to publishers or original journal records where possible. Availability, prices, and edition status can change; check a library before purchasing.
+**Last bibliographic verification:** 2026-11-22. Links point to publishers or original journal records where possible. Availability, prices, and edition status can change; check a library before purchasing. Each source below has a row in the [source registry](source-registry.md), which records its official record, verification date and status, and flags links or names found broken or outdated.
 
 ## Power systems and electricity economics
 
