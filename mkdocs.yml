@@ -196,6 +196,9 @@ nav:
               - Final project specification: courses/year-2/electricity-market-design-optimization/final-project-specification.md
       - Year 3 — Policy and strategic systems:
           - Scope (roadmap): courses/year-3/README.md
+          - Y3-01 Climate economics and policy evaluation: courses/year-3/climate-economics-policy-evaluation/README.md
+          - Y3-02 Grid integration, storage, transmission and DER: courses/year-3/grid-integration-storage-transmission-der/README.md
+          - Y3-03 Energy institutions, security and industrial policy: courses/year-3/energy-institutions-security-industrial-policy/README.md
       - Course references: library/course-catalog.md
       - Core reading list: library/reading-list.md
       - Source registry: library/source-registry.md
