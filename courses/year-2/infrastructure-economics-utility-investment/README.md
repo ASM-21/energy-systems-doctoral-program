@@ -1,9 +1,9 @@
 # Y2-03 — Infrastructure Economics and Utility Investment
 
-**Status:** Planned; Problem Sets 1–5 and worked solutions/guidance are available. The computational companion and final course synthesis remain in development.  
+**Status:** Planned. Problem Sets 1–6 with worked solutions or an assessment guide, a tested computational companion, and the final synthesis specification are available. The course is not activated until the companion and the Problem Set 5 case have been independently reviewed (see the completion gate).  
 **Level:** Graduate / applied regulatory economics  
 **Prerequisites:** Y1-02 Energy Economics and Y1-03 Markets, Regulation, and PJM or equivalent; introductory corporate finance, calculus, and statistics.  
-**Planned effort:** 30–40 hours over approximately 10–14 weeks at 2.5–3 hours per week, studied as the primary course within the total 3–5 hour weekly program budget.  
+**Planned effort:** 30–40 hours over approximately 10–16 weeks at 2.5–3 hours per week, studied as the primary course within the total 3–5 hour weekly program budget.  
 **Position in sequence:** Applied bridge between energy economics, utility regulation, infrastructure capital planning, and investment policy.
 
 ## Course question
@@ -29,16 +29,20 @@ By the end of the course, the learner should be able to:
 
 ## Course sequence
 
-| Module | Topic | Approx. effort |
-|---|---|---:|
-| 1 | Utility financial statements and regulatory accounting | 4 h |
-| 2 | Rate base, depreciation, and revenue requirement | 5 h |
-| 3 | Capital structure, WACC, and allowed return | 4 h |
-| 4 | Cost allocation and rate design | 5 h |
-| 5 | Regulatory incentives, lag, and performance regulation | 4 h |
-| 6 | Capital budgeting, uncertainty, and real options | 5 h |
-| 7 | Distribution investment, DER, and cost recovery | 4 h |
-| 8 | Regulatory filing analysis and synthesis | 5–9 h |
+| Module | Topic | Assessment | Approx. effort |
+|---|---|---|---:|
+| 1 | Utility financial statements and regulatory accounting | Problem Set 1 | 1–2 h |
+| 2 | Rate base, depreciation, and revenue requirement | Problem Set 1 | 2 h |
+| 3 | Capital structure, WACC, and allowed return | Problem Set 1 | 2 h |
+| 4 | Cost allocation and rate design | Problem Set 2 | 3–4 h |
+| 5 | Regulatory incentives, lag, and performance regulation | Problem Set 3 | 3–4 h |
+| 6 | Capital budgeting, uncertainty, and real options | Problem Set 4 | 3–4 h |
+| 7 | Distribution investment, DER, and cost recovery: the public docket case | Problem Set 5 | 5–7 h |
+| 8 | Allocator choice, bill distributions, and investment deferral | Problem Set 6 | 4–5 h |
+| 9 | Regulatory filing analysis and synthesis | Final synthesis | 7–10 h |
+| | **Total** | | **30–40 h** |
+
+Module 1–3 hours include the readings; Problem Set 1 (3–4 hours) is the assessment for all three.
 
 ## Core analytical framework
 
@@ -68,9 +72,12 @@ for a simplified debt/equity capital structure with tax-deductible interest. Reg
 - [Problem Set 4 solution notes](problem-set-04-capital-budgeting-uncertainty-solutions.md)
 - [Problem Set 5: Pennsylvania distribution investment and DER integration case](problem-set-05-pennsylvania-distribution-investment-case.md)
 - [Problem Set 5 assessment guide](problem-set-05-pennsylvania-distribution-investment-case-guide.md)
+- [Problem Set 6: Allocator choice, bill distributions, and investment deferral](problem-set-06-allocators-bills-deferral.md)
+- [Problem Set 6 solution notes](problem-set-06-allocators-bills-deferral-solutions.md)
+- [Final synthesis specification](final-synthesis-specification.md)
 - [Computational companion: utility regulatory economics](../../../projects/energy-economics/utility-regulatory-economics/README.md)
 
-The Pennsylvania distribution investment case is now specified with a detailed evidence rubric. A computational companion makes the cost-allocation, rate-design, incentive, and capital-budgeting calculations reproducible. The final course synthesis must integrate the case memo, source register, risk register, and tested model. Each assignment distinguishes accounting identities from economic welfare claims.
+The Pennsylvania distribution investment case is specified with a detailed evidence rubric. Problem Set 6 uses the companion's extensions on a synthetic three-class system to show how much allocator and classification choices move class revenue, which customers inside a class see bill increases, and when deferring a lumpy upgrade pays. The final synthesis integrates the Problem Set 5 case, its source and risk registers, and the tested model into one memo. Each assignment distinguishes accounting identities from economic welfare claims.
 
 ## Recommended references
 
@@ -80,6 +87,8 @@ The Pennsylvania distribution investment case is now specified with a detailed e
 - Joskow, Paul L. “Incentive Regulation in Theory and Practice: Electricity Distribution and Transmission Networks.” In *Economic Regulation and Its Reform: What Have We Learned?*, University of Chicago Press, 2014.
 - FERC, *Uniform System of Accounts Prescribed for Public Utilities and Licensees*, 18 CFR Part 101: https://www.ecfr.gov/current/title-18/chapter-I/subchapter-C/part-101
 - NARUC, *Electric Utility Cost Allocation Manual*, 1992. Use as a methodological reference, not as a substitute for the applicable state commission's rules.
+- Lazar, Jim, Paul Chernick, William Marcus, and Mark LeBel. *Electric Cost Allocation for a New Era: A Manual*. Regulatory Assistance Project, January 2020. A more recent methods manual; like NARUC's, it describes arguments, not rules.
+- Dixit, Avinash K., and Robert S. Pindyck. *Investment under Uncertainty*. Princeton University Press, 1994. The standard treatment of irreversible investment and the option to wait (Problem Set 6).
 
 ## Research and practical relevance
 
@@ -87,7 +96,7 @@ The course's applied work should use public commission dockets, utility annual r
 
 ## Computational and empirical work
 
-A standard-library Python companion now implements separate cost-pool allocation, three-part tariff arithmetic, representative bills, simplified regulatory-incentive comparisons, annuity factors, and scenario-weighted NPV. Unit tests check reconciliation and benchmark calculations. It is a synthetic teaching model, not a tariff engine or rate-case accounting system. Further work should add class-specific bill distributions, alternative allocators, and more detailed stochastic investment models using public data only.
+A standard-library Python companion implements separate cost-pool allocation, three-part tariff arithmetic, representative bills, simplified regulatory-incentive comparisons, annuity factors, and scenario-weighted NPV. Its Problem Set 6 extensions add class demand determinants and alternative allocators (1CP, 4CP, 12CP, NCP, average and excess) with minimum-system and zero-intercept classification, bill-change distributions over a seeded synthetic customer sample, and a build-or-wait deferral model solved exactly on a binomial load lattice and checked by path enumeration and seeded Monte Carlo. Unit tests check reconciliation to the revenue requirement, brute-force recomputations and seed reproducibility. It is a synthetic teaching model, not a tariff engine or rate-case accounting system. Further work could add metered interval data from public sources, a second source of uncertainty in the deferral model, and non-wires alternatives.
 
 Useful public sources include [FERC Form 1](https://www.ferc.gov/industries-data/electric/general-information/electric-industry-forms/form-1), [EIA electricity data](https://www.eia.gov/electricity/data/), and the [Pennsylvania PUC](https://www.puc.pa.gov/). The applied case must identify the proceeding's legal status and test year, and must not use confidential employer or customer records.
 
@@ -95,14 +104,16 @@ Useful public sources include [FERC Form 1](https://www.ferc.gov/industries-data
 
 | Assessment | Weight | Course modules |
 |---|---:|---|
-| Problem Set 1: Revenue requirement, rate base, and WACC | 15% | 1–3 |
-| Problem Set 2: Cost allocation and rate design | 15% | 4 |
-| Problem Set 3: Regulatory lag and performance regulation | 15% | 5 |
-| Problem Set 4: Capital budgeting under uncertainty | 15% | 6 |
-| Problem Set 5: Pennsylvania distribution investment case | 40% | 7–8 |
+| Problem Set 1: Revenue requirement, rate base, and WACC | 10% | 1–3 |
+| Problem Set 2: Cost allocation and rate design | 10% | 4 |
+| Problem Set 3: Regulatory lag and performance regulation | 10% | 5 |
+| Problem Set 4: Capital budgeting under uncertainty | 10% | 6 |
+| Problem Set 5: Pennsylvania distribution investment case | 20% | 7 |
+| Problem Set 6: Allocator choice, bill distributions, and deferral | 10% | 8 |
+| Final synthesis: investment and regulatory memo | 30% | 9 |
 | **Total** | **100%** | |
 
-The weights are the planned grading architecture for the complete course. Problem Sets 1–4 test transferable analytical methods; Problem Set 5 is the integrative applied case. A submission must meet the [program rubric](../../../ACADEMIC_STANDARDS.md), regardless of numerical score. The course is not activated until the case materials and computational companion pass review.
+The weights are the planned grading architecture for the complete course. Problem Sets 1–4 and 6 test transferable analytical methods; Problem Set 5 is the applied case, and the final synthesis turns it into the course's completion memo, scored with its own [rubric](final-synthesis-specification.md#rubric). A submission must meet the [program rubric](../../../ACADEMIC_STANDARDS.md), regardless of numerical score. The course is not activated until the case materials and computational companion pass review.
 
 ## Assessment standard
 
@@ -118,21 +129,21 @@ A strong submission:
 
 ## Completion evidence
 
-Submit a revenue-requirement workbook or script, a short rate-design comparison, a source register for one public regulatory proceeding, and a 2,000–3,000 word investment memo consistent with Problem Set 5. A model without a clear institutional interpretation is incomplete.
+Submit a revenue-requirement workbook or script, a short rate-design comparison, a source register for one public regulatory proceeding, and the 2,000–3,000 word investment and regulatory memo specified in the [final synthesis](final-synthesis-specification.md). A model without a clear institutional interpretation is incomplete.
 
 
 ## Completion gate
 
-The course remains planned until the computational companion is independently reviewed, the Pennsylvania case has a completed exemplar or instructor-quality benchmark, and the final course synthesis and workload have been reviewed. When activated, completion should require:
+The course remains planned until the computational companion is independently reviewed, the Pennsylvania case has a completed exemplar or instructor-quality benchmark, and the final synthesis specification and workload have been reviewed. When activated, completion should require:
 - all required problem sets attempted and corrected;
 - a reproducible revenue-requirement and rate-design model;
 - a primary-source review of one public rate proceeding;
 - a sensitivity analysis that identifies who bears material risks;
-- a 2,000–3,000 word investment/regulatory memo;
+- a 2,000–3,000 word investment/regulatory memo that passes the [final synthesis rubric](final-synthesis-specification.md#rubric);
 - a self-assessment against the [program rubric](../../../ACADEMIC_STANDARDS.md).
 
-The currently published Problem Sets 1–5 are assessed modules, not evidence that the full course is ready or complete.
+The currently published Problem Sets 1–6 and the synthesis specification are assessment materials, not evidence that the course is ready or that any learner has completed it.
 
 ## Next step
 
-Complete the Pennsylvania case using a current public docket, then integrate the calculations into a single source-traceable investment memo. Then use the [Y2-04 market-design sequence](../electricity-market-design-optimization/README.md) or the Year 2 research capstone to integrate engineering constraints, market outcomes, and utility investment incentives. This course remains planned until its full assessment set and applied case have been reviewed.
+Complete the Pennsylvania case using a current public docket, work Problem Set 6, then integrate the calculations into the single source-traceable memo the [final synthesis](final-synthesis-specification.md) specifies. Then use the [Y2-04 market-design sequence](../electricity-market-design-optimization/README.md) or the Year 2 research capstone to integrate engineering constraints, market outcomes, and utility investment incentives. This course remains planned until its assessment set, companion and applied case have been reviewed.
