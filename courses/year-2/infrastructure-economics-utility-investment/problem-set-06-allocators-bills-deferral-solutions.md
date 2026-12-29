@@ -76,7 +76,7 @@ Every cell sums to $300 million (checked in `test_ps6_case.py`). Ranges: residen
 
 ## Problem 4: Who sees bill increases?
 
-The current energy rate is **3.079 ¢/kWh**; with the $12 customer charge the sample's mean bill is $445.99, equal to base-case residential revenue per customer. The fixed charge recovers 32.3% of class revenue. The sample's mean usage is 9,808 kWh and its median 8,468 kWh.
+The current energy rate is **3.079 ¢/kWh**; with the $12 customer charge the sample's mean bill is $445.99, equal to base-case residential revenue per customer. The fixed charge recovers 32.3% of class revenue. The sample's mean usage is 9,808 kWh and its median 8,468 kWh. The rate is calibrated so that the sample, not the class, recovers revenue per customer: at the class's own 10,000 kWh per customer it would be 3.020 ¢/kWh. The lognormal's theoretical mean is 8,600 × exp(0.55²/2) = 10,004 kWh, so the 2% shortfall is sampling error (about 2.3 standard errors of the mean at n = 5,000); a larger or reseeded sample moves the rate, not the conclusions below.
 
 | | A | B | C | D |
 |---|---:|---:|---:|---:|

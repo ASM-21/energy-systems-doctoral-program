@@ -114,7 +114,7 @@ Use the public Pennsylvania proceeding you selected for Problem Set 5. Record fo
 
 - National Association of Regulatory Utility Commissioners. *Electric Utility Cost Allocation Manual*. NARUC, 1992. The chapters on distribution plant classification and demand allocation.
 - Lazar, Jim, Paul Chernick, William Marcus, and Mark LeBel. *Electric Cost Allocation for a New Era: A Manual*. Regulatory Assistance Project, January 2020.
-- Borenstein, Severin. "The Economics of Fixed Cost Recovery by Utilities." Energy Institute at Haas Working Paper WP-272R, revised July 2016; published in *The Electricity Journal*, 2016.
+- Borenstein, Severin. "The Economics of Fixed Cost Recovery by Utilities." Energy Institute at Haas Working Paper WP-272R, revised July 2016; published in *The Electricity Journal* 29(5), 2016.
 - Dixit, Avinash K., and Robert S. Pindyck. *Investment under Uncertainty*. Princeton University Press, 1994. Chapters 1 and 2 on irreversibility and the option to wait.
 
 The two manuals describe methods in use and the arguments made for and against each; neither is a rule. Only the commission's orders and the approved tariff establish what a Pennsylvania utility actually uses.
