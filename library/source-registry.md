@@ -5,7 +5,7 @@
 **Checker:** `scripts/check_sources.py`, run in CI by `.github/workflows/source-registry.yml`  
 **Last full check:** 2026-12-25
 
-The registry is the machine-readable record behind the [core reading list](reading-list.md), the core-text sections of the Year 1 and Year 2 course READMEs, and the [course reference catalog](course-catalog.md). It records what each source is, where its official record lives, which course uses it, when it was last checked and what that check found. It does not replace the reading list, which stays the page a learner reads.
+The registry is the machine-readable record behind the [core reading list](reading-list.md), the core-text sections of the Year 1 to Year 3 course READMEs, and the [course reference catalog](course-catalog.md). It records what each source is, where its official record lives, which course uses it, when it was last checked and what that check found. It does not replace the reading list, which stays the page a learner reads.
 
 ## Scope and current state
 
@@ -38,7 +38,7 @@ Citation details in course READMEs that differ from the publisher record are not
 | `title`, `year`, `publisher_or_journal` | Bibliographic metadata as shown on the official record; journal rows give volume, issue and pages |
 | `doi` | Bare DOI (`10.xxxx/...`), only where an official record shows it |
 | `official_url` | The publisher, journal, agency or author page actually cited |
-| `used_in` | `reading-list`, `course-catalog` and course codes `Y1-01` to `Y2-04`, separated by semicolons |
+| `used_in` | `reading-list`, `course-catalog` and course codes `Y1-01` to `Y2-04` and `Y3-01` to `Y3-03`, separated by semicolons |
 | `version_or_effective` | Revision, effective date or edition for anything that can change under the same citation; required for regulatory rows |
 | `last_verified` | Date of the last check of this row, whatever its result |
 | `status` | `verified`, `needs-check`, `outdated` or `broken` (see below) |
@@ -70,7 +70,7 @@ Broken and outdated sources are **flagged, not silently replaced**. The notes gi
 - a catalog row whose `source_id` is not a registry course page, whose address differs from the registry, or whose syllabus status and syllabus address disagree; a registry course page with no catalog row;
 - any web address or DOI in [`reading-list.md`](reading-list.md) without a registry row (trailing slashes and `doi.org` links are matched).
 
-Addresses in the core-text sections of the Year 1 and Year 2 course READMEs are compared with the registry as warnings, so that a course edit elsewhere does not block an unrelated pull request; `--strict-courses` makes them errors. The checker's own unit tests are in `scripts/test_check_sources.py`.
+Addresses in the core-text sections of the Year 1 to Year 3 course READMEs are compared with the registry as warnings, so that a course edit elsewhere does not block an unrelated pull request; `--strict-courses` makes them errors. The checker's own unit tests are in `scripts/test_check_sources.py`.
 
 ## Link audit
 
