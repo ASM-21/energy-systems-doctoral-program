@@ -9,7 +9,7 @@ This page is the program's dependency map; the [learning path](learning-path.md)
 | Orientation and prerequisites | Identify gaps and establish a reproducible study environment | Diagnostic, environment check, study plan | Active |
 | Year 1 foundations | Understand grid physics, energy economics, institutions, and applied quantitative analysis | Four course deliverables and an integrated public-data project | Active |
 | Year 2 analytical methods | Develop mathematical maturity, causal identification, optimization, and advanced market analysis | Derivations, tested models, research design, reproducible study | Planned sequence |
-| [Year 3 policy and strategic systems](../courses/year-3/README.md) | Evaluate transition policy, infrastructure strategy, and energy security | Comparative policy or infrastructure study | Roadmap; three courses scoped |
+| [Year 3 policy and strategic systems](../courses/year-3/README.md) | Evaluate transition policy, infrastructure strategy, and energy security | Comparative policy or infrastructure study | Roadmap; three course specifications written ([Y3-01](../courses/year-3/climate-economics-policy-evaluation/README.md), [Y3-02](../courses/year-3/grid-integration-storage-transmission-der/README.md), [Y3-03](../courses/year-3/energy-institutions-security-industrial-policy/README.md)) |
 | Year 4+ specialization | Produce original research in a focused concentration | Working paper, presentation, reproducibility package | Open-ended |
 
 ## Year 1: foundation sequence

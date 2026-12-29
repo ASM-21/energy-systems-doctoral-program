@@ -12,7 +12,7 @@ regulatory rows, notes on broken or outdated rows), library/course-catalog.csv
 (schema, cross-references to the registry, syllabus status kept separate from
 page status), and that every web address and DOI cited in
 library/reading-list.md has a registry row. Addresses in the core-text
-sections of the Year 1 and Year 2 course READMEs are compared with the
+sections of the Year 1 to Year 3 course READMEs are compared with the
 registry too; a missing one is a warning unless --strict-courses is given.
 
 The optional link audit makes network requests and never edits a file:
@@ -60,7 +60,7 @@ STATUSES = {"verified", "needs-check", "outdated", "broken"}
 PAGE_STATUSES = STATUSES
 SYLLABUS_STATUSES = {"not-located", "linked", "reviewed"}
 USED_IN = {"reading-list", "course-catalog", "Y1-01", "Y1-02", "Y1-03", "Y1-04",
-           "Y2-01", "Y2-02", "Y2-03", "Y2-04"}
+           "Y2-01", "Y2-02", "Y2-03", "Y2-04", "Y3-01", "Y3-02", "Y3-03"}
 # Rows whose content can change under the same citation: a rule, order,
 # tariff or manual, or anything in the regulation area. They must say which
 # version or effective date the citation means.
@@ -86,6 +86,9 @@ COURSE_SECTIONS = [
     ("courses/year-2/graduate-econometrics-causal-inference/README.md", "## Core texts and references"),
     ("courses/year-2/infrastructure-economics-utility-investment/README.md", "## Recommended references"),
     ("courses/year-2/electricity-market-design-optimization/README.md", "## Required materials and references"),
+    ("courses/year-3/climate-economics-policy-evaluation/README.md", "## Core materials"),
+    ("courses/year-3/grid-integration-storage-transmission-der/README.md", "## Core materials"),
+    ("courses/year-3/energy-institutions-security-industrial-policy/README.md", "## Core materials"),
 ]
 
 

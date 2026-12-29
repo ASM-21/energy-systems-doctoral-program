@@ -3,7 +3,7 @@
 This is the program in order: what to study, what each stage needs first, how long it takes at the program's pace, and how to tell that a stage is finished. The [curriculum map](course-map.md) holds the full dependency detail; this page is the route through it.
 
 !!! note "How to read the hours"
-    Year 1 hours are the planning baselines in the [Year 1 study plan](../progress/year-1-study-plan.md). Year 2 hours are the course guides' planning ranges, which are still preliminary. Week counts assume **4 hours per week**, the middle of the 3–5 hour budget. They are planning estimates, not deadlines, and they will be recalibrated from actual hours recorded in the [progress tracker](../progress/README.md).
+    Year 1 hours are the planning baselines in the [Year 1 study plan](../progress/year-1-study-plan.md). Year 2 hours are the course guides' planning ranges, which are still preliminary; Year 3 hours are the planning estimates in the three roadmap course specifications. Week counts assume **4 hours per week**, the middle of the 3–5 hour budget. They are planning estimates, not deadlines, and they will be recalibrated from actual hours recorded in the [progress tracker](../progress/README.md).
 
 ## The route at a glance
 
@@ -41,7 +41,7 @@ Solid arrows are the main sequence. Dashed arrows are taken when the research qu
 | 2b. Primary branch: [Y2-02 Econometrics](../courses/year-2/graduate-econometrics-causal-inference/README.md) **or** [Y2-04 Market design](../courses/year-2/electricity-market-design-optimization/README.md) | Identification **or** OPF, reserves, commitment, market power | 45–75 | 11–19 | 77–89 | Planned |
 | 2c. [Y2-03 Infrastructure economics](../courses/year-2/infrastructure-economics-utility-investment/README.md) (if needed) | Revenue requirements, rate design, investment incentives | 30–40 | 8–10 | 85–99 | Planned |
 | 2d. Year 2 research synthesis | Reproducible paper with sensitivity analysis | 25–40 | 6–10 | 91–109 | Planned |
-| 3. [Year 3 policy and strategic systems](../courses/year-3/README.md) | Climate policy, grid integration, institutions, energy security | To be set | To be set | — | Roadmap |
+| 3. [Year 3 policy and strategic systems](../courses/year-3/README.md) | Climate policy, grid integration, institutions, energy security | ~125 (110–155), planning estimate | 28–39 | — | Roadmap |
 | 4+. Specialization | Original research in one concentration | Open-ended | — | — | Open-ended |
 
 Year 1 totals about 201 hours including orientation, or roughly one calendar year at 4 hours per week. Year 2, with one primary branch, Y2-03 and a synthesis, is roughly another 160–230 hours. Y1-04 can overlap with Y1-01 and Y1-02 once the data setup is comfortable; when it does, the calendar shortens but the weekly total stays at 3–5 hours.
@@ -187,7 +187,7 @@ Pick by research question. Choose **Y2-02** for policy evaluation, interconnecti
 
 ### Stage 3 and beyond
 
-[Year 3](../courses/year-3/README.md) moves from methods to policy and strategic systems. Its courses are scoped but not yet built, and should not be scheduled until Year 2 is under way. Year 4 is specialization and original research; see [specialization pathways](course-map.md#specialization-pathways).
+[Year 3](../courses/year-3/README.md) moves from methods to policy and strategic systems. Its three courses ([Y3-01](../courses/year-3/climate-economics-policy-evaluation/README.md), [Y3-02](../courses/year-3/grid-integration-storage-transmission-der/README.md), [Y3-03](../courses/year-3/energy-institutions-security-industrial-policy/README.md)) have full specifications but no published problem sets yet, and should not be scheduled until Year 2 is under way. Year 4 is specialization and original research; see [specialization pathways](course-map.md#specialization-pathways).
 
 ## Applied companion projects
 

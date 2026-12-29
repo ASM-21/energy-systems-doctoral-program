@@ -78,6 +78,12 @@ class RepositoryRegistryTest(unittest.TestCase):
         missing = [w for w in cs.run().warnings if "not found" in w]
         self.assertEqual(missing, [])
 
+    def test_every_course_readme_citation_has_a_registry_row(self):
+        # The committed course pages stay fully covered, so a new reading
+        # cannot be added to a core-text section without its registry row.
+        report = cs.run(strict_courses=True)
+        self.assertEqual(report.errors, [])
+
     def test_committed_registry_has_no_unverified_verified_rows(self):
         rows = cs.read_csv(cs.REGISTRY, cs.REGISTRY_COLUMNS, cs.Report(), "registry")
         self.assertGreater(len(rows), 50)

@@ -26,7 +26,7 @@ Understand the physical grid, economic logic of dispatch and investment, market/
 The mathematical sequence should precede or run alongside advanced optimization. It must fit within the existing 3–5 hour/week workload by displacing or slowing other course work, not by quietly increasing total hours. See [Year 2 course sequence](courses/year-2/README.md) and the [advanced mathematical methods course](courses/year-2/advanced-mathematics-energy-systems/README.md).
 
 ## Year 3 — Policy, transition, and strategic systems
-Scoped in the [Year 3 guide](courses/year-3/README.md) as three roadmap-stage courses: Y3-01 climate economics and policy evaluation, Y3-02 grid integration, and Y3-03 energy institutions, security, and industrial policy.
+Scoped in the [Year 3 guide](courses/year-3/README.md) as three roadmap-stage courses, each with a full specification: [Y3-01 climate economics and policy evaluation](courses/year-3/climate-economics-policy-evaluation/README.md) (40 h), [Y3-02 grid integration](courses/year-3/grid-integration-storage-transmission-der/README.md) (45 h), and [Y3-03 energy institutions, security, and industrial policy](courses/year-3/energy-institutions-security-industrial-policy/README.md) (40 h). Problem sets and lab extensions are not yet published.
 - Climate economics and policy evaluation.
 - Renewable integration, storage, transmission, demand response, DER aggregation.
 - Federal and state energy policy; FERC and state commission institutions.
