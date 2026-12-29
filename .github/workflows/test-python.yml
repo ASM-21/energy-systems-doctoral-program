@@ -45,6 +45,7 @@ jobs:
           - projects/energy-economics/unit-commitment
           - projects/energy-economics/market-power-screens
           - projects/energy-economics/resource-adequacy-capacity
+          - projects/energy-economics/climate-damages-discounting
           - projects/policy-analysis/pa-distribution-interconnection-capstone
           - projects/policy-analysis/interconnection-queueing
           - projects/power-systems/two-node-congestion

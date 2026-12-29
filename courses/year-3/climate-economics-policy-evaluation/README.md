@@ -1,6 +1,6 @@
 # Y3-01: Climate Economics and Policy Evaluation
 
-**Status:** Roadmap. This specification is written; no problem sets, worked solutions or course-specific labs are published yet. Do not schedule the course until the Year 2 primary branch is under way.  
+**Status:** Roadmap. This specification is written. [Problem Set 1](problem-set-01-externalities-scc.md) with [worked solutions](problem-set-01-externalities-scc-solutions.md) and its tested [companion lab](../../../projects/energy-economics/climate-damages-discounting/README.md) are published as a draft; Problem Sets 2 to 5 and the lab extensions are not written yet. Do not schedule the course until the Year 2 primary branch is under way.  
 **Level:** Advanced graduate / doctoral preparation  
 **Prerequisites:** [Y1-02 Energy Economics](../../year-1/y1-02-energy-economics/README.md) (externalities, merit order, carbon pricing in dispatch) and [Y2-02 Graduate Econometrics and Causal Inference](../../year-2/graduate-econometrics-causal-inference/README.md) (potential outcomes, difference-in-differences, synthetic control, pre-analysis plans). [Y1-04 Applied Quantitative Methods](../../year-1/y1-04-quantitative-methods/README.md) is assumed for data handling. **Diagnostic:** without notes, rework [Y1-02 Problem Set 3](../../year-1/y1-02-energy-economics/problem-set-03-carbon-demand-response.md), [Y2-02 Problem Set 3](../../year-2/graduate-econometrics-causal-inference/problem-set-03-panel-did-event-studies.md) and [Y2-02 Problem Set 5](../../year-2/graduate-econometrics-causal-inference/problem-set-05-synthetic-control.md). **Remediation:** if any of the three cannot be completed, repeat that module and its lab before starting; if only the econometrics is weak, take Y2-02 first.  
 **Planned effort:** **40 hours** (35–50 hour planning range); about 10 weeks at 4 hours per week, 8–17 weeks across the program's 3–5 hour weekly budget. Study it as the single primary course for that period.  
@@ -76,7 +76,7 @@ Record the download date, query parameters, file hash and data vintage for every
 
 ## Planned problem sets
 
-None of these is written yet. Each will follow the Y2-04 pattern: analytical problems, a computational problem using an existing lab, a primary-source problem, and worked solutions whose numbers come from code that was run.
+PS1 is published; PS2 to PS5 are not written yet. Each follows the Y2-04 pattern: analytical problems, a computational problem using an existing lab, a primary-source problem, and worked solutions whose numbers come from code that was run.
 
 **PS1. Externalities, damages and the social cost of carbon.** Derive the first-best Pigouvian tax for a flow pollutant and for a stock pollutant with a constant decay rate. Use a stated damage path to compute the present value of one ton emitted today under constant discount rates and under a Ramsey rule, and show how much of the estimate comes from damages more than 100 years out. Compare the structure of the EPA (2023) estimate with Nordhaus (2019), and write a short note on what the 2025 change in federal practice (Executive Order 14154 and M-25-27) does and does not change about the economics.
 
@@ -92,7 +92,7 @@ None of these is written yet. Each will follow the Y2-04 pattern: analytical pro
 
 | ID | Assignment | Planned hours | Assignment link | Solution / status |
 |---|---|---:|---|---|
-| PS1 | Externalities, damages and the social cost of carbon | 4 | Not yet published | Not yet published |
+| PS1 | Externalities, damages and the social cost of carbon | 4 | [Problem Set 1](problem-set-01-externalities-scc.md) | [Worked solutions](problem-set-01-externalities-scc-solutions.md) (Problems 1 to 4; Problem 5 has no key); [lab](../../../projects/energy-economics/climate-damages-discounting/README.md) tests pass |
 | PS2 | Prices versus quantities | 4 | Not yet published | Not yet published |
 | PS3 | Marginal versus average emissions factors | 4 | Not yet published | Not yet published |
 | PS4 | Pass-through, incidence, leakage and co-pollutants | 4 | Not yet published | Not yet published |
@@ -110,6 +110,8 @@ Total planned effort: **40 hours** (4 + 4 + 4 + 4 + 5 + 3 + 3 + 3 + 2 + 8). This
 **Outcome coverage:** outcome 1 in PS1; 2 in PS2; 3 in PS2 and PS4; 4 in PS3 and LAB1; 5 and 6 in PS4; 7 and 8 in PS5, LAB2 and COURSE; 9 in PS4, MEMO and COURSE; 10 in MEMO and COURSE.
 
 ## Computational and empirical work
+
+**PS1 companion: climate damages and discounting (synthetic).** A standard-library [lab](../../../projects/energy-economics/climate-damages-discounting/README.md) computes the Pigouvian tax for a flow pollutant, the exact present value of a ton added to a decaying stock, and the present value of one ton of CO2 under a stated multi-box decay path with constant, Ramsey and uncertain discount rates. Tests check every closed form against a year-by-year sum and the figures quoted in the solutions. Its inputs are synthetic and its outputs are not an estimate of the social cost of carbon.
 
 **LAB1: emissions factors (synthetic).** Reuses the [merit-order dispatch lab](../../../projects/energy-economics/merit-order-dispatch/README.md) (single-node LP with a carbon price; NumPy and SciPy) and step 1 of the [market-design sequence](../../../projects/energy-economics/market-design-sequence/README.md) (carbon pass-through). The extension adds a load sweep and reports average and marginal emissions factors in tCO2/MWh. Planned tests: the marginal factor equals the emissions rate of the marginal unit away from switching points; average and marginal factors coincide for a single-unit fleet; emissions are non-increasing in the carbon price for a fixed load. Data are synthetic. A single-node, single-hour model has no transmission, commitment, imports or ramping, which are the reasons empirical marginal factors differ from modeled ones.
 
